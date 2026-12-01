@@ -13027,7 +13027,11 @@
   "labeler": "Novartis Pharmaceuticals Corporation",
   "marketing_category": "NDA",
   "product_type": "HUMAN PRESCRIPTION DRUG",
-  "fda_source": "cms ndc"
+  "fda_source": "cms ndc",
+  "rx_ndcs": [
+   "00078072910",
+   "00078072915"
+  ]
  },
  "214081": {
   "name": "chlorthalidone 15 MG Oral Tablet [Thalitone]",
@@ -30556,7 +30560,12 @@
   "route": "TOPICAL",
   "marketing_category": "ANDA",
   "product_type": "HUMAN PRESCRIPTION DRUG",
-  "fda_source": "cms ndc"
+  "fda_source": "cms ndc",
+  "rx_ndcs": [
+   "00832046515",
+   "00832046530",
+   "00832046560"
+  ]
  },
  "596843": {
   "name": "lansoprazole 15 MG Delayed Release Oral Capsule",
@@ -58307,7 +58316,7 @@
   "rxcui": "966222",
   "updated": "2026-10-22",
   "ndc": "00378180510",
-  "labeler": "Teva Pharmaceuticals, Inc.",
+  "labeler": "Lannett Company, Inc",
   "rx_ndcs": [
    "00378180504",
    "00378180510",
@@ -58451,11 +58460,11 @@
    "87063008560",
    "87063008590"
   ],
-  "fda_brand": "Levothyroxine sodium",
-  "fda_generic": "Levothyroxine sodium",
+  "fda_brand": "Levothyroxine Sodium",
+  "fda_generic": "Levothyroxine Sodium",
   "dosage_form": "TABLET",
   "route": "ORAL",
-  "marketing_category": "ANDA",
+  "marketing_category": "NDA AUTHORIZED GENERIC",
   "product_type": "HUMAN PRESCRIPTION DRUG",
   "fda_source": "rxnorm ndc"
  },
@@ -59065,7 +59074,7 @@
   "rxcui": "966249",
   "updated": "2026-10-22",
   "ndc": "00378181710",
-  "labeler": "Teva Pharmaceuticals, Inc.",
+  "labeler": "Lannett Company, Inc",
   "rx_ndcs": [
    "00378181704",
    "00378181705",
@@ -59169,11 +59178,11 @@
    "87063009260",
    "87063009290"
   ],
-  "fda_brand": "Levothyroxine sodium",
-  "fda_generic": "Levothyroxine sodium",
+  "fda_brand": "Levothyroxine Sodium",
+  "fda_generic": "Levothyroxine Sodium",
   "dosage_form": "TABLET",
   "route": "ORAL",
-  "marketing_category": "ANDA",
+  "marketing_category": "NDA AUTHORIZED GENERIC",
   "product_type": "HUMAN PRESCRIPTION DRUG",
   "fda_source": "rxnorm ndc"
  },
@@ -59222,7 +59231,7 @@
   "rxcui": "966253",
   "updated": "2026-10-22",
   "ndc": "00378180710",
-  "labeler": "Teva Pharmaceuticals, Inc.",
+  "labeler": "Lannett Company, Inc",
   "rx_ndcs": [
    "00378180704",
    "00378180710",
@@ -59345,11 +59354,11 @@
    "87063008660",
    "87063008690"
   ],
-  "fda_brand": "Levothyroxine sodium",
-  "fda_generic": "Levothyroxine sodium",
+  "fda_brand": "Levothyroxine Sodium",
+  "fda_generic": "Levothyroxine Sodium",
   "dosage_form": "TABLET",
   "route": "ORAL",
-  "marketing_category": "ANDA",
+  "marketing_category": "NDA AUTHORIZED GENERIC",
   "product_type": "HUMAN PRESCRIPTION DRUG",
   "fda_source": "rxnorm ndc"
  },
@@ -59362,7 +59371,7 @@
   "rxcui": "966270",
   "updated": "2026-10-22",
   "ndc": "00378182377",
-  "labeler": "Teva Pharmaceuticals, Inc.",
+  "labeler": "Lannett Company, Inc",
   "rx_ndcs": [
    "00378182305",
    "00378182310",
@@ -59472,11 +59481,11 @@
    "87063009060",
    "87063009090"
   ],
-  "fda_brand": "Levothyroxine sodium",
-  "fda_generic": "Levothyroxine sodium",
+  "fda_brand": "Levothyroxine Sodium",
+  "fda_generic": "Levothyroxine Sodium",
   "dosage_form": "TABLET",
   "route": "ORAL",
-  "marketing_category": "ANDA",
+  "marketing_category": "NDA AUTHORIZED GENERIC",
   "product_type": "HUMAN PRESCRIPTION DRUG",
   "fda_source": "rxnorm ndc"
  },
@@ -76229,11 +76238,18 @@
   "rxcui": "1495316",
   "updated": "2026-10-22",
   "ndc": "52709150103",
-  "labeler": "",
+  "labeler": "ALK-Abello A S",
   "rx_ndcs": [
    "52709150101",
    "52709150103"
-  ]
+  ],
+  "fda_brand": "GRASTEK",
+  "fda_generic": "Timothy Grass Pollen Allergen Extract",
+  "dosage_form": "TABLET",
+  "route": "SUBLINGUAL",
+  "marketing_category": "BLA",
+  "product_type": "STANDARDIZED ALLERGENIC",
+  "fda_source": "cms ndc"
  },
  "1534809": {
   "name": "168 HR ethinyl estradiol 0.00146 MG/HR / norelgestromin 0.00625 MG/HR Transdermal System",
