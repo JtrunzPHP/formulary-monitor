@@ -2,12 +2,12 @@ Known-answer checks: 19 passed, 0 failed, 0 skipped
 
 # Formulary monitor: commercial documents report
 
-Generated 2026-12-01T03:29:49.942Z
+Generated 2026-12-02T11:32:18.923Z
 
 ## 2026 Advanced Control Plan, Aetna (aetna-acp-2026)
-Parser: aetna-guide; rows 4551, problems 0, watchlist rows 164
+Parser: aetna-guide; rows 4569, problems 0, watchlist rows 166; latest diff 20261022-212410_to_20261202-113129.diff.json with 242 changes
 
-Notes: {"bbox":true,"pages":253,"blocks":210,"unknownTier":{}}
+Notes: {"bbox":true,"pages":254,"blocks":211,"unknownTier":{}}
 
 Sample rows (first 10):
 - COX-2 INHIBITORS | CELEBREX ORAL CAPSULE 100 MG, 200 MG, 400 MG, 50 MG (celecoxib) | NF | 
@@ -21,13 +21,13 @@ Sample rows (first 10):
 - GOUT | colchicine oral tablet 0.6 mg | PG | 
 - GOUT | colchicine-probenecid oral tablet 0.5-500 mg | PG | 
 
-Watchlist rows (up to 60 of 164):
+Watchlist rows (up to 60 of 166):
 - [NVO] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | liraglutide subcutaneous solution pen-injector 18 mg/3ml | PG | PA, QL
 - [LLY] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | MOUNJARO SUBCUTANEOUS SOLUTION AUTO- INJECTOR 10 MG/0.5ML, 12.5 MG/0.5ML, 15 MG/0.5ML, 2.5 MG/0.5ML, 5 MG/0.5ML, 7.5 MG/0.5ML (tirzepatide) | PB | PA, QL
 - [NVO] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | OZEMPIC (0.25 OR 0.5 MG/DOSE) SUBCUTANEOUS SOLUTION PEN-INJECTOR 2 MG/3ML (semaglutide) | PB | PA, QL
 - [NVO] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | OZEMPIC (1 MG/DOSE) SUBCUTANEOUS SOLUTION PEN- INJECTOR 4 MG/3ML (semaglutide) | PB | PA, QL
 - [NVO] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | OZEMPIC (2 MG/DOSE) SUBCUTANEOUS SOLUTION PEN- INJECTOR 8 MG/3ML (semaglutide) | PB | PA, QL
-- [NVO] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | OZEMPIC ORAL TABLET 1.5 MG, 4 MG, 9 MG (semaglutide) | PB | PA, QL
+- [NVO] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | OZEMPIC ORAL TABLET 1.5 MG, 4 MG, 9 MG (semaglutide) | PB | 
 - [NVO] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | RYBELSUS ORAL TABLET 14 MG, 3 MG, 7 MG (semaglutide) | PB | PA, QL
 - [LLY] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | TRULICITY SUBCUTANEOUS SOLUTION AUTO- INJECTOR 0.75 MG/0.5ML, 1.5 MG/0.5ML, 3 MG/0.5ML, 4.5 MG/0.5ML (dulaglutide) | PB | PA, QL
 - [NVO] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | VICTOZA SUBCUTANEOUS SOLUTION PEN-INJECTOR 18 MG/3ML (liraglutide) | NF | 
@@ -70,6 +70,7 @@ Watchlist rows (up to 60 of 164):
 - [] ANTIDIABETICS, INSULIN | insulin lispro prot & lispro subcutaneous suspension pen-injector | NF | 
 - [] ANTIDIABETICS, INSULIN | KIRSTY INJECTION SOLUTION 100 UNIT/ML (insulin aspart-xjhz) | NF | 
 - [] ANTIDIABETICS, INSULIN | KIRSTY SUBCUTANEOUS SOLUTION PEN-INJECTOR 100 UNIT/ML (insulin aspart-xjhz) | NF | 
+- [] ANTIDIABETICS, INSULIN | LANGLARA SUBCUTANEOUS SOLUTION PEN-INJECTOR 100 UNIT/ML (insulin glargine-aldy) | NF | 
 - [] ANTIDIABETICS, INSULIN | LANTUS SOLOSTAR SUBCUTANEOUS SOLUTION PEN- INJECTOR 100 UNIT/ML (insulin glargine) | PB | 
 - [] ANTIDIABETICS, INSULIN | LANTUS SUBCUTANEOUS SOLUTION 100 UNIT/ML (insulin glargine) | PB | 
 - [] ANTIDIABETICS, INSULIN | LYUMJEV INJECTION SOLUTION 100 UNIT/ML (insulin lispro-aabc) | NF | 
@@ -81,10 +82,71 @@ Watchlist rows (up to 60 of 164):
 - [] ANTIDIABETICS, INSULIN | NOVOLIN 70/30 FLEXPEN SUBCUTANEOUS SUSPENSION PEN-INJECTOR (70-30) 100 UNIT/ML (insulin nph isophane & regular) | PB | 
 - [] ANTIDIABETICS, INSULIN | NOVOLIN 70/30 RELION SUBCUTANEOUS SUSPENSION (70-30) 100 UNIT/ML (insulin nph isophane & regular) | NF | 
 - [] ANTIDIABETICS, INSULIN | NOVOLIN 70/30 SUBCUTANEOUS SUSPENSION (70-30) 100 UNIT/ML (insulin nph isophane & regular) | PB | 
-- [] ANTIDIABETICS, INSULIN | NOVOLIN N FLEXPEN RELION SUBCUTANEOUS SUSPENSION PEN-INJECTOR 100 UNIT/ML (insulin nph human (isophane)) | NF | 
+
+Structured changes vs previous version (watchlist first, up to 60):
+- RESTRICTION_CHANGED OZEMPIC ORAL TABLET 1.5 MG, 4 MG, 9 MG (semaglutide): - -> PB []
+- ADDED LANGLARA SUBCUTANEOUS SOLUTION PEN-INJECTOR 100 UNIT/ML (insulin glargine-aldy): - -> NF []
+- RESTRICTION_CHANGED ACCU-CHEK FASTCLIX LANCET KIT (lancets misc.): - -> PB [N8]
+- RESTRICTION_CHANGED ACCU-CHEK FASTCLIX LANCETS (lancets): - -> PB [QL]
+- RESTRICTION_CHANGED BD PEN NEEDLE NANO ULTRAFINE 32G X 4 MM (insulin pen needle): - -> PB []
+- RESTRICTION_CHANGED DEXCOM G6 TRANSMITTER (continuous glucose transmitter): - -> PB []
+- RESTRICTION_CHANGED DEXCOM G7 15 DAY SENSOR (continuous glucose sensor): - -> PB [QL]
+- RESTRICTION_CHANGED EMBECTA AUTOSHIELD DUO 30G X 5 MM (insulin pen needle): - -> PB []
+- ADDED EMBECTA INSULIN SYR ULTRAFINE 29G X 1/2" 0.5 ML,: - -> - []
+- ADDED 31G X 5/16" 0.3 ML, 31G X 5/16" 0.5 ML, 31G X 5/16" 1 ML (insulin syringe-needle u-100): - -> - [N8]
+- ADDED MOBI CONNECT TEST STRIPS IN VITRO STRIP (glucose blood): - -> NF []
+- REMOVED EMBECTA INSULIN SYR ULTRAFINE 30G X 1/2" 0.3 ML,: - -> -
+- REMOVED 31G X 15/64" 0.5 ML, 31G X 15/64" 1 ML, 31G X 5/16" 0.3 ML, 31G X 5/16" 0.5 ML, 31G X 5/16" 1 ML (insulin syringe-needle u-100): PB -> -
+- RESTRICTION_CHANGED COXANTO ORAL CAPSULE 300 MG (oxaprozin): - -> NF []
+- ADDED BIXLENVO ORAL TABLET 75-50 MG (bictegravir- lenacapavir): - -> NF [QL]
+- ADDED amoxicillin oral suspension reconstituted 125 mg/5ml, 200: - -> PG [N8]
+- ADDED mg/5ml, 250 mg/5ml, 400 mg/5ml: - -> - [N8]
+- RESTRICTION_CHANGED amoxicillin-pot clavulanate oral suspension reconstituted 200-: - -> PG [N8]
+- ADDED 28.5 mg/5ml, 400-57 mg/5ml, 600-42.9 mg/5ml: - -> - []
+- ADDED amoxicillin-pot clavulanate oral suspension reconstituted 250-: - -> PG []
+- ADDED 62.5 mg/5ml: - -> - []
+- ADDED amoxicillin-pot clavulanate oral tablet 250-125 mg: - -> PG [N8]
+- ADDED amoxicillin-pot clavulanate oral tablet 500-125 mg, 875-125 mg: - -> PG []
+- ADDED amoxicillin-pot clavulanate oral tablet chewable 200-28.5 mg,: - -> NF []
+- ADDED 400-57 mg: - -> - []
+- RESTRICTION_CHANGED ampicillin oral capsule 500 mg: - -> PG [N8]
+- RESTRICTION_CHANGED penicillin v potassium oral solution reconstituted 125 mg/5ml, 250: - -> PG [N8]
+- RESTRICTION_CHANGED doxycycline hyclate oral tablet 150 mg, 50 mg, 75 mg: - -> NF [N8]
+- RESTRICTION_CHANGED capecitabine oral tablet 150 mg, 500 mg: - -> - [CE copay exception, PA]
+- RESTRICTION_CHANGED INQOVI ORAL TABLET 35-100 MG (decitabine-cedazuridine): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED JYLAMVO ORAL SOLUTION 2 MG/ML (methotrexate): - -> - [CE copay exception, PA, QL]
+- ADDED BEQALZI ORAL TABLET 1 MG, 20 MG, 5 MG, 80 MG (sonrotoclax): - -> - [CE copay exception]
+- ADDED BEQALZI STARTER PACK ORAL TABLET THERAPY PACK 1 & 5 & 20 & 80 MG (sonrotoclax): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED BESREMI PEN SUBCUTANEOUS SOLUTION PEN- INJECTOR 500 MCG/0.5ML (ropeginterferon alfa-2b-njft): - -> PSP [PA, QL]
+- RESTRICTION_CHANGED ERIVEDGE ORAL CAPSULE 150 MG (vismodegib): - -> - [CE copay exception]
+- ADDED ZENBEXUS ORAL CAPSULE 0.75 MG, 1 MG (iberdomide hydrochloride): - -> - [CE copay exception]
+- RESTRICTION_CHANGED ERLEADA ORAL TABLET 240 MG (apalutamide): - -> - [CE copay exception]
+- RESTRICTION_CHANGED ERLEADA ORAL TABLET 60 MG (apalutamide): - -> - [CE copay exception, PA, QL]
+- ADDED ETCAMAH ORAL TABLET 75 MG (camizestrant): - -> - [CE copay exception]
+- ADDED fulvestrant solution prefilled syringe 250 mg/5ml intramuscular: - -> PSP [PA]
+- RESTRICTION_CHANGED nilutamide oral tablet 150 mg: - -> - [CE copay exception]
+- RESTRICTION_CHANGED ALUNBRIG ORAL TABLET 180 MG, 90 MG (brigatinib): - -> - [CE copay exception]
+- RESTRICTION_CHANGED ALUNBRIG ORAL TABLET 30 MG (brigatinib): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED FRUZAQLA ORAL CAPSULE 5 MG (fruquintinib): - -> - [CE copay exception]
+- RESTRICTION_CHANGED GOMEKLI ORAL CAPSULE 1 MG (mirdametinib): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED NEXAVAR ORAL TABLET 200 MG (sorafenib tosylate): - -> - [CE copay exception, PA, N8]
+- RESTRICTION_CHANGED SCEMBLIX ORAL TABLET 40 MG (asciminib hcl): - -> - [CE copay exception]
+- RESTRICTION_CHANGED everolimus (Torpenz Oral Tablet 10 Mg, 2.5 Mg, 5 Mg, 7.5 Mg): - -> - [CE copay exception]
+- ADDED TRUQAP ORAL TABLET THERAPY PACK 160 MG (capivasertib): - -> - [CE copay exception, PA, QL]
+- ADDED TRUQAP TABLET THERAPY PACK 200 MG ORAL (capivasertib): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED XALKORI ORAL CAPSULE 200 MG, 250 MG (crizotinib): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED XALKORI ORAL CAPSULE SPRINKLE 150 MG (crizotinib): - -> - [CE copay exception]
+- RESTRICTION_CHANGED LUMAKRAS ORAL TABLET 320 MG (sotorasib): - -> - [CE copay exception]
+- ADDED MIMRYLO SUBCUTANEOUS SOLUTION RECONSTITUTED 19 MG, 28 MG, 41 MG, 54 MG, 9.5 MG (rusfertide acetate): - -> NF [PA, QL]
+- ADDED RASONQUE ORAL TABLET 100 MG, 150 MG (daraxonrasib): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED REVUFORJ ORAL TABLET 110 MG (revumenib citrate): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED ZOLINZA ORAL CAPSULE 100 MG (vorinostat): - -> - [CE copay exception]
+- ADDED VEPESID ORAL CAPSULE 50 MG (etoposide): - -> - [CE copay exception]
+- ADDED losartan potassium-hctz oral tablet 100-12.5 mg, 100-25 mg, 50-: - -> PG []
+- RESTRICTION_CHANGED olmesartan medoxomil-hctz oral tablet 20-12.5 mg, 40-12.5 mg: - -> PG [N8]
 
 ## 2027 Advanced Control Plan, Aetna (aetna-acp-2027)
-Parser: aetna-guide; rows 4557, problems 0, watchlist rows 168; latest diff 20261022-211454_to_20261022-211806.diff.json with 4494 changes
+Parser: aetna-guide; rows 4575, problems 0, watchlist rows 169; latest diff 20261022-211806_to_20261202-113128.diff.json with 223 changes
 
 Notes: {"bbox":true,"pages":254,"blocks":211,"unknownTier":{}}
 
@@ -100,7 +162,7 @@ Sample rows (first 10):
 - GOUT | colchicine oral tablet 0.6 mg | PG | 
 - GOUT | colchicine-probenecid oral tablet 0.5-500 mg | PG | 
 
-Watchlist rows (up to 60 of 168):
+Watchlist rows (up to 60 of 169):
 - [NVO] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | liraglutide subcutaneous solution pen-injector 18 mg/3ml | PG | PA, QL
 - [LLY] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | MOUNJARO SUBCUTANEOUS SOLUTION AUTO- INJECTOR 10 MG/0.5ML, 12.5 MG/0.5ML, 15 MG/0.5ML, 2.5 MG/0.5ML, 5 MG/0.5ML, 7.5 MG/0.5ML (tirzepatide) | PB | PA, QL
 - [NVO] ANTIDIABETICS, INCRETIN MIMETIC AGENTS | OZEMPIC (0.25 OR 0.5 MG/DOSE) SUBCUTANEOUS SOLUTION PEN-INJECTOR 2 MG/3ML (semaglutide) | PB | PA, QL
@@ -150,6 +212,7 @@ Watchlist rows (up to 60 of 168):
 - [] ANTIDIABETICS, INSULIN | insulin lispro prot & lispro subcutaneous suspension pen-injector | NF | 
 - [] ANTIDIABETICS, INSULIN | KIRSTY INJECTION SOLUTION 100 UNIT/ML (insulin aspart-xjhz) | NF | 
 - [] ANTIDIABETICS, INSULIN | KIRSTY SUBCUTANEOUS SOLUTION PEN-INJECTOR 100 UNIT/ML (insulin aspart-xjhz) | NF | 
+- [] ANTIDIABETICS, INSULIN | LANGLARA SUBCUTANEOUS SOLUTION PEN-INJECTOR 100 UNIT/ML (insulin glargine-aldy) | NF | 
 - [] ANTIDIABETICS, INSULIN | LANTUS SOLOSTAR SUBCUTANEOUS SOLUTION PEN- INJECTOR 100 UNIT/ML (insulin glargine) | PB | 
 - [] ANTIDIABETICS, INSULIN | LANTUS SUBCUTANEOUS SOLUTION 100 UNIT/ML (insulin glargine) | PB | 
 - [] ANTIDIABETICS, INSULIN | LYUMJEV INJECTION SOLUTION 100 UNIT/ML (insulin lispro-aabc) | NF | 
@@ -160,69 +223,68 @@ Watchlist rows (up to 60 of 168):
 - [] ANTIDIABETICS, INSULIN | NOVOLIN 70/30 FLEXPEN RELION SUBCUTANEOUS SUSPENSION PEN-INJECTOR (70-30) 100 UNIT/ML (insulin nph isophane & regular) | NF | 
 - [] ANTIDIABETICS, INSULIN | NOVOLIN 70/30 FLEXPEN SUBCUTANEOUS SUSPENSION PEN-INJECTOR (70-30) 100 UNIT/ML (insulin nph isophane & regular) | PB | 
 - [] ANTIDIABETICS, INSULIN | NOVOLIN 70/30 RELION SUBCUTANEOUS SUSPENSION (70-30) 100 UNIT/ML (insulin nph isophane & regular) | NF | 
-- [] ANTIDIABETICS, INSULIN | NOVOLIN 70/30 SUBCUTANEOUS SUSPENSION (70-30) 100 UNIT/ML (insulin nph isophane & regular) | PB | 
 
 Structured changes vs previous version (watchlist first, up to 60):
-- ADDED liraglutide subcutaneous solution pen-injector 18 mg/3ml: - -> PG [PA, QL]
-- ADDED MOUNJARO SUBCUTANEOUS SOLUTION AUTO- INJECTOR 10 MG/0.5ML, 12.5 MG/0.5ML, 15 MG/0.5ML, 2.5 MG/0.5ML, 5 MG/0.5ML, 7.5 MG/0.5ML (tirzepatide): - -> PB [PA, QL]
-- ADDED OZEMPIC (0.25 OR 0.5 MG/DOSE) SUBCUTANEOUS SOLUTION PEN-INJECTOR 2 MG/3ML (semaglutide): - -> PB [PA, QL]
-- ADDED OZEMPIC (1 MG/DOSE) SUBCUTANEOUS SOLUTION PEN- INJECTOR 4 MG/3ML (semaglutide): - -> PB [PA, QL]
-- ADDED OZEMPIC (2 MG/DOSE) SUBCUTANEOUS SOLUTION PEN- INJECTOR 8 MG/3ML (semaglutide): - -> PB [PA, QL]
-- ADDED OZEMPIC ORAL TABLET 1.5 MG, 4 MG, 9 MG (semaglutide): - -> PB []
-- ADDED RYBELSUS ORAL TABLET 14 MG, 3 MG, 7 MG (semaglutide): - -> PB [PA, QL]
-- ADDED TRULICITY SUBCUTANEOUS SOLUTION AUTO- INJECTOR 0.75 MG/0.5ML, 1.5 MG/0.5ML, 3 MG/0.5ML, 4.5 MG/0.5ML (dulaglutide): - -> PB [PA, QL]
-- ADDED VICTOZA SUBCUTANEOUS SOLUTION PEN-INJECTOR 18 MG/3ML (liraglutide): - -> NF []
-- ADDED SOLIQUA SUBCUTANEOUS SOLUTION PEN-INJECTOR 100-33 UNT-MCG/ML (insulin glargine-lixisenatide): - -> PB [ST]
-- ADDED XULTOPHY SUBCUTANEOUS SOLUTION PEN-INJECTOR 100-3.6 UNIT-MG/ML (insulin degludec-liraglutide): - -> PB [ST]
-- ADDED ADMELOG INJECTION SOLUTION 100 UNIT/ML (insulin lispro): - -> NF []
-- ADDED ADMELOG SOLOSTAR SUBCUTANEOUS SOLUTION PEN- INJECTOR 100 UNIT/ML (insulin lispro): - -> NF []
-- ADDED &60X8 & 60X12 UNIT, 8 UNIT, 90 X 4 UNIT & 90X8 UNIT, 90 X 8 UNIT & 90X12 UNIT (insulin regular human): - -> NF []
-- ADDED APIDRA INJECTION SOLUTION 100 UNIT/ML (insulin glulisine): - -> NF []
-- ADDED APIDRA SOLOSTAR SUBCUTANEOUS SOLUTION PEN- INJECTOR 100 UNIT/ML (insulin glulisine): - -> NF []
-- ADDED AWIQLI FLEXTOUCH SUBCUTANEOUS SOLUTION PEN- INJECTOR 700 UNIT/ML (insulin icodec-abae): - -> PB []
-- ADDED BASAGLAR KWIKPEN SUBCUTANEOUS SOLUTION PEN- INJECTOR 100 UNIT/ML (insulin glargine): - -> NF []
-- ADDED FIASP FLEXTOUCH SUBCUTANEOUS SOLUTION PEN- INJECTOR 100 UNIT/ML (insulin aspart (w/niacinamide)): - -> PB []
-- ADDED FIASP INJECTION SOLUTION 100 UNIT/ML (insulin aspart (w/niacinamide)): - -> PB []
-- ADDED FIASP PENFILL SUBCUTANEOUS SOLUTION CARTRIDGE 100 UNIT/ML (insulin aspart (w/niacinamide)): - -> PB [N8]
-- ADDED FIASP PUMPCART SUBCUTANEOUS SOLUTION CARTRIDGE 100 UNIT/ML (insulin aspart (w/niacinamide)): - -> NF []
-- ADDED HUMALOG INJECTION SOLUTION 100 UNIT/ML (insulin lispro): - -> NF []
-- ADDED HUMALOG JUNIOR KWIKPEN SUBCUTANEOUS SOLUTION PEN-INJECTOR 100 UNIT/ML (insulin lispro): - -> NF []
-- ADDED HUMALOG KWIKPEN SUBCUTANEOUS SOLUTION PEN- INJECTOR 100 UNIT/ML, 200 UNIT/ML (insulin lispro): - -> NF []
-- ADDED HUMALOG MIX 50/50 KWIKPEN SUBCUTANEOUS SUSPENSION PEN-INJECTOR (50-50) 100 UNIT/ML (insulin lispro prot & lispro): - -> NF []
-- ADDED HUMALOG MIX 75/25 KWIKPEN SUBCUTANEOUS SUSPENSION PEN-INJECTOR (75-25) 100 UNIT/ML (insulin lispro prot & lispro): - -> NF []
-- ADDED HUMALOG MIX 75/25 SUBCUTANEOUS SUSPENSION (75- 25) 100 UNIT/ML (insulin lispro prot & lispro): - -> NF []
-- ADDED HUMALOG SUBCUTANEOUS SOLUTION CARTRIDGE 100 UNIT/ML (insulin lispro): - -> NF []
-- ADDED HUMULIN 70/30 KWIKPEN SUBCUTANEOUS SUSPENSION PEN-INJECTOR (70-30) 100 UNIT/ML (insulin nph isophane & regular): - -> NF []
-- ADDED HUMULIN 70/30 SUBCUTANEOUS SUSPENSION (70-30) 100 UNIT/ML (insulin nph isophane & regular): - -> NF []
-- ADDED HUMULIN N KWIKPEN SUBCUTANEOUS SUSPENSION PEN-INJECTOR 100 UNIT/ML (insulin nph human (isophane)): - -> NF []
-- ADDED HUMULIN N SUBCUTANEOUS SUSPENSION 100 UNIT/ML (insulin nph human (isophane)): - -> NF []
-- ADDED HUMULIN R INJECTION SOLUTION 100 UNIT/ML (insulin regular human): - -> NF []
-- ADDED HUMULIN R U-500 KWIKPEN SUBCUTANEOUS SOLUTION PEN-INJECTOR 500 UNIT/ML (insulin regular human): - -> PB []
-- ADDED insulin asp prot & asp flexpen subcutaneous suspension pen- injector (70-30) 100 unit/ml: - -> NF []
-- ADDED insulin aspart flexpen subcutaneous solution pen-injector 100: - -> NF []
-- ADDED unit/ml insulin aspart injection solution 100 unit/ml: - -> NF []
-- ADDED insulin degludec flextouch subcutaneous solution pen-injector 100: - -> NF []
-- ADDED insulin glargine max solostar subcutaneous solution pen-injector 300 unit/ml: - -> NF []
-- ADDED insulin glargine solostar subcutaneous solution pen-injector 300: - -> NF []
-- ADDED unit/ml insulin glargine-yfgn subcutaneous solution 100 unit/ml: - -> PB []
-- ADDED insulin glargine-yfgn subcutaneous solution pen-injector 100: - -> PB [N8]
-- ADDED unit/ml insulin lispro (1 unit dial) subcutaneous solution pen-injector 100: - -> NF []
-- ADDED unit/ml insulin lispro injection solution 100 unit/ml: - -> NF []
-- ADDED insulin lispro junior kwikpen subcutaneous solution pen-injector 100 unit/ml: - -> NF []
-- ADDED insulin lispro prot & lispro subcutaneous suspension pen-injector: - -> NF []
-- ADDED KIRSTY INJECTION SOLUTION 100 UNIT/ML (insulin aspart-xjhz): - -> NF []
-- ADDED KIRSTY SUBCUTANEOUS SOLUTION PEN-INJECTOR 100 UNIT/ML (insulin aspart-xjhz): - -> NF []
-- ADDED LANTUS SOLOSTAR SUBCUTANEOUS SOLUTION PEN- INJECTOR 100 UNIT/ML (insulin glargine): - -> PB []
-- ADDED LANTUS SUBCUTANEOUS SOLUTION 100 UNIT/ML (insulin glargine): - -> PB []
-- ADDED LYUMJEV INJECTION SOLUTION 100 UNIT/ML (insulin lispro-aabc): - -> NF []
-- ADDED LYUMJEV KWIKPEN SUBCUTANEOUS SOLUTION PEN- INJECTOR 100 UNIT/ML, 200 UNIT/ML (insulin lispro-aabc): - -> NF []
-- ADDED MERILOG SOLOSTAR SUBCUTANEOUS SOLUTION PEN- INJECTOR 100 UNIT/ML (insulin aspart-szjj): - -> NF []
-- ADDED MERILOG SUBCUTANEOUS SOLUTION 100 UNIT/ML (insulin aspart-szjj): - -> NF []
-- ADDED MYXREDLIN INTRAVENOUS SOLUTION 100-0.9 UT/100ML-% (insulin regular(human) in nacl): - -> NF []
-- ADDED NOVOLIN 70/30 FLEXPEN RELION SUBCUTANEOUS SUSPENSION PEN-INJECTOR (70-30) 100 UNIT/ML (insulin nph isophane & regular): - -> NF []
-- ADDED NOVOLIN 70/30 FLEXPEN SUBCUTANEOUS SUSPENSION PEN-INJECTOR (70-30) 100 UNIT/ML (insulin nph isophane & regular): - -> PB []
-- ADDED NOVOLIN 70/30 RELION SUBCUTANEOUS SUSPENSION (70-30) 100 UNIT/ML (insulin nph isophane & regular): - -> NF []
-- ADDED NOVOLIN 70/30 SUBCUTANEOUS SUSPENSION (70-30) 100 UNIT/ML (insulin nph isophane & regular): - -> PB []
+- ADDED LANGLARA SUBCUTANEOUS SOLUTION PEN-INJECTOR 100 UNIT/ML (insulin glargine-aldy): - -> NF []
+- RESTRICTION_CHANGED ACCU-CHEK FASTCLIX LANCET KIT (lancets misc.): - -> PB [N8]
+- RESTRICTION_CHANGED ACCU-CHEK FASTCLIX LANCETS (lancets): - -> PB [QL]
+- RESTRICTION_CHANGED BD PEN NEEDLE NANO ULTRAFINE 32G X 4 MM (insulin pen needle): - -> PB []
+- RESTRICTION_CHANGED EMBECTA AUTOSHIELD DUO 30G X 5 MM (insulin pen needle): - -> PB []
+- ADDED EMBECTA INSULIN SYR ULTRAFINE 29G X 1/2" 0.5 ML,: - -> - []
+- ADDED 31G X 5/16" 0.3 ML, 31G X 5/16" 0.5 ML, 31G X 5/16" 1 ML (insulin syringe-needle u-100): - -> - [N8]
+- ADDED MOBI CONNECT TEST STRIPS IN VITRO STRIP (glucose blood): - -> NF []
+- REMOVED EMBECTA INSULIN SYR ULTRAFINE 30G X 1/2" 0.3 ML,: - -> -
+- REMOVED 31G X 15/64" 0.5 ML, 31G X 15/64" 1 ML, 31G X 5/16" 0.3 ML, 31G X 5/16" 0.5 ML, 31G X 5/16" 1 ML (insulin syringe-needle u-100): PB -> -
+- REMOVED FREESTYLE LIBRE READER DEVICE (continuous glucose receiver): PB -> -
+- ADDED BIXLENVO ORAL TABLET 75-50 MG (bictegravir- lenacapavir): - -> NF [QL]
+- RESTRICTION_CHANGED metronidazole oral tablet 125 mg: - -> NF [N8]
+- ADDED amoxicillin oral suspension reconstituted 125 mg/5ml, 200: - -> PG [N8]
+- ADDED mg/5ml, 250 mg/5ml, 400 mg/5ml: - -> - [N8]
+- RESTRICTION_CHANGED amoxicillin-pot clavulanate oral suspension reconstituted 200-: - -> PG [N8]
+- ADDED 28.5 mg/5ml, 400-57 mg/5ml, 600-42.9 mg/5ml: - -> - []
+- ADDED amoxicillin-pot clavulanate oral suspension reconstituted 250-: - -> PG []
+- ADDED 62.5 mg/5ml: - -> - []
+- ADDED amoxicillin-pot clavulanate oral tablet 250-125 mg: - -> PG [N8]
+- ADDED amoxicillin-pot clavulanate oral tablet 500-125 mg, 875-125 mg: - -> PG []
+- ADDED amoxicillin-pot clavulanate oral tablet chewable 200-28.5 mg,: - -> NF []
+- ADDED 400-57 mg: - -> - []
+- RESTRICTION_CHANGED ampicillin oral capsule 500 mg: - -> PG [N8]
+- RESTRICTION_CHANGED penicillin v potassium oral solution reconstituted 125 mg/5ml, 250: - -> PG [N8]
+- RESTRICTION_CHANGED minocycline hcl oral tablet 100 mg, 50 mg, 75 mg: - -> NP []
+- RESTRICTION_CHANGED NUZYRA ORAL TABLET 150 MG (omadacycline tosylate): - -> NPSP [PA, QL]
+- ADDED BEQALZI ORAL TABLET 1 MG, 20 MG, 5 MG, 80 MG (sonrotoclax): - -> - [CE copay exception]
+- ADDED BEQALZI STARTER PACK ORAL TABLET THERAPY PACK 1 & 5 & 20 & 80 MG (sonrotoclax): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED BESREMI PEN SUBCUTANEOUS SOLUTION PEN- INJECTOR 500 MCG/0.5ML (ropeginterferon alfa-2b-njft): - -> PSP [PA, QL]
+- ADDED ZENBEXUS ORAL CAPSULE 0.75 MG, 1 MG (iberdomide hydrochloride): - -> - [CE copay exception]
+- RESTRICTION_CHANGED abiraterone acetate micronized oral tablet 125 mg: - -> - [CE copay exception]
+- ADDED ETCAMAH ORAL TABLET 75 MG (camizestrant): - -> - [CE copay exception]
+- ADDED fulvestrant solution prefilled syringe 250 mg/5ml intramuscular: - -> PSP [PA]
+- RESTRICTION_CHANGED VEPPANU ORAL TABLET 100 MG, 200 MG (vepdegestrant): - -> - [CE copay exception]
+- RESTRICTION_CHANGED erlotinib hcl oral tablet 100 mg, 150 mg: - -> - [CE copay exception]
+- RESTRICTION_CHANGED FRUZAQLA ORAL CAPSULE 5 MG (fruquintinib): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED KOSELUGO ORAL CAPSULE 10 MG (selumetinib sulfate): - -> - [CE copay exception]
+- RESTRICTION_CHANGED KOSELUGO ORAL CAPSULE 25 MG (selumetinib sulfate): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED NEXAVAR ORAL TABLET 200 MG (sorafenib tosylate): - -> - [CE copay exception, PA, N8]
+- RESTRICTION_CHANGED RETEVMO ORAL TABLET 40 MG (selpercatinib): - -> - [CE copay exception]
+- RESTRICTION_CHANGED RETEVMO ORAL TABLET 80 MG (selpercatinib): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED SCEMBLIX ORAL TABLET 20 MG (asciminib hcl): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED TEPMETKO ORAL TABLET 225 MG (tepotinib hcl): - -> - [CE copay exception]
+- RESTRICTION_CHANGED everolimus (Torpenz Oral Tablet 10 Mg, 2.5 Mg, 5 Mg, 7.5 Mg): - -> - [CE copay exception]
+- ADDED TRUQAP ORAL TABLET THERAPY PACK 160 MG (capivasertib): - -> - [CE copay exception, PA, QL]
+- ADDED TRUQAP TABLET THERAPY PACK 200 MG ORAL (capivasertib): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED ZYDELIG ORAL TABLET 100 MG, 150 MG (idelalisib): - -> - [CE copay exception]
+- RESTRICTION_CHANGED ZYKADIA ORAL TABLET 150 MG (ceritinib): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED LUMAKRAS ORAL TABLET 320 MG (sotorasib): - -> - [CE copay exception, PA, QL]
+- RESTRICTION_CHANGED LYNPARZA ORAL TABLET 100 MG, 150 MG (olaparib): - -> - [CE copay exception]
+- ADDED MIMRYLO SUBCUTANEOUS SOLUTION RECONSTITUTED 19 MG, 28 MG, 41 MG, 54 MG, 9.5 MG (rusfertide acetate): - -> NF [PA, QL]
+- ADDED RASONQUE ORAL TABLET 100 MG, 150 MG (daraxonrasib): - -> - [CE copay exception, PA, QL]
+- ADDED VEPESID ORAL CAPSULE 50 MG (etoposide): - -> - [CE copay exception]
+- RESTRICTION_CHANGED olmesartan medoxomil-hctz oral tablet 20-12.5 mg, 40-12.5 mg: - -> PG [N8]
+- ADDED olmesartan medoxomil-hctz oral tablet 40-25 mg: - -> PG []
+- RESTRICTION_CHANGED valsartan-hydrochlorothiazide oral tablet 160-12.5 mg, 160-25: - -> PG [N8]
+- RESTRICTION_CHANGED fenofibrate oral tablet 145 mg, 48 mg: - -> PG []
+- RESTRICTION_CHANGED ATORVALIQ ORAL SUSPENSION 20 MG/5ML (atorvastatin calcium): - -> NF [AL]
+- ADDED atorvastatin calcium oral tablet 40 mg, 80 mg: - -> PG []
 
 ## National Preferred Formulary exclusion changes effective January 1, 2026 (esi-npf-changes-jan-2026)
 Parser: esi-exclusions; rows 76, problems 0, watchlist rows 9
@@ -1563,16 +1625,15 @@ Parser: none
 
 
 ## Edition comparison: 2026 Advanced Control Plan, Aetna -> 2027 Advanced Control Plan, Aetna
-Rows 4551 -> 4557; changes {"NOW_NOT_COVERED":19,"REMOVED":19,"TIER_CHANGED":5,"RESTRICTION_CHANGED":82,"NOW_COVERED":22,"ADDED":26}
+Rows 4569 -> 4575; changes {"NOW_NOT_COVERED":19,"REMOVED":24,"TIER_CHANGED":5,"RESTRICTION_CHANGED":102,"NOW_COVERED":21,"ADDED":31}
 
-Watchlist changes (17):
+Watchlist changes (15):
 - NOW_NOT_COVERED [DXCM] DEXCOM G6 RECEIVER DEVICE (continuous glucose receiver): PB -> NF
 - NOW_NOT_COVERED [DXCM] DEXCOM G6 SENSOR (continuous glucose sensor): PB [QL] -> NF
-- NOW_NOT_COVERED [DXCM] DEXCOM G6 TRANSMITTER (continuous glucose transmitter): PB [QL] -> NF
-- NOW_NOT_COVERED [DXCM] DEXCOM G7 15 DAY SENSOR (continuous glucose sensor): PB -> NF
+- NOW_NOT_COVERED [DXCM] DEXCOM G6 TRANSMITTER (continuous glucose transmitter): PB -> NF
+- NOW_NOT_COVERED [DXCM] DEXCOM G7 15 DAY SENSOR (continuous glucose sensor): PB [QL] -> NF
 - NOW_NOT_COVERED [DXCM] DEXCOM G7 RECEIVER DEVICE (continuous glucose receiver): PB -> NF
 - NOW_NOT_COVERED [DXCM] DEXCOM G7 SENSOR (continuous glucose sensor): PB [QL] -> NF
-- RESTRICTION_CHANGED [NVO] OZEMPIC ORAL TABLET 1.5 MG, 4 MG, 9 MG (semaglutide): PB [PA, QL] -> PB
 - NOW_COVERED [ABT] FREESTYLE LIBRE 14 DAY SENSOR (continuous glucose sensor): NF -> PB [QL]
 - NOW_COVERED [ABT] FREESTYLE LIBRE 2 PLUS SENSOR (continuous glucose sensor): NF -> PB [QL]
 - NOW_COVERED [ABT] FREESTYLE LIBRE 2 SENSOR (continuous glucose sensor): NF -> PB [QL]
@@ -1582,9 +1643,8 @@ Watchlist changes (17):
 - ADDED [] AWIQLI FLEXTOUCH SUBCUTANEOUS SOLUTION PEN- INJECTOR 700 UNIT/ML (insulin icodec-abae): - -> PB
 - ADDED [ABT] FREESTYLE LIBRE 14 DAY READER DEVICE (continuous glucose receiver): - -> PB
 - ADDED [ABT] FREESTYLE LIBRE 2 READER DEVICE (continuous glucose receiver): - -> PB
-- ADDED [ABT] FREESTYLE LIBRE READER DEVICE (continuous glucose receiver): - -> PB
 
-Other coverage changes (first 40 of 29):
+Other coverage changes (first 40 of 28):
 - NOW_NOT_COVERED fluticasone furoate ellipta inhalation aerosol powder breath activated 100 mcg/act, 200 mcg/act, 50 mcg/act: PG -> NF
 - NOW_NOT_COVERED OPSUMIT ORAL TABLET 10 MG (macitentan): PSP -> NF
 - NOW_NOT_COVERED ORACEA ORAL CAPSULE DELAYED RELEASE 40 MG (doxycycline): PB -> NF
@@ -1608,7 +1668,6 @@ Other coverage changes (first 40 of 29):
 - NOW_COVERED estradiol vaginal tablet 10 mcg: NF -> PG
 - NOW_COVERED HYMPAVZI SUBCUTANEOUS SOLUTION AUTO- INJECTOR 150 MG/ML, 75 MG/0.5ML (marstacimab-hncq): NF -> NPSP
 - NOW_COVERED icosapent ethyl oral capsule 0.5 gm, 1 gm: NF -> PG
-- NOW_COVERED ICOTYDE ORAL TABLET 200 MG (icotrokinra hcl): NF -> PSP
 - NOW_COVERED infliximab intravenous solution reconstituted 100 mg: NF -> PSP
 - NOW_COVERED LIPFENDRA ORAL TABLET 20 MG (enlicitide decanoate): NF -> PB
 - NOW_COVERED MAVYRET ORAL PACKET 50-20 MG (glecaprevir- pibrentasvir): NF -> PSP

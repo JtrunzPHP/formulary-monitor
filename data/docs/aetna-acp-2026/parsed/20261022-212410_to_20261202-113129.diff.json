@@ -1,0 +1,2708 @@
+{
+  "id": "aetna-acp-2026",
+  "prev": "20261022-212410",
+  "latest": "20261202-113129",
+  "changes": [
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "COXANTO ORAL CAPSULE 300 MG",
+      "generic": "oxaprozin",
+      "category": "NSAIDS",
+      "tier_after": "NF",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "BIXLENVO ORAL TABLET 75-50 MG",
+      "generic": "bictegravir- lenacapavir",
+      "category": "TO SUPPRESS HIV/AIDS INFECTION",
+      "tier_after": "NF",
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "amoxicillin oral suspension reconstituted 125 mg/5ml, 200",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "PG",
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "mg/5ml, 250 mg/5ml, 400 mg/5ml",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "",
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "amoxicillin-pot clavulanate oral suspension reconstituted 200-",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "PG",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "28.5 mg/5ml, 400-57 mg/5ml, 600-42.9 mg/5ml",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "amoxicillin-pot clavulanate oral suspension reconstituted 250-",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "PG",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "62.5 mg/5ml",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "amoxicillin-pot clavulanate oral tablet 250-125 mg",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "PG",
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "amoxicillin-pot clavulanate oral tablet 500-125 mg, 875-125 mg",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "PG",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "amoxicillin-pot clavulanate oral tablet chewable 200-28.5 mg,",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "NF",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "400-57 mg",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ampicillin oral capsule 500 mg",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "PG",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "penicillin v potassium oral solution reconstituted 125 mg/5ml, 250",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "PG",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "doxycycline hyclate oral tablet 150 mg, 50 mg, 75 mg",
+      "generic": "",
+      "category": "TETRACYCLINES - DRUGS TO TREAT INFECTIONS",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "capecitabine oral tablet 150 mg, 500 mg",
+      "generic": "",
+      "category": "ANTIMETABOLITES",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "PA"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "INQOVI ORAL TABLET 35-100 MG",
+      "generic": "decitabine-cedazuridine",
+      "category": "ANTIMETABOLITES",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "JYLAMVO ORAL SOLUTION 2 MG/ML",
+      "generic": "methotrexate",
+      "category": "ANTIMETABOLITES",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "BEQALZI ORAL TABLET 1 MG, 20 MG, 5 MG, 80 MG",
+      "generic": "sonrotoclax",
+      "category": "ANTINEOPLASTIC, BCL-2 INHIBITORS",
+      "tier_after": "",
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "BEQALZI STARTER PACK ORAL TABLET THERAPY PACK 1 & 5 & 20 & 80 MG",
+      "generic": "sonrotoclax",
+      "category": "ANTINEOPLASTIC, BCL-2 INHIBITORS",
+      "tier_after": "",
+      "restrictions_after": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "BESREMI PEN SUBCUTANEOUS SOLUTION PEN- INJECTOR 500 MCG/0.5ML",
+      "generic": "ropeginterferon alfa-2b-njft",
+      "category": "BIOLOGIC RESPONSE MODIFIERS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "PA"
+      ],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ERIVEDGE ORAL CAPSULE 150 MG",
+      "generic": "vismodegib",
+      "category": "BIOLOGIC RESPONSE MODIFIERS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "ZENBEXUS ORAL CAPSULE 0.75 MG, 1 MG",
+      "generic": "iberdomide hydrochloride",
+      "category": "BIOLOGIC RESPONSE MODIFIERS",
+      "tier_after": "",
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ERLEADA ORAL TABLET 240 MG",
+      "generic": "apalutamide",
+      "category": "HORMONAL ANTINEOPLASTIC AGENTS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ERLEADA ORAL TABLET 60 MG",
+      "generic": "apalutamide",
+      "category": "HORMONAL ANTINEOPLASTIC AGENTS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "ETCAMAH ORAL TABLET 75 MG",
+      "generic": "camizestrant",
+      "category": "HORMONAL ANTINEOPLASTIC AGENTS",
+      "tier_after": "",
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "fulvestrant solution prefilled syringe 250 mg/5ml intramuscular",
+      "generic": "",
+      "category": "HORMONAL ANTINEOPLASTIC AGENTS",
+      "tier_after": "PSP",
+      "restrictions_after": [
+        "PA"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "nilutamide oral tablet 150 mg",
+      "generic": "",
+      "category": "LUTRATE DEPOT INTRAMUSCULAR INJECTABLE 22.5",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ALUNBRIG ORAL TABLET 180 MG, 90 MG",
+      "generic": "brigatinib",
+      "category": "KINASE INHIBITORS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ALUNBRIG ORAL TABLET 30 MG",
+      "generic": "brigatinib",
+      "category": "KINASE INHIBITORS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "FRUZAQLA ORAL CAPSULE 5 MG",
+      "generic": "fruquintinib",
+      "category": "KINASE INHIBITORS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "GOMEKLI ORAL CAPSULE 1 MG",
+      "generic": "mirdametinib",
+      "category": "KINASE INHIBITORS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "NEXAVAR ORAL TABLET 200 MG",
+      "generic": "sorafenib tosylate",
+      "category": "KINASE INHIBITORS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "PA",
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "SCEMBLIX ORAL TABLET 40 MG",
+      "generic": "asciminib hcl",
+      "category": "KINASE INHIBITORS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "everolimus (Torpenz Oral Tablet 10 Mg, 2.5 Mg, 5 Mg, 7.5 Mg)",
+      "generic": "",
+      "category": "KINASE INHIBITORS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "TRUQAP ORAL TABLET THERAPY PACK 160 MG",
+      "generic": "capivasertib",
+      "category": "KINASE INHIBITORS",
+      "tier_after": "",
+      "restrictions_after": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "TRUQAP TABLET THERAPY PACK 200 MG ORAL",
+      "generic": "capivasertib",
+      "category": "KINASE INHIBITORS",
+      "tier_after": "",
+      "restrictions_after": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "XALKORI ORAL CAPSULE 200 MG, 250 MG",
+      "generic": "crizotinib",
+      "category": "KINASE INHIBITORS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "XALKORI ORAL CAPSULE SPRINKLE 150 MG",
+      "generic": "crizotinib",
+      "category": "KINASE INHIBITORS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "LUMAKRAS ORAL TABLET 320 MG",
+      "generic": "sotorasib",
+      "category": "MISCELLANEOUS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "MIMRYLO SUBCUTANEOUS SOLUTION RECONSTITUTED 19 MG, 28 MG, 41 MG, 54 MG, 9.5 MG",
+      "generic": "rusfertide acetate",
+      "category": "MISCELLANEOUS",
+      "tier_after": "NF",
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "RASONQUE ORAL TABLET 100 MG, 150 MG",
+      "generic": "daraxonrasib",
+      "category": "MISCELLANEOUS",
+      "tier_after": "",
+      "restrictions_after": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "REVUFORJ ORAL TABLET 110 MG",
+      "generic": "revumenib citrate",
+      "category": "MISCELLANEOUS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ZOLINZA ORAL CAPSULE 100 MG",
+      "generic": "vorinostat",
+      "category": "MISCELLANEOUS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "VEPESID ORAL CAPSULE 50 MG",
+      "generic": "etoposide",
+      "category": "TOPOISOMERASE INHIBITORS",
+      "tier_after": "",
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "losartan potassium-hctz oral tablet 100-12.5 mg, 100-25 mg, 50-",
+      "generic": "",
+      "category": "PRESSURE",
+      "tier_after": "PG",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "olmesartan medoxomil-hctz oral tablet 20-12.5 mg, 40-12.5 mg",
+      "generic": "",
+      "category": "PRESSURE",
+      "tier_after": "PG",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "olmesartan medoxomil-hctz oral tablet 40-25 mg",
+      "generic": "",
+      "category": "PRESSURE",
+      "tier_after": "PG",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "valsartan-hydrochlorothiazide oral tablet 160-12.5 mg, 160-25",
+      "generic": "",
+      "category": "PRESSURE",
+      "tier_after": "PG",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ATORVALIQ ORAL SUSPENSION 20 MG/5ML",
+      "generic": "atorvastatin calcium",
+      "category": "DRUGS TO TREAT HIGH CHOLESTEROL",
+      "tier_after": "NF",
+      "restrictions_before": [
+        "N8",
+        "AL"
+      ],
+      "restrictions_after": [
+        "AL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "atorvastatin calcium oral tablet 40 mg, 80 mg",
+      "generic": "",
+      "category": "DRUGS TO TREAT HIGH CHOLESTEROL",
+      "tier_after": "PG",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "nimodipine oral solution 60 mg/20ml",
+      "generic": "",
+      "category": "HIGH BLOOD PRESSURE AND HEART CONDITIONS",
+      "tier_after": "PG",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "nisoldipine er oral tablet extended release 24 hour 17 mg, 8.5 mg",
+      "generic": "",
+      "category": "HIGH BLOOD PRESSURE AND HEART CONDITIONS",
+      "tier_after": "PG",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "nisoldipine er oral tablet extended release 24 hour 34 mg",
+      "generic": "",
+      "category": "HIGH BLOOD PRESSURE AND HEART CONDITIONS",
+      "tier_after": "PG",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ethacrynic acid oral tablet 25 mg",
+      "generic": "",
+      "category": "DIURETICS - DRUGS TO TREAT HEART CONDITIONS",
+      "tier_after": "NP",
+      "restrictions_before": [
+        "N8"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "FUROSCIX READYFLOW SUBCUTANEOUS SOLUTION AUTO-INJECTOR 80 MG/ML",
+      "generic": "furosemide",
+      "category": "DIURETICS - DRUGS TO TREAT HEART CONDITIONS",
+      "tier_after": "NF",
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ATTRUBY ORAL TABLET THERAPY PACK 356 MG",
+      "generic": "acoramidis hcl",
+      "category": "MISCELLANEOUS",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "TIER_CHANGED",
+      "name": "BAXFENDY ORAL TABLET 1 MG, 2 MG",
+      "generic": "baxdrostat",
+      "category": "MISCELLANEOUS",
+      "tier_before": "NF",
+      "tier_after": "NP",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "VECAMYL ORAL TABLET 2.5 MG",
+      "generic": "mecamylamine hcl",
+      "category": "MISCELLANEOUS",
+      "tier_after": "NP",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "VYNDAMAX ORAL CAPSULE 61 MG",
+      "generic": "tafamidis",
+      "category": "MISCELLANEOUS",
+      "tier_after": "PSP",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "REVATIO ORAL TABLET 20 MG",
+      "generic": "sildenafil citrate",
+      "category": "TREAT PULMONARY HYPERTENSION",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "riociguat oral tablet 0.5 mg, 1 mg, 1.5 mg, 2 mg, 2.5 mg",
+      "generic": "",
+      "category": "TREAT PULMONARY HYPERTENSION",
+      "tier_after": "PSP",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "mg nortriptyline hcl oral capsule 10 mg, 25 mg, 50 mg, 75 mg",
+      "generic": "",
+      "category": "ANTIDEPRESSANTS - DRUGS TO TREAT DEPRESSION",
+      "tier_after": "PG",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "trazodone hcl oral tablet 100 mg, 150 mg, 25 mg, 50 mg, 75 mg",
+      "generic": "",
+      "category": "ANTIDEPRESSANTS - DRUGS TO TREAT DEPRESSION",
+      "tier_after": "PG",
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "juvmo oral tablet 10 mg, 15 mg, 5 mg",
+      "generic": "",
+      "category": "PARKINSONS DISEASE",
+      "tier_after": "NF",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "juvmo titration pack oral tablet therapy pack 36x0.25 & 64x1 mg",
+      "generic": "",
+      "category": "PARKINSONS DISEASE",
+      "tier_after": "NF",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "lurasidone hcl oral tablet 120 mg, 20 mg, 40 mg, 60 mg, 80 mg",
+      "generic": "",
+      "category": "ARISTADA INITIO INTRAMUSCULAR PREFILLED",
+      "tier_after": "PG",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "clobazam oral tablet 10 mg, 20 mg",
+      "generic": "",
+      "category": "ANTISEIZURE AGENTS - DRUGS TO TREAT SEIZURES",
+      "tier_after": "PG",
+      "restrictions_before": [
+        "N8"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "clonazepam oral tablet 0.25 mg",
+      "generic": "",
+      "category": "ANTISEIZURE AGENTS - DRUGS TO TREAT SEIZURES",
+      "tier_after": "PG",
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "KLONOPIN ORAL TABLET 0.5 MG, 1 MG, 2 MG",
+      "generic": "clonazepam",
+      "category": "ANTISEIZURE AGENTS - DRUGS TO TREAT SEIZURES",
+      "tier_after": "NP",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": [
+        "QL",
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "phenobarbital oral tablet 100 mg, 15 mg, 16.2 mg, 30 mg, 32.4",
+      "generic": "",
+      "category": "ANTISEIZURE AGENTS - DRUGS TO TREAT SEIZURES",
+      "tier_after": "PG",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "pregabalin oral capsule 100 mg, 150 mg, 25 mg, 50 mg, 75 mg",
+      "generic": "",
+      "category": "ANTISEIZURE AGENTS - DRUGS TO TREAT SEIZURES",
+      "tier_after": "PG",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "vigabatrin oral packet 500 mg",
+      "generic": "",
+      "category": "ANTISEIZURE AGENTS - DRUGS TO TREAT SEIZURES",
+      "tier_after": "PSP",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "35 mg",
+      "generic": "",
+      "category": "DRUGS TO TREAT ADHD",
+      "tier_after": "",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "methylphenidate hcl oral tablet 10 mg, 5 mg",
+      "generic": "",
+      "category": "DRUGS TO TREAT ADHD",
+      "tier_after": "PG",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "RITALIN ORAL TABLET 10 MG, 5 MG",
+      "generic": "methylphenidate hcl",
+      "category": "DRUGS TO TREAT ADHD",
+      "tier_after": "NP",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "RITALIN ORAL TABLET 20 MG",
+      "generic": "methylphenidate hcl",
+      "category": "DRUGS TO TREAT ADHD",
+      "tier_after": "NP",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "dextroamphetamine sulfate (Zenzedi Oral Tablet 2.5 Mg, 7.5 Mg)",
+      "generic": "",
+      "category": "DRUGS TO TREAT ADHD",
+      "tier_after": "PG",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "HETLIOZ ORAL CAPSULE 20 MG",
+      "generic": "tasimelteon",
+      "category": "HYPNOTICS - DRUGS TO TREAT INSOMNIA",
+      "tier_after": "NPSP",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "RIZAFILM ORAL FILM 10 MG, 5 MG",
+      "generic": "rizatriptan benzoate",
+      "category": "TO TREAT SEVERE HEADACHES",
+      "tier_after": "NF",
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "zolmitriptan nasal solution 5 mg",
+      "generic": "",
+      "category": "TO TREAT SEVERE HEADACHES",
+      "tier_after": "PG",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": [
+        "QL",
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "cladribine (5 tabs) oral tablet therapy pack 10 mg",
+      "generic": "",
+      "category": "AVONEX PREFILLED INTRAMUSCULAR PREFILLED",
+      "tier_after": "PSP",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "mg/ml",
+      "generic": "",
+      "category": "AVONEX PREFILLED INTRAMUSCULAR PREFILLED",
+      "tier_after": "",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "glatiramer acetate (Glatopa Subcutaneous Solution Prefilled Syringe 20 Mg/Ml)",
+      "generic": "",
+      "category": "AVONEX PREFILLED INTRAMUSCULAR PREFILLED",
+      "tier_after": "PSP",
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ZEPOSIA 7-DAY STARTER PACK ORAL CAPSULE THERAPY PACK 4 X 0.23MG & 3 X 0.46MG",
+      "generic": "ozanimod hcl",
+      "category": "AVONEX PREFILLED INTRAMUSCULAR PREFILLED",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "PA",
+        "ST",
+        "QL"
+      ],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "ATEBRIOZ ORAL TABLET 25 MG",
+      "generic": "zilurgisertib fumarate",
+      "category": "MUSCULOSKELETAL THERAPY AGENTS",
+      "tier_after": "NF",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "baclofen oral solution 10 mg/5ml, 5 mg/5ml",
+      "generic": "",
+      "category": "MUSCULOSKELETAL THERAPY AGENTS",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "LYVISPAH ORAL PACKET 10 MG",
+      "generic": "baclofen",
+      "category": "MUSCULOSKELETAL THERAPY AGENTS",
+      "tier_after": "PB",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "methocarbamol oral tablet 1000 mg",
+      "generic": "",
+      "category": "MUSCULOSKELETAL THERAPY AGENTS",
+      "tier_after": "NF",
+      "restrictions_before": [
+        "N8"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "SOHONOS ORAL CAPSULE 1 MG, 1.5 MG, 10 MG, 2.5 MG, 5 MG",
+      "generic": "palovarotene",
+      "category": "MUSCULOSKELETAL THERAPY AGENTS",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "SOMA ORAL TABLET 250 MG, 350 MG",
+      "generic": "carisoprodol",
+      "category": "MUSCULOSKELETAL THERAPY AGENTS",
+      "tier_after": "NP",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "sodium oxybate oral solution 500 mg/ml",
+      "generic": "",
+      "category": "DISORDERS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "dextromethorphan-quinidine oral capsule 20-10 mg",
+      "generic": "",
+      "category": "PSYCHOTHERAPEUTIC-MISC",
+      "tier_after": "PG",
+      "restrictions_after": [
+        "PA"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "cvs nicotine polacrilex mouth/throat lozenge 4 mg",
+      "generic": "",
+      "category": "SMOKING DETERRENTS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "QL",
+        "N8"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "cvs nicotine transdermal patch 24 hour 7 mg/24hr",
+      "generic": "",
+      "category": "SMOKING DETERRENTS",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "QL",
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "octreotide acetate intramuscular kit 10 mg",
+      "generic": "",
+      "category": "THAT CAUSE EXCESSIVE GROWTH",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "testosterone cypionate intramuscular solution 100 mg/ml",
+      "generic": "",
+      "category": "HORMONES",
+      "tier_after": "PG",
+      "restrictions_after": [
+        "PA"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "testosterone cypionate solution 200 mg/ml intramuscular",
+      "generic": "",
+      "category": "HORMONES",
+      "tier_after": "PG",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "testosterone enanthate intramuscular solution 200 mg/ml",
+      "generic": "",
+      "category": "HORMONES",
+      "tier_after": "PG",
+      "restrictions_after": [
+        "PA"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "sitaglip phos-metformin hcl er oral tablet extended release 24",
+      "generic": "",
+      "category": "INHIBITOR COMBINATIONS",
+      "tier_after": "PG",
+      "restrictions_after": [
+        "ST"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "hour 100-1000 mg, 50-1000 mg, 50-500 mg",
+      "generic": "",
+      "category": "INHIBITOR COMBINATIONS",
+      "tier_after": "",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "OZEMPIC ORAL TABLET 1.5 MG, 4 MG, 9 MG",
+      "generic": "semaglutide",
+      "category": "ANTIDIABETICS, INCRETIN MIMETIC AGENTS",
+      "tier_after": "PB",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [],
+      "watch_tickers": [
+        "NVO"
+      ],
+      "watch_labels": [
+        "Novo semaglutide"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "LANGLARA SUBCUTANEOUS SOLUTION PEN-INJECTOR 100 UNIT/ML",
+      "generic": "insulin glargine-aldy",
+      "category": "ANTIDIABETICS, INSULIN",
+      "tier_after": "NF",
+      "restrictions_after": [],
+      "watch_tickers": [],
+      "watch_labels": [
+        "Insulin (category)"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "dapagliflozin-metformin hcl er oral tablet extended release 24",
+      "generic": "",
+      "category": "COMBINATIONS",
+      "tier_after": "PG",
+      "restrictions_after": [
+        "ST"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "HOUR 10-1000 MG, 10-500 MG, 5-1000 MG, 5-500 MG",
+      "generic": "dapagliflozin-metformin hcl",
+      "category": "COMBINATIONS",
+      "tier_after": "NP",
+      "restrictions_after": [
+        "ST"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "XIGDUO XR ORAL TABLET EXTENDED RELEASE 24 HOUR 2.5-1000 MG",
+      "generic": "dapagliflozin-metformin hcl",
+      "category": "COMBINATIONS",
+      "tier_after": "PB",
+      "restrictions_after": [
+        "ST"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "diethylpropion hcl er oral tablet extended release 24 hour 75 mg",
+      "generic": "",
+      "category": "ANTIOBESITY",
+      "tier_after": "PG",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": [
+        "PA",
+        "QL",
+        "SPC"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "phentermine hcl oral capsule 15 mg",
+      "generic": "",
+      "category": "ANTIOBESITY",
+      "tier_after": "PG",
+      "restrictions_before": [
+        "PA",
+        "QL",
+        "SPC"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "levonorgestrel-ethinyl estrad (Falmina Oral Tablet 0.1-20 Mg- Mcg)",
+      "generic": "",
+      "category": "CONTROL",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "FC2 FEMALE CONDOM",
+      "generic": "condoms - female",
+      "category": "CONTROL",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "QL"
+      ],
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "GWYN LO TRANSDERMAL PATCH WEEKLY 220-20 MCG/24HR",
+      "generic": "norelgestromin-eth estradiol",
+      "category": "CONTROL",
+      "tier_after": "",
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "YOUR CHOICE ORAL TABLET 1.5 MG",
+      "generic": "levonorgestrel",
+      "category": "PARAGARD INTRAUTERINE COPPER INTRAUTERINE",
+      "tier_after": "",
+      "restrictions_after": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ACCU-CHEK FASTCLIX LANCET KIT",
+      "generic": "lancets misc.",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "PB",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ],
+      "watch_tickers": [
+        "ROG SW"
+      ],
+      "watch_labels": [
+        "Roche Accu-Chek",
+        "Diabetic supplies (category)"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ACCU-CHEK FASTCLIX LANCETS",
+      "generic": "lancets",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "PB",
+      "restrictions_before": [
+        "QL",
+        "N8"
+      ],
+      "restrictions_after": [
+        "QL"
+      ],
+      "watch_tickers": [
+        "ROG SW"
+      ],
+      "watch_labels": [
+        "Roche Accu-Chek",
+        "Diabetic supplies (category)"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ASSURE PRO TEST IN VITRO STRIP",
+      "generic": "glucose blood",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "BD PEN NEEDLE NANO ULTRAFINE 32G X 4 MM",
+      "generic": "insulin pen needle",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "PB",
+      "restrictions_before": [
+        "N8"
+      ],
+      "restrictions_after": [],
+      "watch_tickers": [],
+      "watch_labels": [
+        "Insulin (category)"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "DEXCOM G6 TRANSMITTER",
+      "generic": "continuous glucose transmitter",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "PB",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": [],
+      "watch_tickers": [
+        "DXCM"
+      ],
+      "watch_labels": [
+        "Dexcom CGM",
+        "Diabetic supplies (category)"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "DEXCOM G7 15 DAY SENSOR",
+      "generic": "continuous glucose sensor",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "PB",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "QL"
+      ],
+      "watch_tickers": [
+        "DXCM"
+      ],
+      "watch_labels": [
+        "Dexcom CGM",
+        "Diabetic supplies (category)"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ELEMENT TEST IN VITRO STRIP",
+      "generic": "glucose blood",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "EMBECTA AUTOSHIELD DUO 30G X 5 MM",
+      "generic": "insulin pen needle",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "PB",
+      "restrictions_before": [
+        "N8"
+      ],
+      "restrictions_after": [],
+      "watch_tickers": [],
+      "watch_labels": [
+        "Insulin (category)"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "EMBECTA INSULIN SYR ULTRAFINE 29G X 1/2\" 0.5 ML,",
+      "generic": "",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "",
+      "restrictions_after": [],
+      "watch_tickers": [],
+      "watch_labels": [
+        "Insulin (category)"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "30G X 1/2\" 0.3 ML, 30G X 1/2\" 0.5 ML, 30G X 1/2\" 1 ML, 31G",
+      "generic": "",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "",
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "X 15/64\" 0.3 ML, 31G X 15/64\" 0.5 ML, 31G X 15/64\" 1 ML,",
+      "generic": "",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "PB",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "31G X 5/16\" 0.3 ML, 31G X 5/16\" 0.5 ML, 31G X 5/16\" 1 ML",
+      "generic": "insulin syringe-needle u-100",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "",
+      "restrictions_after": [
+        "N8"
+      ],
+      "watch_tickers": [],
+      "watch_labels": [
+        "Insulin (category)"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "MOBI CONNECT TEST STRIPS IN VITRO STRIP",
+      "generic": "glucose blood",
+      "category": "DIABETIC SUPPLIES",
+      "tier_after": "NF",
+      "restrictions_after": [],
+      "watch_tickers": [
+        "TNDM"
+      ],
+      "watch_labels": [
+        "Tandem pump",
+        "Diabetic supplies (category)"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "TRUENESS BLOOD GLUCOSE STRIPS IN VITRO STRIP",
+      "generic": "glucose blood",
+      "category": "POGO AUTOMATIC TEST CARTRIDGES IN VITRO",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "mg dexamethasone oral tablet 1.5 mg",
+      "generic": "",
+      "category": "INFLAMMATORY RESPONSE",
+      "tier_after": "PG",
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "hydrocortisone oral tablet 20 mg",
+      "generic": "",
+      "category": "INFLAMMATORY RESPONSE",
+      "tier_after": "PG",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "prednisone oral tablet delayed release 1 mg, 2 mg, 5 mg",
+      "generic": "",
+      "category": "INFLAMMATORY RESPONSE",
+      "tier_after": "PG",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "EMCITATE ORAL TABLET SOLUBLE 350 MCG",
+      "generic": "tiratricol",
+      "category": "LEVELS",
+      "tier_after": "NF",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "EVEXITHROID ORAL TABLET 120 MG, 15 MG, 30 MG, 45 MG, 60 MG, 75 MG, 90 MG",
+      "generic": "thyroid",
+      "category": "LEVELS",
+      "tier_after": "NF",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "RAVICTI ORAL LIQUID 1.1 GM/ML",
+      "generic": "glycerol phenylbutyrate",
+      "category": "CYCLE DISORDER",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "peg-kcl-nacl-nasulf-na asc-c oral solution reconstituted 100 gm",
+      "generic": "",
+      "category": "LAXATIVES - DRUGS FOR CONSTIPATION",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "SUPREP BOWEL PREP KIT ORAL SOLUTION 17.5-3.13-1.6 GM/177ML",
+      "generic": "na sulfate-k sulfate-mg sulf",
+      "category": "LAXATIVES - DRUGS FOR CONSTIPATION",
+      "tier_after": "NF",
+      "restrictions_before": [
+        "N8"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "SUTAB ORAL TABLET 1479-225-188 MG",
+      "generic": "sodium sulfate-mag sulfate-kcl",
+      "category": "LAXATIVES - DRUGS FOR CONSTIPATION",
+      "tier_after": "",
+      "restrictions_before": [
+        "CE copay exception"
+      ],
+      "restrictions_after": [
+        "CE copay exception",
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "RELTONE ORAL CAPSULE 200 MG, 400 MG",
+      "generic": "ursodiol",
+      "category": "MISCELLANEOUS",
+      "tier_after": "NF",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "SUCRAID ORAL SOLUTION 8500 UNIT/ML",
+      "generic": "sacrosidase",
+      "category": "MISCELLANEOUS",
+      "tier_after": "NPSP",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "mg pantoprazole sodium oral packet 40 mg",
+      "generic": "",
+      "category": "AND STOMACH ACID",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "CAVERJECT IMPULSE(2 CARTRIDGE)",
+      "generic": "",
+      "category": "ERECTILE DYSFUNCTION",
+      "tier_after": "",
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "INTRACAVERNOSAL CARTRIDGE KIT 10 MCG, 20 MCG",
+      "generic": "alprostadil (vasodilator)",
+      "category": "ERECTILE DYSFUNCTION",
+      "tier_after": "NP",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "EDEX (2 CARTRIDGE) INTRACAVERNOSAL CARTRIDGE KIT 10 MCG, 20 MCG",
+      "generic": "alprostadil (vasodilator)",
+      "category": "ERECTILE DYSFUNCTION",
+      "tier_after": "NP",
+      "restrictions_after": [
+        "QL",
+        "SPC"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "EDEX (2 CARTRIDGE) INTRACAVERNOSAL CARTRIDGE KIT 40 MCG",
+      "generic": "alprostadil (vasodilator)",
+      "category": "ERECTILE DYSFUNCTION",
+      "tier_after": "NP",
+      "restrictions_after": [
+        "QL",
+        "SPC"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "EDEX (6 CARTRIDGE) INTRACAVERNOSAL CARTRIDGE KIT 10 MCG, 20 MCG, 40 MCG",
+      "generic": "alprostadil (vasodilator)",
+      "category": "ERECTILE DYSFUNCTION",
+      "tier_after": "NP",
+      "restrictions_after": [
+        "QL",
+        "SPC"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "tadalafil oral tablet 10 mg",
+      "generic": "",
+      "category": "ERECTILE DYSFUNCTION",
+      "tier_after": "PG",
+      "restrictions_before": [
+        "QL",
+        "SPC"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "mg, 15 mg, 5 mg",
+      "generic": "",
+      "category": "URINARY INCONTINENCE",
+      "tier_after": "",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "FIBRYGA INTRAVENOUS SOLUTION RECONSTITUTED 1 GM, 2 GM",
+      "generic": "fibrinogen concentrate (human)",
+      "category": "BLEEDING DISORDERS AGENTS",
+      "tier_after": "NPSP",
+      "restrictions_after": [
+        "PA"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "RIASTAP INTRAVENOUS SOLUTION RECONSTITUTED 1 GM",
+      "generic": "fibrinogen concentrate (human)",
+      "category": "BLEEDING DISORDERS AGENTS",
+      "tier_after": "NPSP",
+      "restrictions_after": [
+        "PA"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "EPYSQLI INTRAVENOUS SOLUTION 300 MG/30ML",
+      "generic": "eculizumab-aagh",
+      "category": "PAROXYSMAL NOCTURNAL HEMOGLOBINURIA",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "FABHALTA ORAL CAPSULE 200 MG",
+      "generic": "iptacopan hcl",
+      "category": "PAROXYSMAL NOCTURNAL HEMOGLOBINURIA",
+      "tier_after": "NPSP",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "AVTOZMA SUBCUTANEOUS SOLUTION PREFILLED SYRINGE 162 MG/0.9ML",
+      "generic": "tocilizumab-anoh",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "PA"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "BIMZELX SUBCUTANEOUS SOLUTION AUTO-INJECTOR 320 MG/2ML",
+      "generic": "bimekizumab-bkzx",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "CIMZIA (2 SYRINGE) SUBCUTANEOUS PREFILLED SYRINGE KIT 200 MG/ML",
+      "generic": "certolizumab pegol",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": [
+        "PA",
+        "ST",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "CIMZIA-STARTER SUBCUTANEOUS PREFILLED SYRINGE KIT 200 MG/ML",
+      "generic": "certolizumab pegol",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "PA",
+        "ST",
+        "QL"
+      ],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "SYRINGE KIT 10 MG/0.2ML, 20 MG/0.4ML, 40 MG/0.4ML, 40 MG/0.8ML",
+      "generic": "adalimumab-adbm",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "NF",
+      "restrictions_before": [
+        "PA"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ENBREL SUBCUTANEOUS SOLUTION 25 MG/0.5ML",
+      "generic": "etanercept",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": [
+        "PA",
+        "ST",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "ENBREL SUBCUTANEOUS SOLUTION PREFILLED SYRINGE 25 MG/0.5ML",
+      "generic": "etanercept",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "PA",
+        "ST",
+        "QL"
+      ],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "HYRIMOZ SUBCUTANEOUS SOLUTION AUTO-INJECTOR 40 MG/0.4ML",
+      "generic": "adalimumab-adaz",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": [
+        "PA",
+        "ST",
+        "QL",
+        "N8"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "HYRIMOZ SUBCUTANEOUS SOLUTION AUTO-INJECTOR 80 MG/0.8ML",
+      "generic": "adalimumab-adaz",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "PA",
+        "ST",
+        "QL",
+        "N8"
+      ],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "NUCALA SUBCUTANEOUS SOLUTION PREFILLED SYRINGE 100 MG/ML",
+      "generic": "mepolizumab",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "NUCALA SUBCUTANEOUS SOLUTION RECONSTITUTED 100 MG",
+      "generic": "mepolizumab",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "NF",
+      "restrictions_before": [
+        "PA"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "OLUMIANT ORAL TABLET 1 MG, 2 MG, 4 MG",
+      "generic": "baricitinib",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "OMLYCLO SUBCUTANEOUS SOLUTION PREFILLED SYRINGE 150 MG/ML, 300 MG/2ML, 75 MG/0.5ML",
+      "generic": "omalizumab-igec",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "NF",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "OTEZLA ORAL TABLET 30 MG",
+      "generic": "apremilast",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "OTEZLA ORAL TABLET THERAPY PACK 10 & 20 & 30 MG",
+      "generic": "apremilast",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "SKYRIZI SUBCUTANEOUS SOLUTION PREFILLED SYRINGE 150 MG/ML, 55 MG/0.37ML",
+      "generic": "risankizumab-rzaa",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "TREMFYA PEN SUBCUTANEOUS SOLUTION AUTO- INJECTOR 100 MG/ML",
+      "generic": "guselkumab",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "TREMFYA PEN SUBCUTANEOUS SOLUTION AUTO- INJECTOR 200 MG/2ML",
+      "generic": "guselkumab",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_after": "PSP",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "JOENJA ORAL TABLET 40 MG, 50 MG, 70 MG",
+      "generic": "leniolisib phosphate",
+      "category": "IMMUNOMODULATORS",
+      "tier_after": "NF",
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "LISRAYA ORAL TABLET 30 MG",
+      "generic": "brepocitinib tosylate",
+      "category": "MISCELLANEOUS",
+      "tier_after": "NF",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "folic acid oral solution 0.2 mg/ml",
+      "generic": "",
+      "category": "VITAMINS - VITAMINS AND SUPPLEMENTS",
+      "tier_after": "NF",
+      "restrictions_before": [
+        "N8"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "flunisolide nasal solution 25 mcg/act (0.025%)",
+      "generic": "",
+      "category": "MISCELLANEOUS",
+      "tier_after": "PG",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "ADDED",
+      "name": "theophylline oral elixir 80 mg/15ml",
+      "generic": "",
+      "category": "XANTHINES - DRUGS TO TREAT COPD",
+      "tier_after": "PG",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "tretinoin microsphere external gel 0.04 %, 0.1 %",
+      "generic": "",
+      "category": "DERMATOLOGY, ACNE",
+      "tier_after": "PG",
+      "restrictions_before": [
+        "AL"
+      ],
+      "restrictions_after": [
+        "PA",
+        "N8",
+        "AL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "tretinoin microsphere pump external gel 0.06 %",
+      "generic": "",
+      "category": "DERMATOLOGY, ACNE",
+      "tier_after": "PG",
+      "restrictions_after": [
+        "AL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "calcipotriene external foam 0.005 %",
+      "generic": "",
+      "category": "DERMATOLOGY, ANTIPSORIATICS",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "ST",
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "tazarotene (Trilitas External Gel 0.1 %)",
+      "generic": "",
+      "category": "DERMATOLOGY, ANTIPSORIATICS",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "ADQUEY EXTERNAL OINTMENT 1 %",
+      "generic": "difamilast",
+      "category": "DERMATOLOGY, ATOPIC DERMATITIS",
+      "tier_after": "NF",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "betamethasone dipropionate aug external ointment 0.05 %",
+      "generic": "",
+      "category": "DERMATOLOGY, CORTICOSTEROIDS",
+      "tier_after": "PG",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "clobetasol prop emollient base external cream 0.05 %",
+      "generic": "",
+      "category": "DERMATOLOGY, CORTICOSTEROIDS",
+      "tier_after": "NP",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "desoximetasone external ointment 0.05 %",
+      "generic": "",
+      "category": "DERMATOLOGY, CORTICOSTEROIDS",
+      "tier_after": "NF",
+      "restrictions_before": [
+        "QL"
+      ],
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "halobetasol propionate external cream 0.05 %",
+      "generic": "",
+      "category": "DERMATOLOGY, CORTICOSTEROIDS",
+      "tier_after": "NP",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "TIER_CHANGED",
+      "name": "halobetasol propionate external foam 0.05 %",
+      "generic": "",
+      "category": "DERMATOLOGY, CORTICOSTEROIDS",
+      "tier_before": "NF",
+      "tier_after": "PG",
+      "restrictions_after": []
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "LEXETTE EXTERNAL FOAM 0.05 %",
+      "generic": "halobetasol propionate",
+      "category": "DERMATOLOGY, CORTICOSTEROIDS",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "LEVULAN KERASTICK EXTERNAL SOLUTION RECONSTITUTED 20 %",
+      "generic": "aminolevulinic acid hcl",
+      "category": "MUCOUS MEMBRANE",
+      "tier_after": "NPSP",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ],
+      "restrictions_after": [
+        "QL"
+      ]
+    },
+    {
+      "change": "RESTRICTION_CHANGED",
+      "name": "CIPRO HC OTIC SUSPENSION 0.2-1 %",
+      "generic": "ciprofloxacin- hydrocortisone",
+      "category": "MOUTH/THROAT/DENTAL AGENTS",
+      "tier_after": "NF",
+      "restrictions_before": [],
+      "restrictions_after": [
+        "N8"
+      ]
+    },
+    {
+      "change": "ADDED",
+      "name": "CLOTIC OTIC SOLUTION 1 %",
+      "generic": "clotrimazole",
+      "category": "MOUTH/THROAT/DENTAL AGENTS",
+      "tier_after": "NF",
+      "restrictions_after": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "MITIGARE ORAL CAPSULE 0.6 MG",
+      "generic": "colchicine",
+      "category": "GOUT",
+      "tier_before": "NF",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "amoxicillin oral suspension reconstituted 125 mg/5ml, 250",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_before": "PG",
+      "restrictions_before": [
+        "N8"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "amoxicillin oral suspension reconstituted 200 mg/5ml, 400",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_before": "PG",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "28.5 mg/5ml, 250-62.5 mg/5ml, 400-57 mg/5ml, 600-42.9 mg/5ml",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_before": "",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "amoxicillin-pot clavulanate oral tablet 250-125 mg, 500-125 mg",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_before": "PG",
+      "restrictions_before": [
+        "N8"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "amoxicillin-pot clavulanate oral tablet 875-125 mg",
+      "generic": "",
+      "category": "PENICILLINS - DRUGS TO TREAT INFECTIONS",
+      "tier_before": "PG",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "fulvestrant intramuscular solution prefilled syringe 250 mg/5ml",
+      "generic": "",
+      "category": "HORMONAL ANTINEOPLASTIC AGENTS",
+      "tier_before": "PSP",
+      "restrictions_before": [
+        "PA"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "nilotinib d-tartrate oral capsule 150 mg, 200 mg, 50 mg",
+      "generic": "",
+      "category": "KINASE INHIBITORS",
+      "tier_before": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "N8"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "TRUQAP ORAL TABLET 200 MG",
+      "generic": "capivasertib",
+      "category": "KINASE INHIBITORS",
+      "tier_before": "",
+      "restrictions_before": [
+        "CE copay exception"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "TRUQAP ORAL TABLET THERAPY PACK 160 MG, 200 MG",
+      "generic": "capivasertib",
+      "category": "KINASE INHIBITORS",
+      "tier_before": "",
+      "restrictions_before": [
+        "CE copay exception",
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "mg losartan potassium-hctz oral tablet 100-12.5 mg, 100-25 mg, 50-",
+      "generic": "",
+      "category": "PRESSURE",
+      "tier_before": "PG",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "40-25 mg",
+      "generic": "",
+      "category": "PRESSURE",
+      "tier_before": "",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "atorvastatin calcium oral tablet 40 mg",
+      "generic": "",
+      "category": "DRUGS TO TREAT HIGH CHOLESTEROL",
+      "tier_before": "PG",
+      "restrictions_before": [
+        "N8"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "atorvastatin calcium oral tablet 80 mg",
+      "generic": "",
+      "category": "DRUGS TO TREAT HIGH CHOLESTEROL",
+      "tier_before": "PG",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "nisoldipine er oral tablet extended release 24 hour 17 mg, 34 mg,",
+      "generic": "",
+      "category": "HIGH BLOOD PRESSURE AND HEART CONDITIONS",
+      "tier_before": "PG",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "8.5 mg",
+      "generic": "",
+      "category": "HIGH BLOOD PRESSURE AND HEART CONDITIONS",
+      "tier_before": "",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "NORPRAMIN ORAL TABLET 10 MG, 25 MG",
+      "generic": "desipramine hcl",
+      "category": "ANTIDEPRESSANTS - DRUGS TO TREAT DEPRESSION",
+      "tier_before": "NP",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "nortriptyline hcl oral capsule 10 mg, 25 mg, 50 mg, 75 mg",
+      "generic": "",
+      "category": "ANTIDEPRESSANTS - DRUGS TO TREAT DEPRESSION",
+      "tier_before": "PG",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "trazodone hcl oral tablet 100 mg, 150 mg, 50 mg",
+      "generic": "",
+      "category": "ANTIDEPRESSANTS - DRUGS TO TREAT DEPRESSION",
+      "tier_before": "PG",
+      "restrictions_before": [
+        "N8"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "RITALIN LA ORAL CAPSULE EXTENDED RELEASE 24 HOUR 10 MG, 30 MG",
+      "generic": "methylphenidate hcl",
+      "category": "DRUGS TO TREAT ADHD",
+      "tier_before": "NP",
+      "restrictions_before": [
+        "QL"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "mg/ml glatiramer acetate (Glatopa Subcutaneous Solution Prefilled Syringe 20 Mg/Ml)",
+      "generic": "",
+      "category": "AVONEX PREFILLED INTRAMUSCULAR PREFILLED",
+      "tier_before": "PSP",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "testosterone cypionate intramuscular solution 100 mg/ml, 200",
+      "generic": "",
+      "category": "HORMONES",
+      "tier_before": "PG",
+      "restrictions_before": [
+        "PA"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "mg/ml testosterone enanthate intramuscular solution 200 mg/ml",
+      "generic": "",
+      "category": "HORMONES",
+      "tier_before": "PG",
+      "restrictions_before": [
+        "PA",
+        "N8"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "RIOMET ORAL SOLUTION 500 MG/5ML",
+      "generic": "metformin hcl",
+      "category": "ANTIDIABETICS, BIGUANIDE",
+      "tier_before": "NF",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "dapaglifloz base-metformin er oral tablet extended release 24",
+      "generic": "",
+      "category": "COMBINATIONS",
+      "tier_before": "PG",
+      "restrictions_before": [
+        "ST"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "HOUR 10-1000 MG, 10-500 MG, 5-1000 MG, 5-500 MG",
+      "generic": "dapagliflozin base-metformin",
+      "category": "COMBINATIONS",
+      "tier_before": "NP",
+      "restrictions_before": [
+        "ST"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "XIGDUO XR ORAL TABLET EXTENDED RELEASE 24 HOUR 2.5-1000 MG",
+      "generic": "dapagliflozin base-metformin",
+      "category": "COMBINATIONS",
+      "tier_before": "PB",
+      "restrictions_before": [
+        "ST"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "teriparatide subcutaneous solution pen-injector 560 mcg/2.24ml",
+      "generic": "",
+      "category": "CALCIUM REGULATORS, PARATHYROID HORMONES",
+      "tier_before": "PSP",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "EMBECTA INSULIN SYR ULTRAFINE 30G X 1/2\" 0.3 ML,",
+      "generic": "",
+      "category": "DIABETIC SUPPLIES",
+      "tier_before": "",
+      "restrictions_before": [],
+      "watch_tickers": [],
+      "watch_labels": [
+        "Insulin (category)"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "30G X 1/2\" 0.5 ML, 30G X 1/2\" 1 ML, 31G X 15/64\" 0.3 ML,",
+      "generic": "",
+      "category": "DIABETIC SUPPLIES",
+      "tier_before": "",
+      "restrictions_before": [
+        "N8"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "31G X 15/64\" 0.5 ML, 31G X 15/64\" 1 ML, 31G X 5/16\" 0.3 ML, 31G X 5/16\" 0.5 ML, 31G X 5/16\" 1 ML",
+      "generic": "insulin syringe-needle u-100",
+      "category": "DIABETIC SUPPLIES",
+      "tier_before": "PB",
+      "restrictions_before": [
+        "N8"
+      ],
+      "watch_tickers": [],
+      "watch_labels": [
+        "Insulin (category)"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "dexamethasone oral tablet 1.5 mg",
+      "generic": "",
+      "category": "INFLAMMATORY RESPONSE",
+      "tier_before": "PG",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "prednisone oral tablet delayed release 1 mg, 2 mg",
+      "generic": "",
+      "category": "INFLAMMATORY RESPONSE",
+      "tier_before": "PG",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "EVEXITHROID ORAL TABLET 120 MG, 15 MG, 180 MG, 30 MG, 45 MG, 60 MG, 75 MG, 90 MG",
+      "generic": "thyroid",
+      "category": "LEVELS",
+      "tier_before": "NF",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "PROTONIX ORAL PACKET 40 MG",
+      "generic": "pantoprazole sodium",
+      "category": "AND STOMACH ACID",
+      "tier_before": "NF",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "CAVERJECT IMPULSE INTRACAVERNOSAL KIT 10 MCG, 20 MCG",
+      "generic": "alprostadil (vasodilator)",
+      "category": "ERECTILE DYSFUNCTION",
+      "tier_before": "NP",
+      "restrictions_before": [
+        "QL",
+        "SPC"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "EDEX (2 CARTRIDGE) INTRACAVERNOSAL KIT 10 MCG, 20 MCG",
+      "generic": "alprostadil (vasodilator)",
+      "category": "ERECTILE DYSFUNCTION",
+      "tier_before": "NP",
+      "restrictions_before": [
+        "QL",
+        "SPC"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "EDEX (6 CARTRIDGE) INTRACAVERNOSAL KIT 10 MCG, 20 MCG, 40 MCG",
+      "generic": "alprostadil (vasodilator)",
+      "category": "ERECTILE DYSFUNCTION",
+      "tier_before": "NP",
+      "restrictions_before": [
+        "QL",
+        "SPC"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "FIBRYGA INTRAVENOUS SOLUTION RECONSTITUTED , 2 GM",
+      "generic": "fibrinogen concentrate (human)",
+      "category": "BLEEDING DISORDERS AGENTS",
+      "tier_before": "NPSP",
+      "restrictions_before": [
+        "PA"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "RIASTAP INTRAVENOUS SOLUTION RECONSTITUTED",
+      "generic": "fibrinogen concentrate (human)",
+      "category": "BLEEDING DISORDERS AGENTS",
+      "tier_before": "NPSP",
+      "restrictions_before": [
+        "PA"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "SKYRIZI SUBCUTANEOUS SOLUTION PREFILLED SYRINGE 150 MG/ML",
+      "generic": "risankizumab-rzaa",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_before": "PSP",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "SKYRIZI SUBCUTANEOUS SOLUTION PREFILLED SYRINGE 55 MG/0.37ML",
+      "generic": "risankizumab-rzaa",
+      "category": "ALLERGENIC EXTRACTS",
+      "tier_before": "PSP",
+      "restrictions_before": [
+        "PA"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "JOENJA ORAL TABLET 70 MG",
+      "generic": "leniolisib phosphate",
+      "category": "IMMUNOMODULATORS",
+      "tier_before": "NF",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "potassium chloride oral packet 40 meq",
+      "generic": "",
+      "category": "ELECTROLYTES",
+      "tier_before": "NF",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "BEPREVE OPHTHALMIC SOLUTION 1.5 %",
+      "generic": "bepotastine besilate",
+      "category": "ANTIALLERGICS - DRUGS TO TREAT ALLERGIES",
+      "tier_before": "NF",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "ISTALOL OPHTHALMIC SOLUTION 0.5 %",
+      "generic": "timolol maleate",
+      "category": "TREAT GLAUCOMA",
+      "tier_before": "NF",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "ALREX OPHTHALMIC SUSPENSION 0.2 %",
+      "generic": "loteprednol etabonate",
+      "category": "INFLAMMATION",
+      "tier_before": "NF",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "INVELTYS OPHTHALMIC SUSPENSION 1 %",
+      "generic": "loteprednol etabonate",
+      "category": "INFLAMMATION",
+      "tier_before": "NF",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "qc all day allergy relief oral capsule 10 mg",
+      "generic": "",
+      "category": "ANTIHISTAMINES - DRUGS TO TREAT ALLERGIES",
+      "tier_before": "PG",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "mg theophylline oral elixir 80 mg/15ml",
+      "generic": "",
+      "category": "XANTHINES - DRUGS TO TREAT COPD",
+      "tier_before": "PG",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "EPIDUO FORTE EXTERNAL GEL 0.3-2.5 %",
+      "generic": "adapalene- benzoyl peroxide",
+      "category": "DERMATOLOGY, ACNE",
+      "tier_before": "PB",
+      "restrictions_before": [
+        "PA",
+        "AL"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "ICOTYDE ORAL TABLET 200 MG",
+      "generic": "icotrokinra hcl",
+      "category": "DERMATOLOGY, ANTIPSORIATICS",
+      "tier_before": "NF",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "VECTICAL EXTERNAL OINTMENT 3 MCG/GM",
+      "generic": "calcitriol",
+      "category": "DERMATOLOGY, ANTIPSORIATICS",
+      "tier_before": "NF",
+      "restrictions_before": [
+        "PA",
+        "QL"
+      ]
+    },
+    {
+      "change": "REMOVED",
+      "name": "clobetasol propionate e external cream 0.05 %",
+      "generic": "",
+      "category": "DERMATOLOGY, CORTICOSTEROIDS",
+      "tier_before": "NP",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "MIRVASO EXTERNAL GEL 0.33 %",
+      "generic": "brimonidine tartrate",
+      "category": "DERMATOLOGY, ROSACEA",
+      "tier_before": "NF",
+      "restrictions_before": []
+    },
+    {
+      "change": "REMOVED",
+      "name": "nystatin mouth/throat suspension 100000 unit/ml",
+      "generic": "",
+      "category": "MOUTH/THROAT/DENTAL AGENTS",
+      "tier_before": "PG",
+      "restrictions_before": []
+    }
+  ]
+}

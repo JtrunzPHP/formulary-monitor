@@ -1,0 +1,61 @@
+{
+  "id": "optum-formulary-updates-page",
+  "stamp": "20261202-113206",
+  "previous": "20261201-032933",
+  "kind": "update",
+  "lines_added": 12,
+  "lines_removed": 0,
+  "added": [
+    {
+      "line": 14,
+      "text": "Contact sales"
+    },
+    {
+      "line": 15,
+      "text": "Go back to options"
+    },
+    {
+      "line": 16,
+      "text": "Contact our sales team"
+    },
+    {
+      "line": 21,
+      "text": "Get in touch"
+    },
+    {
+      "line": 23,
+      "text": "Connect with us for solutions or services."
+    },
+    {
+      "line": 25,
+      "text": "Customer sign-in"
+    },
+    {
+      "line": 26,
+      "text": "Access our customer portals."
+    },
+    {
+      "line": 27,
+      "text": "Optum Provider Portal Optum Pay All Sign-in Portals"
+    },
+    {
+      "line": 28,
+      "text": "Support and resources"
+    },
+    {
+      "line": 29,
+      "text": "Manage your account, find resources and more."
+    },
+    {
+      "line": 30,
+      "text": "Payer lists Enrollment forms Product Support portals Claims"
+    },
+    {
+      "line": 31,
+      "text": "Rx Prior Authorization Join Our Team All Support"
+    }
+  ],
+  "removed": [],
+  "watchlist_in_added": [],
+  "watchlist_in_removed": []
+}
