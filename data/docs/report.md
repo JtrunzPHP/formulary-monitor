@@ -2,7 +2,7 @@ Known-answer checks: 19 passed, 0 failed, 0 skipped
 
 # Formulary monitor: commercial documents report
 
-Generated 2026-12-02T11:32:18.923Z
+Generated 2026-12-03T15:32:49.039Z
 
 ## 2026 Advanced Control Plan, Aetna (aetna-acp-2026)
 Parser: aetna-guide; rows 4569, problems 0, watchlist rows 166; latest diff 20261022-212410_to_20261202-113129.diff.json with 242 changes
