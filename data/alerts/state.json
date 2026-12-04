@@ -45,7 +45,7 @@
     "aetna-soc-acp-20260401-soc-for-04-01-26-advance": "20261116-201129",
     "aetna-soc-acp-20260701-soc-for-07-01-26-advance": "20261116-201129",
     "aetna-soc-acp-20261001-soc-for-10-01-26-advance": "20261116-201129",
-    "aetna-soc-acp-20270101-soc-for-01-01-27-advance": "20261116-201130",
+    "aetna-soc-acp-20270101-soc-for-01-01-27-advance": "20261204-211940",
     "aetna-soc-sc-20240101": "20261116-201130",
     "aetna-soc-sc-20240401": "20261116-201130",
     "aetna-soc-sc-20240701": "20261116-201131",
@@ -92,7 +92,7 @@
   "partd": {
     "last_tag": "20261008_to_20261118"
   },
-  "last_sent": "2026-12-02T11:32:44.506Z",
+  "last_sent": "2026-12-04T21:20:09.432Z",
   "editions": {
     "aetna-acp-2026>aetna-acp-2027": "{\"NOW_NOT_COVERED\":19,\"REMOVED\":24,\"TIER_CHANGED\":5,\"RESTRICTION_CHANGED\":102,\"NOW_COVERED\":21,\"ADDED\":31}",
     "aetna-acp-official-2026>aetna-acp-official-2027": "{\"REMOVED\":4431}"
