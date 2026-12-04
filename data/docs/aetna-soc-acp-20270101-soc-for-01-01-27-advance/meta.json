@@ -6,11 +6,13 @@
       "hash": "f172027bea2004ebb2dafee619af71018510b14c8f8c6a02379645f23fd6a3c2",
       "size": 1613941,
       "captured_at": "2026-11-16T20:11:30.381Z"
+    },
+    {
+      "stamp": "20261204-211940",
+      "hash": "339f83adb4a887e6f45f02a4c4e95e0873d7c1240321fcd1262812e4e4c97c57",
+      "size": 855401,
+      "captured_at": "2026-12-04T21:19:40.954Z"
     }
   ],
-  "last_checked": "2026-12-03T15:32:46.487Z",
-  "last_error": {
-    "at": "2026-11-17T21:29:55.559Z",
-    "message": "HTTP 404"
-  }
+  "last_checked": "2026-12-04T21:19:40.954Z"
 }

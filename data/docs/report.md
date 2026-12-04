@@ -2,7 +2,7 @@ Known-answer checks: 19 passed, 0 failed, 0 skipped
 
 # Formulary monitor: commercial documents report
 
-Generated 2026-12-03T15:32:49.039Z
+Generated 2026-12-04T21:19:46.805Z
 
 ## 2026 Advanced Control Plan, Aetna (aetna-acp-2026)
 Parser: aetna-guide; rows 4569, problems 0, watchlist rows 166; latest diff 20261022-212410_to_20261202-113129.diff.json with 242 changes
@@ -1111,7 +1111,7 @@ Sample rows (first 10):
 - NOT_COVERED | XELJANZ XR TAB 11MG | Non-formulary; not covered. Covered options include: Ankylosing Spondylitis: tofacitinib, tofacitinib ext-rel, ADALIMUMA… | eff October 1, 2026
 
 ## Aetna Advanced Control changes effective 2027-01-01 (SOC_for_01_01_27_Advanced_Control_Aetna.pdf) (aetna-soc-acp-20270101-soc-for-01-01-27-advance)
-Parser: aetna-soc; rows 65, problems 0, watchlist rows 14
+Parser: aetna-soc; rows 64, problems 0, watchlist rows 14
 
 Notes: {"bbox":true,"pages":17,"tables":5,"effective":"January 1, 2027"}
 

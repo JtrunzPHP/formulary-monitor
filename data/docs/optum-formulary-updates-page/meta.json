@@ -2,12 +2,6 @@
   "id": "optum-formulary-updates-page",
   "versions": [
     {
-      "stamp": "20261127-214700",
-      "hash": "3784049414015bc7dcf4067576cca6db8b3ee00f107a2fda81b887e2a9156785",
-      "size": 131664,
-      "captured_at": "2026-11-27T21:47:00.741Z"
-    },
-    {
       "stamp": "20261128-204246",
       "hash": "3e20692de19051f339b41a3808869f85a1ca189d41b2d04793d3e5613040a0e4",
       "size": 131663,
@@ -36,7 +30,13 @@
       "hash": "bc9940b3f56160955f13d9b49ecb75495ef989e4848b9b0bd550f2373d93c119",
       "size": 133903,
       "captured_at": "2026-12-03T15:32:40.951Z"
+    },
+    {
+      "stamp": "20261204-211931",
+      "hash": "f16f25a7c19cd07a3277b321c98940e22016f92b383ed08f54d6587a359d86df",
+      "size": 133905,
+      "captured_at": "2026-12-04T21:19:31.042Z"
     }
   ],
-  "last_checked": "2026-12-03T15:32:40.951Z"
+  "last_checked": "2026-12-04T21:19:31.042Z"
 }

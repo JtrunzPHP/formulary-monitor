@@ -27519,10 +27519,15 @@
           "rows": 65,
           "problems": 0,
           "watch_rows": 14
+        },
+        "20261204-211940": {
+          "rows": 64,
+          "problems": 0,
+          "watch_rows": 14
         }
       },
       "url": "https://www.aetna.com/pharmacy/JAN27QNOC_SOCs/SOC_for_01_01_27_Advanced_Control_Aetna.pdf",
-      "latest_stamp": "20261116-201130",
+      "latest_stamp": "20261204-211940",
       "watch_rows": [
         {
           "kind": "soc_change",
@@ -28333,15 +28338,6 @@
           "change_text": "Non-formulary; not covered. Covered options include: icosapent ethyl, omega-3 acid ethyl esters",
           "change": "NOT_COVERED",
           "alternatives": "icosapent ethyl, omega-3 acid ethyl esters",
-          "effective": "January 1, 2027"
-        },
-        {
-          "kind": "soc_change",
-          "suspect": false,
-          "name": "VELSIPITY",
-          "change_text": "Non-formulary; not covered. Covered options include: tofacitinib, tofacitinib ER, ADALIMUMAB­ ADAZ, ADALIMUMAB-FKJP, ENTYVIO SC, HYRIMOZ (by Cordavis), PYZCHIVA (by Cordavis), RINVOQ, SKYRIZI SC, TREMFYA SC, YESINTEK SC, ZEPOSIA",
-          "change": "NOT_COVERED",
-          "alternatives": "tofacitinib, tofacitinib ER, ADALIMUMAB­ ADAZ, ADALIMUMAB-FKJP, ENTYVIO SC, HYRIMOZ (by Cordavis), PYZCHIVA (by Cordavis), RINVOQ, SKYRIZI SC, TREMFYA SC, YESINTEK SC, ZEPOSIA",
           "effective": "January 1, 2027"
         },
         {
@@ -44935,7 +44931,7 @@
       "url": "https://business.optum.com/content/dam/noindex-resources/consumers/pdfs/guides/st-premium-um-drug-list-010127.pdf"
     }
   },
-  "generated_at": "2026-12-03T15:32:49.039Z",
+  "generated_at": "2026-12-04T21:19:46.805Z",
   "comparisons": [
     {
       "family": "aetna-acp",
