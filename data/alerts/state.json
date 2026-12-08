@@ -92,7 +92,7 @@
   "partd": {
     "last_tag": "20261008_to_20261118"
   },
-  "last_sent": "2026-12-04T21:20:09.432Z",
+  "last_sent": "2026-12-08T03:05:28.694Z",
   "editions": {
     "aetna-acp-2026>aetna-acp-2027": "{\"NOW_NOT_COVERED\":19,\"REMOVED\":24,\"TIER_CHANGED\":5,\"RESTRICTION_CHANGED\":102,\"NOW_COVERED\":21,\"ADDED\":31}",
     "aetna-acp-official-2026>aetna-acp-official-2027": "{\"REMOVED\":4431}"
