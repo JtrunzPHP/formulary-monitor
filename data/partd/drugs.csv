@@ -1364,7 +1364,7 @@ rxcui,name,tty,ingredients,brands,ndc,fda_brand,fda_generic,dosage_form,route,la
 351246,montelukast 4 MG Oral Granules,SCD,montelukast,Singulair,27241001531,MONTELUKAST SODIUM,MONTELUKAST SODIUM,GRANULE,ORAL,Ajanta Pharma USA Inc.,ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 351249,escitalopram 5 MG Oral Tablet,SCD,escitalopram,Lexapro,43547028010,Escitalopram,Escitalopram,"TABLET, FILM COATED",ORAL,"SOLCO HEALTHCARE US, LLC",ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 351250,escitalopram 20 MG Oral Tablet,SCD,escitalopram,Lexapro,43547028211,Escitalopram,Escitalopram,"TABLET, FILM COATED",ORAL,"SOLCO HEALTHCARE US, LLC",ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
-351254,metaxalone 800 MG Oral Tablet,SCD,metaxalone,Skelaxin,00527143501,Metaxalone,Metaxalone,TABLET,ORAL,"Lannett Company, Inc.",ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
+351254,metaxalone 800 MG Oral Tablet,SCD,metaxalone,Skelaxin,00527143501,Metaxalone,Metaxalone,TABLET,ORAL,Lannett Company,ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 351256,eplerenone 25 MG Oral Tablet,SCD,eplerenone,Inspra,16729029310,Eplerenone,Eplerenone,"TABLET, FILM COATED",ORAL,"Accord Healthcare, Inc.",ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 351257,eplerenone 50 MG Oral Tablet,SCD,eplerenone,Inspra,51991087833,EPLERENONE,EPLERENONE,"TABLET, FILM COATED",ORAL,"Breckenridge Pharmaceutical, Inc.",ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 351260,lansoprazole 30 MG Disintegrating Oral Tablet,SCD,lansoprazole,Prevacid,00378698288,Lansoprazole,lansoprazole,"TABLET, ORALLY DISINTEGRATING, DELAYED RELEASE",ORAL,Mylan Pharmaceuticals Inc.,ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
