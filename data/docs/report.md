@@ -2,7 +2,7 @@ Known-answer checks: 19 passed, 0 failed, 0 skipped
 
 # Formulary monitor: commercial documents report
 
-Generated 2026-12-08T23:53:28.308Z
+Generated 2026-12-10T03:53:12.311Z
 
 ## 2026 Advanced Control Plan, Aetna (aetna-acp-2026)
 Parser: aetna-guide; rows 4569, problems 0, watchlist rows 166; latest diff 20261022-212410_to_20261202-113129.diff.json with 242 changes
@@ -1623,6 +1623,61 @@ Parser: none
 ## Optum Rx Premium UM list 2027-01-01 (st-premium-um-drug-list-010127.pdf) (optum-um-20270101-st-premium-um-drug-list-)
 Parser: none
 
+
+## Optum Rx: pharmacy-passages-direct-umr-november-2026.pdf (optum-pharmacy-passages-direct-umr-november-2026)
+Parser: optum-passages; rows 51, problems 11, watchlist rows 3
+
+Notes: {"bbox":true,"pages":7,"tables":11}
+
+Problems (first 12):
+- row without date:  | typically move to a higher tier on Jan. 1 and July 1 to help reduce may move to a higher tier at any time when a generic equivalent note 
+- row without date: section below. Excluded | or products added to the New Drugs to Market exclusion products will be listed in the New Benefit Coverage for Med
+- row without date:  | generic launches
+- row without date:  | equivalent becomes available. Please note there are no generic launches at this time
+- row without date:  | New benefit coverage for medications removed from the New Drugs to Market exclusion list New Drugs to Market updates apply to all plans t
+- row without date: use | Programs Therapeutic Brand/ Select Premium Medication name Generic Tier Tier
+- row without date: PA | Prior authorization
+- row without date:  | authorization requires physicians to provide additional table only shows prior authorizations that have been as step therapy and quantity
+- row without date:  | still apply.
+- add/remove row without date:  | If you would like additional information that is not listed, please contact your Optum Rx representative.
+- add/remove row without date:  | is a registered trademark of Optum, Inc. in the U.S. and other jurisdictions. All other brand owners. Because we are continuously improvi
+
+Sample rows (first 10):
+- Agents | Bixlenvo (bictegravir- lenacapavir) tablet Bixlenvo/Sunlenca | Select 3 > 2; Premium EXC > 2 | Brand | no flags | eff 12/1/26
+- (bictegravir-lenacapavir & lenacapavir) starter pack | Select 3 > 2; Premium EXC > 2 | Brand | no flags | eff 12/1/26
+- Supplies | Pivot insulin infusion disposable pump kit | Select 3 > 2; Premium EXC > 2 | Brand | no flags | eff 11/29/26
+- Agents | Javygtor (sapropterin) 3 powder packet, tablet | Select (N/C); Premium EXC > 3 | Brand | no flags | eff 12/1/26
+- Angioedema Agents Antidepressant | Orladeyo (berotralstat) pellet pack 150mg Auvelity (dextromethorphan- | Select Tier 3; Premium Tier 3 | SP/PA/QL | eff 11/17/26
+- Agents Anti-infective | buproprion) ER tablet 30-105mg Lamprene | Select Tier 3; Premium Tier 3 | no flags | eff 10/6/26
+- Agents | (clofazimine) capsule* Vepesid (etoposide) | Select Tier 3; Premium EXC | no flags | eff 10/19/26
+- Antineoplastic Agents | capsule Zegfrovy | Select Tier 3; Premium Tier 3 | SP | eff 10/5/26
+- Antipsychotic | (sunvozertinib) tablet* Weltruza (olanzapine) | Select Tier 3; Premium EXC | SP | eff 10/12/26
+- Agents | SC injection* Bixlenvo/Sunlenca (bictegravir- | Select Tier 3; Premium EXC | no flags | eff 10/16/26
+
+Watchlist rows (up to 60 of 3):
+- [] Supplies | Pivot insulin infusion disposable pump kit | Select 3 > 2; Premium EXC > 2 | Brand | no flags | eff 11/29/26
+- [] Agents Diabetes | (baxdrostat) tablet Pivot insulin infusion | Select Tier 3; Premium Tier 3 | Brand | PA/QL | eff 11/21/26
+- [] Add Langlara (insulin glargine-aldy) pen-injector for SC injection | eff 11/1/26
+
+## Optum Rx: pharmacy-passages-ehb-november-2026.pdf (optum-pharmacy-passages-ehb-november-2026)
+Parser: optum-passages; rows 2, problems 9, watchlist rows 0
+
+Notes: {"bbox":true,"pages":3,"tables":3}
+
+Problems (first 12):
+- row without date:  | may move to a higher tier on Jan. 1. Brand there are no new uptiers at this time.
+- row without date:  | brand launches and new name medications and new strengths launch is determined after thorough review by may include Authorized Brand Alte
+- row without date:  | generic launches
+- row without date:  | Please note there are no new generic launches at this time.
+- row without date: PA | Prior authorization
+- row without date:  | Prior authorization requires physicians to provide additional clinical information to verify member benefit coverage. Please note there a
+- row without date:  | a specified timeframe.
+- row without date:  | clinical programs)
+- row without date:  | or product names are the property of their reserves the right to change specifications
+
+Sample rows (first 10):
+- Rasonque | Base Tier 4; Enhanced Tier 5 | SP/PA/QL | eff 11/1/26
+- MFlusiva | Base Tier 3; Enhanced Tier 3 | no flags | eff 12/1/26
 
 ## Edition comparison: 2026 Advanced Control Plan, Aetna -> 2027 Advanced Control Plan, Aetna
 Rows 4569 -> 4575; changes {"NOW_NOT_COVERED":19,"REMOVED":24,"TIER_CHANGED":5,"RESTRICTION_CHANGED":102,"NOW_COVERED":21,"ADDED":31}

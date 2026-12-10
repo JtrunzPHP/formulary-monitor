@@ -1,0 +1,101 @@
+{
+  "rows": [
+    {
+      "kind": "tier_change",
+      "suspect": false,
+      "therapeutic_use": "",
+      "name": "Rasonque",
+      "brand_generic": "",
+      "select": "Tier 4",
+      "premium": "Tier 5",
+      "formulary_columns": [
+        "Base",
+        "Enhanced"
+      ],
+      "status_select": "Tier 4",
+      "status_premium": "Tier 5",
+      "moved": false,
+      "excluded": false,
+      "tier_before": "Tier 4",
+      "tier_after": "Tier 4",
+      "flags": {
+        "SP": true,
+        "PA": true,
+        "ST": false,
+        "QL": true
+      },
+      "effective": "11/1/26",
+      "text": " | Rasonque | Base Tier 4; Enhanced Tier 5 | 11/1/26"
+    },
+    {
+      "kind": "tier_change",
+      "suspect": false,
+      "therapeutic_use": "",
+      "name": "MFlusiva",
+      "brand_generic": "",
+      "select": "Tier 3",
+      "premium": "Tier 3",
+      "formulary_columns": [
+        "Base",
+        "Enhanced"
+      ],
+      "status_select": "Tier 3",
+      "status_premium": "Tier 3",
+      "moved": false,
+      "excluded": false,
+      "tier_before": "Tier 3",
+      "tier_after": "Tier 3",
+      "flags": {
+        "SP": false,
+        "PA": false,
+        "ST": false,
+        "QL": false
+      },
+      "effective": "12/1/26",
+      "text": " | MFlusiva | Base Tier 3; Enhanced Tier 3 | 12/1/26"
+    }
+  ],
+  "problems": [
+    {
+      "problem": "row without date",
+      "text": " | may move to a higher tier on Jan. 1. Brand there are no new uptiers at this time."
+    },
+    {
+      "problem": "row without date",
+      "text": " | brand launches and new name medications and new strengths launch is determined after thorough review by may include Authorized Brand Alternatives.* there are no new brand launches or strengths Brand Alternatives (ABA), also referred to as Authorized company or another company. Although it does not have"
+    },
+    {
+      "problem": "row without date",
+      "text": " | generic launches"
+    },
+    {
+      "problem": "row without date",
+      "text": " | Please note there are no new generic launches at this time."
+    },
+    {
+      "problem": "row without date",
+      "text": "PA | Prior authorization"
+    },
+    {
+      "problem": "row without date",
+      "text": " | Prior authorization requires physicians to provide additional clinical information to verify member benefit coverage. Please note there are no additions or removals of this restriction at this time."
+    },
+    {
+      "problem": "row without date",
+      "text": " | a specified timeframe."
+    },
+    {
+      "problem": "row without date",
+      "text": " | clinical programs)"
+    },
+    {
+      "problem": "row without date",
+      "text": " | or product names are the property of their reserves the right to change specifications"
+    }
+  ],
+  "notes": {
+    "bbox": true,
+    "pages": 3,
+    "tables": 3
+  }
+}

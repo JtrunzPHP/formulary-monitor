@@ -1,0 +1,54 @@
+{
+  "id": "optum-pharmacy-passages-direct-umr-november-2026",
+  "stamp": "20261210-035311",
+  "previous": null,
+  "kind": "baseline",
+  "lines_total": 245,
+  "watchlist_in_document": [
+    {
+      "line": 52,
+      "tickers": [],
+      "labels": [
+        "Insulin (category)"
+      ],
+      "text": "Pivot insulin infusion",
+      "context": [
+        "(bictegravir-lenacapavir & Brand 3>2 EXC > 2 12/1/26",
+        "lenacapavir) starter pack",
+        "Pivot insulin infusion",
+        "Diabetes Supplies Brand 3>2 EXC > 2 11/29/26",
+        "disposable pump kit"
+      ]
+    },
+    {
+      "line": 174,
+      "tickers": [],
+      "labels": [
+        "Insulin (category)"
+      ],
+      "text": "Pivot insulin",
+      "context": [
+        "Brand Tier 3 Tier 3 --- X --- X 11/21/26",
+        "Agents (baxdrostat) tablet",
+        "Pivot insulin",
+        "Diabetes infusion",
+        "Brand Tier 2 Tier 2 --- --- --- --- 11/29/26"
+      ]
+    },
+    {
+      "line": 222,
+      "tickers": [],
+      "labels": [
+        "Insulin (category)"
+      ],
+      "text": "Langlara (insulin glargine-aldy)",
+      "context": [
+        "utilization management such as prior authorizations and quantity limits may still apply.",
+        "Therapeutic use Medication name Add/Remove Effective date",
+        "Langlara (insulin glargine-aldy)",
+        "Antidiabetic Agents Add 11/1/26",
+        "pen-injector for SC injection"
+      ]
+    }
+  ]
+}

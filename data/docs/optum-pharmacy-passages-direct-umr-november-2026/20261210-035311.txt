@@ -1,0 +1,363 @@
+Pharmacy Passages
+Formulary update
+November 2026
+
+
+
+
+The following formulary decisions and updates apply to
+Optum Rx® commercial business.
+The Optum Rx Business Committee meets monthly to evaluate tier placements and new prescription products
+approved by the Food and Drug Administration (FDA). This committee makes decisions based on information
+and recommendations from the Optum Rx National Pharmacy & Therapeutics Committee, comprised of
+independent physician providers and pharmacists.
+The following are the strategic clinical decisions made in the past month. Your actual plan's copays and/or
+coinsurance may differ from those indicated depending on the selected plan design, which determines coverage
+and pharmacy provider(s). Refer to your benefit plan documents to make sure the listed medications are included
+in your benefit.
+Please note:
+If your plan includes Specialty Pharmacy (SP), your members may obtain specialty products from Optum
+Specialty Pharmacy for your plan’s designated copay or coinsurance. If your plan does not include SP, your
+members may purchase self-injectable and oral specialty medications from retail pharmacies, or specialty
+products may be covered under your medical plan. Specialty program medications may be limited to a 30-day
+supply depending on plan design. Please consult your plan coverage documents.
+
+
+
+
+Available formularies
+ Premium: Three tier formulary with generic drugs included in tier 1. Some drugs may be excluded from the
+          Premium Formulary due to our strate gic evaluation of the market, utilization, quality outcomes and
+          total cost of care.
+Select:     Three tier formulary with generic drugs included in tier 1, preferred brand name drugs included in
+            tier 2 and non-preferred drugs included in tier 3. Many tier 3 drugs have lower-cost options in
+            tier 1 or 2.
+
+
+   Key
+   SP: Specialty pharmacy         PA: Prior authorization       ST: Step therapy        QL: Quantity limit
+FDA approves new orphan drug Voceryq
+On Oct. 30, 2026, the FDA approved Voceryq (doruxapapogene ralaplasmid/lalikinogene sifuplasmid-gxfd) to
+reduce the frequency of surgical papilloma excisions in adults with recurrent respiratory papillomatosis (RRP).
+RRP is a rare, chronic disease primarily caused by human papillomavirus (HPV) types 6 and 11 that results in
+recurrent, wart-like growths called papillomas within the respiratory tract, most commonly around the larynx and
+vocal cords. These growths can cause hoarseness, chronic cough and voice changes, and in severe cases may
+lead to breathing difficulties. Surgical removal of papillomas has traditionally been the primary treatment for RRP;
+however, the growths frequently recur and may require repeated procedures. Voceryq is the first plasmid DNA-
+based immunotherapy approved in the U.S. and is designed to generate an immune response against HPV-6 and
+HPV-11, addressing the underlying viral cause of RRP.
+The Optum Rx National Pharmacy & Therapeutics Committee is thoroughly assessing Voceryq for clinical value
+and safety. Afterwards, Optum Rx will determine its place on Optum Rx standard formularies.
+
+
+
+
+Down-tiers
+Medications may move to a lower tier throughout the year, helping members take immediate advantage
+of cost savings.
+
+                                                             Brand/         Select        Premium         Effective
+   Therapeutic use              Medication name
+                                                             Generic         Tier           Tier            date
+                          Bixlenvo (bictegravir-
+                                                              Brand          3>2          EXC > 2          12/1/26
+                          lenacapavir) tablet
+
+ Antiviral Agents         Bixlenvo/Sunlenca
+                          (bictegravir-lenacapavir &          Brand          3>2          EXC > 2          12/1/26
+                          lenacapavir) starter pack
+
+                          Pivot insulin infusion
+ Diabetes Supplies                                            Brand          3>2          EXC > 2         11/29/26
+                          disposable pump kit
+
+                          Javygtor (sapropterin)
+ Metabolic Agents                                             Brand        3 (N/C)        EXC > 3          12/1/26
+                          powder packet, tablet
+
+EXC: Excluded
+
+
+
+
+Up-tiers
+Medications typically move to a higher tier on Jan. 1 and July 1 to help reduce member disruption. Brand
+medications may move to a higher tier at any time when a generic equivalent becomes available.
+Please note there are no up-tiers at this time.
+
+
+
+                                                                                                                     2
+New brand launches
+New brand name medications launch throughout the year. Final coverage status is determined after medications
+are thoroughly reviewed by the Optum Rx National Pharmacy & Therapeutics Committee. New brand launches
+may include Authorized Brand Alternatives.
+
+
+                                               Select        Premium             Programs          Effective
+ Therapeutic use      Medication name
+                                                Tier           Tier       SP     PA    ST    QL      date
+
+ Angioedema         Orladeyo (berotralstat)
+                                                Tier 3        Tier 3       X      X    ---   X     11/17/26
+ Agents             pellet pack 150mg
+                    Auvelity
+ Antidepressant     (dextromethorphan-
+                                                Tier 3        Tier 3       ---   ---   ---   ---   10/6/26
+ Agents             buproprion) ER tablet
+                    30-105mg
+ Anti-infective     Lamprene
+                                                Tier 3         EXC         ---   ---   ---   ---   10/19/26
+ Agents             (clofazimine) capsule*
+
+                    Vepesid (etoposide)
+                                                Tier 3        Tier 3       X     ---   ---   ---   10/5/26
+                    capsule
+ Antineoplastic
+ Agents             Zegfrovy
+                                                Tier 3         EXC         X     ---   ---   ---   10/12/26
+                    (sunvozertinib) tablet*
+
+ Antipsychotic      Weltruza (olanzapine)
+                                                Tier 3         EXC         ---   ---   ---   ---   10/16/26
+ Agents             SC injection*
+                    Bixlenvo/Sunlenca
+                    (bictegravir-
+                    lenacapavir &               Tier 3         EXC         ---    X    ---   X     10/14/26
+                    lenacapavir) starter
+                    pack*
+                    Hibsago
+ Antiviral Agents   (bepirovirsen) prefilled
+                                                Tier 3         EXC         ---    X    ---   X     10/26/26
+                    syringe for SC
+                    injection*
+                    Prezcobix PED
+                    (darunavir-cobicistat)
+                                                Tier 3        Tier 3       ---   ---   ---   ---   10/23/26
+                    tablet for oral
+                    suspension
+ Endocrine and      Fayuvi (rebisufligene
+ Metabolic          etisparvovec-hopf) IV       Tier 3         EXC         X     ---   ---   ---   10/8/26
+ Agents             injection*
+
+ Immunological      Skyrizi (risankizumab-
+                                                Tier 3         EXC         X      X    ---   X     10/29/26
+ Agents             rzaa) infusion kit*
+
+ Metabolic          Atebrioz (zilurgisertib)
+                                                Tier 3         EXC         X     ---   ---   ---   10/6/26
+ Agents             tablet*
+ Neurological       Juvmo (tavapadon)
+                                                Tier 3         EXC         X     ---   ---   ---   10/2/26
+ Agents             tablet, titration pack*
+
+
+
+                                                                                                               3
+                                                            Select             Premium                 Programs               Effective
+ Therapeutic use            Medication name
+                                                             Tier                Tier          SP      PA        ST     QL      date
+
+                         Enzeevu (aflibercept-
+                         abzv) intravitreal                  Tier 3             EXC             X      ---       ---    ---    10/6/26
+ Ophthalmic              injection*
+ Agents
+                         Lytenava
+                         (bevacizumab-vikg)                  Tier 3             EXC             X      ---       ---    ---   10/20/26
+                         intravitreal injection*
+                         Prolastin-C (alpha1-
+ Respiratory             proteinase inhibitor
+ Agents                                                      Tier 3             Tier 3          X      X         ---    ---   11/17/26
+                         [human]) IV injection
+                         4000mg/80mL
+                         Emcitate (tiratricol)
+ Thyroid Agents          tablet for oral                     Tier 3             EXC             X      ---       ---    ---    10/8/26
+                         suspension*
+*Medications or products added to the New Drugs to Market exclusion list can remain excluded for up to six months. Updates for these
+ products will be listed in the New Benefit Coverage for Medications Removed from the New Drugs to Market Exclusion List
+ section below.
+
+EXC: Excluded
+
+
+
+
+New generic launches
+New generic medication launches occur throughout the year. Generic medications will be placed in tier 1 on the
+Select and Premium Formularies. Brand medications may move to a higher tier at any time when a generic
+equivalent becomes available.
+Please note there are no generic launches at this time
+
+
+
+
+New benefit coverage for medications removed from the
+New Drugs to Market exclusion list
+New Drugs to Market updates apply to all plans that have this exclusion list in place. New drugs can be
+maintained on this list for up to six months. Medications that are removed from this exclusion list have new benefit
+coverage as shown below.
+
+   Therapeutic                                      Brand/            Select     Premium               Programs               Effective
+                          Medication name
+       use                                          Generic            Tier        Tier          SP        PA    ST     QL      date
+
+                         Marplan
+ Antidepressant
+                         (isocarboxazid)              Brand           Tier 3        Tier 3       ---       ---    ---   ---   11/30/26
+ Agents
+                         tablet (by Lifsa)
+                         Bixlenvo
+ Antiviral
+                         (bictegravir-                Brand           Tier 2        Tier 2       ---         X    ---    X     12/1/26
+ Agents
+                         lenacapavir) tablet
+
+
+
+                                                                                                                                          4
+                                              Brand/     Select     Premium             Programs            Effective
+ Therapeutic use      Medication name
+                                              Generic     Tier        Tier       SP      PA    ST    QL       date
+
+                      Bixlenvo/Sunlenca
+                      (bictegravir-
+ Antiviral Agents     lenacapavir &            Brand      Tier 2       Tier 2    ---     X     ---   X       12/1/26
+                      lenacapavir)
+                      starter pack
+ Cardiovascular       Baxfendy
+                                               Brand      Tier 3       Tier 3    ---     X     ---   X       11/21/26
+ Agents               (baxdrostat) tablet
+                      Pivot insulin
+ Diabetes             infusion
+                                               Brand      Tier 2       Tier 2    ---     ---   ---   ---     11/29/26
+ Supplies             disposable
+                      pump kit
+ Gastrointestinal     Lynavoy
+                                               Brand      Tier 3       Tier 3     X      X     ---   X      12/23/26
+ Agents               (linerixibat) tablet
+
+
+
+
+ PA         Prior authorization
+Prior authorization requires physicians to provide additional clinical information to verify member benefit coverage.
+This table only shows prior authorizations that have been added or removed. Existing utilization management
+such as step therapy and quantity limits may still apply.
+
+
+     Therapeutic use                         Medication name                    Add/Remove            Effective date
+
+                               Hibsago (bepirovirsen) prefilled syringe
+ Anti-infective Agents                                                                 Add                 10/26/26
+                               for SC injection
+
+                               Mimrylo (rusfertide) SC injection                       Add                 11/1/26
+
+ Antineoplastic Agents         Tudriqev (vusolimogene-oderparepvec-
+                                                                                       Add                 11/1/26
+                               wtpg) injection
+
+                               Zenbexus (iberdomide) capsule                           Add                 11/1/26
+
+                               Bixlenvo (bictegravir-lenacapavir) tablet               Add                 11/1/26
+ Antiviral Agents
+                               Sunlenca (lenacapavir) tablet                     Remove                    12/1/26
+
+ Dermatological Agents         Adquey (difamilast) ointment                            Add                 11/1/26
+
+                               Waskyra (etuvetidigene autotemcel) IV
+ Hematological Agents                                                                  Add                 11/1/26
+                               injection
+
+
+
+
+                                                                                                                        5
+     Therapeutic use                      Medication name                    Add/Remove           Effective date
+
+
+                              Abrilada (adalimumab-afzb) prefilled
+ Immunological Agents                                                             Add                 10/9/26
+                              syringe kit for SC injection
+
+ Metabolic Agents             Pasatru (garetosmab-grts) IV injection              Add                 11/1/26
+
+                              Omlyclo (omalizumab-igec) prefilled
+ Respiratory Agents                                                               Add                 11/1/26
+                              syringe for SC injection
+
+                              Amerithroid (thyroid) tablet                        Add                 10/9/26
+
+                              Armour Thyroid (thyroid) tablet                     Add                 10/9/26
+
+                              Evexithroid (thyroid) tablet                        Add                 10/9/26
+
+ Thyroid Agents               Niva Thyroid (thyroid) tablet                       Add                 10/9/26
+
+                              NP Thyroid (thyroid) tablet                         Add                 10/9/26
+
+                              Renthyroid (thyroid) tablet                         Add                 10/9/26
+
+                              thyroid tablet                                      Add                 10/9/26
+
+
+
+
+ ST         Step therapy
+Step therapy directs members to try a lower-cost alternative (Step 1) before a higher-cost medication (Step 2)
+may be eligible for coverage. This table only shows step therapy that have been added or removed. Existing
+utilization management such as prior authorizations and quantity limits may still apply.
+
+
+     Therapeutic use                     Medication name                    Add/Remove            Effective date
+
+                              Langlara (insulin glargine-aldy)
+ Antidiabetic Agents                                                             Add                  11/1/26
+                              pen-injector for SC injection
+
+
+
+
+                                                                                                                 6
+ QL            Quantity limits
+Quantity limits establish the maximum quantity of a drug that is covered within a specified timeframe. This table
+only shows Quantity limits that have been added or removed. Existing utilization management such as prior
+authorizations and step therapy may still apply.
+
+
+       Therapeutic use                              Medication name                              Add/Remove                 Effective date
+
+                                      Hibsago (bepirovirsen) prefilled syringe
+ Anti-infective Agents                                                                                 Add                      10/26/26
+                                      for SC injection
+
+ Antineoplastic Agents                Mimrylo (rusfertide) SC injection                                Add                       11/1/26
+
+ Antiviral Agents                     Bixlenvo (bictegravir-lenacapavir) tablet                        Add                       11/1/26
+
+ Dermatological Agents                Adquey (difamilast) ointment                                     Add                       11/1/26
+
+                                      Omlyclo (omalizumab-igec) prefilled
+ Respiratory Agents                                                                                    Add                       11/1/26
+                                      syringe for SC injection
+
+
+
+
+                If you would like additional information that is not listed,
+                please contact your Optum Rx representative.
+
+
+
+
+Optum is a registered trademark of Optum, Inc. in the U.S. and other jurisdictions. All other brand or product names are the property of their
+respective owners. Because we are continuously improving our products and services, Optum reserves the right to change specifications
+without prior notice. Optum is an equal opportunity employer.
+
+© 2026 OptumRx, Inc. All rights reserved. WF21110258_260217 DirectandUMRNovember2026
+
+
+
+
+                                                                                                                                                 7
+

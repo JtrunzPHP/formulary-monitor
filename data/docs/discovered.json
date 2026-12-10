@@ -989,5 +989,31 @@
     "verified": "probed",
     "discovered_from": "optum-premium-um-lists",
     "found_at": "2026-11-16T20:11:22.252Z"
+  },
+  "optum-pharmacy-passages-direct-umr-november-2026": {
+    "id": "optum-pharmacy-passages-direct-umr-november-2026",
+    "pbm": "Optum Rx",
+    "owner": "business.optum.com",
+    "name": "Optum Rx: pharmacy-passages-direct-umr-november-2026.pdf",
+    "url": "https://business.optum.com/content/dam/noindex-resources/consumers/pdfs/forms/pharmacy-passages-direct-umr-november-2026.pdf",
+    "kind": "pdf",
+    "parser": "optum-passages",
+    "cadence": "monthly",
+    "verified": "discovered",
+    "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
+    "found_at": "2026-12-10T03:53:02.185Z"
+  },
+  "optum-pharmacy-passages-ehb-november-2026": {
+    "id": "optum-pharmacy-passages-ehb-november-2026",
+    "pbm": "Optum Rx",
+    "owner": "business.optum.com",
+    "name": "Optum Rx: pharmacy-passages-ehb-november-2026.pdf",
+    "url": "https://business.optum.com/content/dam/noindex-resources/consumers/pdfs/forms/pharmacy-passages-ehb-november-2026.pdf",
+    "kind": "pdf",
+    "parser": "optum-passages",
+    "cadence": "monthly",
+    "verified": "discovered",
+    "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
+    "found_at": "2026-12-10T03:53:02.185Z"
   }
 }

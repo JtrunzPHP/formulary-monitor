@@ -44929,9 +44929,1030 @@
       "parser": "none",
       "versions": {},
       "url": "https://business.optum.com/content/dam/noindex-resources/consumers/pdfs/guides/st-premium-um-drug-list-010127.pdf"
+    },
+    "optum-pharmacy-passages-direct-umr-november-2026": {
+      "id": "optum-pharmacy-passages-direct-umr-november-2026",
+      "pbm": "Optum Rx",
+      "name": "Optum Rx: pharmacy-passages-direct-umr-november-2026.pdf",
+      "parser": "optum-passages",
+      "versions": {
+        "20261210-035311": {
+          "rows": 51,
+          "problems": 11,
+          "watch_rows": 3
+        }
+      },
+      "url": "https://business.optum.com/content/dam/noindex-resources/consumers/pdfs/forms/pharmacy-passages-direct-umr-november-2026.pdf",
+      "latest_stamp": "20261210-035311",
+      "watch_rows": [
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Supplies",
+          "name": "Pivot insulin infusion disposable pump kit",
+          "brand_generic": "Brand",
+          "select": "3 > 2",
+          "premium": "EXC > 2",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "2",
+          "status_premium": "2",
+          "moved": true,
+          "excluded": false,
+          "tier_before": "3",
+          "tier_after": "2",
+          "flags": {},
+          "effective": "11/29/26",
+          "watch_tickers": [],
+          "watch_labels": [
+            "Insulin (category)"
+          ]
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Agents Diabetes",
+          "name": "(baxdrostat) tablet Pivot insulin infusion",
+          "brand_generic": "Brand",
+          "select": "Tier 3",
+          "premium": "Tier 3",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "Tier 3",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": false,
+            "PA": true,
+            "ST": false,
+            "QL": true
+          },
+          "effective": "11/21/26",
+          "watch_tickers": [],
+          "watch_labels": [
+            "Insulin (category)"
+          ]
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Langlara (insulin glargine-aldy) pen-injector for SC injection",
+          "effective": "11/1/26",
+          "watch_tickers": [],
+          "watch_labels": [
+            "Insulin (category)"
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Agents",
+          "name": "Bixlenvo (bictegravir- lenacapavir) tablet Bixlenvo/Sunlenca",
+          "brand_generic": "Brand",
+          "select": "3 > 2",
+          "premium": "EXC > 2",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "2",
+          "status_premium": "2",
+          "moved": true,
+          "excluded": false,
+          "tier_before": "3",
+          "tier_after": "2",
+          "flags": {},
+          "effective": "12/1/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "",
+          "name": "(bictegravir-lenacapavir & lenacapavir) starter pack",
+          "brand_generic": "Brand",
+          "select": "3 > 2",
+          "premium": "EXC > 2",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "2",
+          "status_premium": "2",
+          "moved": true,
+          "excluded": false,
+          "tier_before": "3",
+          "tier_after": "2",
+          "flags": {},
+          "effective": "12/1/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Supplies",
+          "name": "Pivot insulin infusion disposable pump kit",
+          "brand_generic": "Brand",
+          "select": "3 > 2",
+          "premium": "EXC > 2",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "2",
+          "status_premium": "2",
+          "moved": true,
+          "excluded": false,
+          "tier_before": "3",
+          "tier_after": "2",
+          "flags": {},
+          "effective": "11/29/26",
+          "watch_tickers": [],
+          "watch_labels": [
+            "Insulin (category)"
+          ]
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Agents",
+          "name": "Javygtor (sapropterin) 3 powder packet, tablet",
+          "brand_generic": "Brand",
+          "select": "(N/C)",
+          "premium": "EXC > 3",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "(N/C)",
+          "status_premium": "3",
+          "moved": true,
+          "excluded": true,
+          "tier_before": "(N/C)",
+          "tier_after": "(N/C)",
+          "flags": {},
+          "effective": "12/1/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": true,
+          "therapeutic_use": "Angioedema Agents Antidepressant",
+          "name": "Orladeyo (berotralstat) pellet pack 150mg Auvelity (dextromethorphan-",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "Tier 3",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "Tier 3",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": true,
+            "PA": true,
+            "ST": false,
+            "QL": true
+          },
+          "effective": "11/17/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Agents Anti-infective",
+          "name": "buproprion) ER tablet 30-105mg Lamprene",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "Tier 3",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "Tier 3",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": false,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "10/6/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": true,
+          "therapeutic_use": "Agents",
+          "name": "(clofazimine) capsule* Vepesid (etoposide)",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "EXC",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "EXC",
+          "moved": false,
+          "excluded": true,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": false,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "10/19/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Antineoplastic Agents",
+          "name": "capsule Zegfrovy",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "Tier 3",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "Tier 3",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": true,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "10/5/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": true,
+          "therapeutic_use": "Antipsychotic",
+          "name": "(sunvozertinib) tablet* Weltruza (olanzapine)",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "EXC",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "EXC",
+          "moved": false,
+          "excluded": true,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": true,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "10/12/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Agents",
+          "name": "SC injection* Bixlenvo/Sunlenca (bictegravir-",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "EXC",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "EXC",
+          "moved": false,
+          "excluded": true,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": false,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "10/16/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": true,
+          "therapeutic_use": "Antiviral Agents",
+          "name": "lenacapavir & lenacapavir) starter pack* Hibsago (bepirovirsen) prefilled",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "EXC",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "EXC",
+          "moved": false,
+          "excluded": true,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": false,
+            "PA": true,
+            "ST": false,
+            "QL": true
+          },
+          "effective": "10/14/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "",
+          "name": "syringe for SC injection* Prezcobix PED (darunavir-cobicistat)",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "EXC",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "EXC",
+          "moved": false,
+          "excluded": true,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": false,
+            "PA": true,
+            "ST": false,
+            "QL": true
+          },
+          "effective": "10/26/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Endocrine and",
+          "name": "tablet for oral suspension Fayuvi (rebisufligene",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "Tier 3",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "Tier 3",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": false,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "10/23/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Metabolic Agents Immunological",
+          "name": "etisparvovec-hopf) IV injection* Skyrizi (risankizumab-",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "EXC",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "EXC",
+          "moved": false,
+          "excluded": true,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": true,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "10/8/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Agents",
+          "name": "rzaa) infusion kit*",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "EXC",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "EXC",
+          "moved": false,
+          "excluded": true,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": true,
+            "PA": true,
+            "ST": false,
+            "QL": true
+          },
+          "effective": "10/29/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": true,
+          "therapeutic_use": "Metabolic Agents Neurological",
+          "name": "Atebrioz (zilurgisertib) tablet* Juvmo (tavapadon)",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "EXC",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "EXC",
+          "moved": false,
+          "excluded": true,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": true,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "10/6/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Agents",
+          "name": "tablet, titration pack*",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "EXC",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "EXC",
+          "moved": false,
+          "excluded": true,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": true,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "10/2/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Ophthalmic Agents",
+          "name": "Enzeevu (aflibercept- abzv) intravitreal injection* Lytenava",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "EXC",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "EXC",
+          "moved": false,
+          "excluded": true,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": true,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "10/6/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Respiratory",
+          "name": "(bevacizumab-vikg) intravitreal injection* Prolastin-C (alpha1- proteinase inhibitor",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "EXC",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "EXC",
+          "moved": false,
+          "excluded": true,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": true,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "10/20/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Agents Thyroid Agents",
+          "name": "[human]) IV injection 4000mg/80mL Emcitate (tiratricol)",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "Tier 3",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "Tier 3",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": true,
+            "PA": true,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "11/17/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "",
+          "name": "tablet for oral suspension*",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "EXC",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "EXC",
+          "moved": false,
+          "excluded": true,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": true,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "10/8/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": true,
+          "therapeutic_use": "",
+          "name": "Marplan (isocarboxazid) tablet (by Lifsa) Bixlenvo",
+          "brand_generic": "Brand",
+          "select": "Tier 3",
+          "premium": "Tier 3",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "Tier 3",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": false,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "11/30/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "",
+          "name": "(bictegravir- lenacapavir) tablet",
+          "brand_generic": "Brand",
+          "select": "Tier 2",
+          "premium": "Tier 2",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 2",
+          "status_premium": "Tier 2",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 2",
+          "tier_after": "Tier 2",
+          "flags": {
+            "SP": false,
+            "PA": true,
+            "ST": false,
+            "QL": true
+          },
+          "effective": "12/1/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Antiviral Agents Cardiovascular",
+          "name": "Bixlenvo/Sunlenca (bictegravir- lenacapavir & lenacapavir) starter pack Baxfendy",
+          "brand_generic": "Brand",
+          "select": "Tier 2",
+          "premium": "Tier 2",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 2",
+          "status_premium": "Tier 2",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 2",
+          "tier_after": "Tier 2",
+          "flags": {
+            "SP": false,
+            "PA": true,
+            "ST": false,
+            "QL": true
+          },
+          "effective": "12/1/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Agents Diabetes",
+          "name": "(baxdrostat) tablet Pivot insulin infusion",
+          "brand_generic": "Brand",
+          "select": "Tier 3",
+          "premium": "Tier 3",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "Tier 3",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": false,
+            "PA": true,
+            "ST": false,
+            "QL": true
+          },
+          "effective": "11/21/26",
+          "watch_tickers": [],
+          "watch_labels": [
+            "Insulin (category)"
+          ]
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Supplies Gastrointestinal",
+          "name": "disposable pump kit Lynavoy",
+          "brand_generic": "Brand",
+          "select": "Tier 2",
+          "premium": "Tier 2",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 2",
+          "status_premium": "Tier 2",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 2",
+          "tier_after": "Tier 2",
+          "flags": {
+            "SP": false,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "11/29/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "Agents",
+          "name": "(linerixibat) tablet",
+          "brand_generic": "Brand",
+          "select": "Tier 3",
+          "premium": "Tier 3",
+          "formulary_columns": [
+            "Select",
+            "Premium"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "Tier 3",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": true,
+            "PA": true,
+            "ST": false,
+            "QL": true
+          },
+          "effective": "12/23/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Hibsago (bepirovirsen) prefilled syringe for SC injection",
+          "effective": "10/26/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "",
+          "name": "Mimrylo (rusfertide) SC injection Tudriqev (vusolimogene-oderparepvec-",
+          "effective": "11/1/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "wtpg) injection",
+          "effective": "11/1/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "",
+          "name": "Zenbexus (iberdomide) capsule",
+          "effective": "11/1/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Bixlenvo (bictegravir-lenacapavir) tablet",
+          "effective": "11/1/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Remove",
+          "therapeutic_use": "",
+          "name": "Sunlenca (lenacapavir) tablet",
+          "effective": "12/1/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Adquey (difamilast) ointment",
+          "effective": "11/1/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents injection",
+          "name": "Waskyra (etuvetidigene autotemcel) IV",
+          "effective": "11/1/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Abrilada (adalimumab-afzb) prefilled syringe kit for SC injection",
+          "effective": "10/9/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Pasatru (garetosmab-grts) IV injection",
+          "effective": "11/1/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Omlyclo (omalizumab-igec) prefilled syringe for SC injection",
+          "effective": "11/1/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "",
+          "name": "Amerithroid (thyroid) tablet",
+          "effective": "10/9/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "",
+          "name": "Armour Thyroid (thyroid) tablet",
+          "effective": "10/9/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "",
+          "name": "Evexithroid (thyroid) tablet",
+          "effective": "10/9/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Niva Thyroid (thyroid) tablet",
+          "effective": "10/9/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "",
+          "name": "NP Thyroid (thyroid) tablet",
+          "effective": "10/9/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "",
+          "name": "Renthyroid (thyroid) tablet",
+          "effective": "10/9/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "",
+          "name": "thyroid tablet",
+          "effective": "10/9/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Langlara (insulin glargine-aldy) pen-injector for SC injection",
+          "effective": "11/1/26",
+          "watch_tickers": [],
+          "watch_labels": [
+            "Insulin (category)"
+          ]
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Hibsago (bepirovirsen) prefilled syringe for SC injection",
+          "effective": "10/26/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Mimrylo (rusfertide) SC injection",
+          "effective": "11/1/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Bixlenvo (bictegravir-lenacapavir) tablet",
+          "effective": "11/1/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Adquey (difamilast) ointment",
+          "effective": "11/1/26"
+        },
+        {
+          "kind": "add_remove",
+          "action": "Add",
+          "therapeutic_use": "Agents",
+          "name": "Omlyclo (omalizumab-igec) prefilled syringe for SC injection",
+          "effective": "11/1/26"
+        }
+      ],
+      "family": "",
+      "effective": "12/1/26"
+    },
+    "optum-pharmacy-passages-ehb-november-2026": {
+      "id": "optum-pharmacy-passages-ehb-november-2026",
+      "pbm": "Optum Rx",
+      "name": "Optum Rx: pharmacy-passages-ehb-november-2026.pdf",
+      "parser": "optum-passages",
+      "versions": {
+        "20261210-035311": {
+          "rows": 2,
+          "problems": 9,
+          "watch_rows": 0
+        }
+      },
+      "url": "https://business.optum.com/content/dam/noindex-resources/consumers/pdfs/forms/pharmacy-passages-ehb-november-2026.pdf",
+      "latest_stamp": "20261210-035311",
+      "watch_rows": [],
+      "changes": [
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "",
+          "name": "Rasonque",
+          "brand_generic": "",
+          "select": "Tier 4",
+          "premium": "Tier 5",
+          "formulary_columns": [
+            "Base",
+            "Enhanced"
+          ],
+          "status_select": "Tier 4",
+          "status_premium": "Tier 5",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 4",
+          "tier_after": "Tier 4",
+          "flags": {
+            "SP": true,
+            "PA": true,
+            "ST": false,
+            "QL": true
+          },
+          "effective": "11/1/26"
+        },
+        {
+          "kind": "tier_change",
+          "suspect": false,
+          "therapeutic_use": "",
+          "name": "MFlusiva",
+          "brand_generic": "",
+          "select": "Tier 3",
+          "premium": "Tier 3",
+          "formulary_columns": [
+            "Base",
+            "Enhanced"
+          ],
+          "status_select": "Tier 3",
+          "status_premium": "Tier 3",
+          "moved": false,
+          "excluded": false,
+          "tier_before": "Tier 3",
+          "tier_after": "Tier 3",
+          "flags": {
+            "SP": false,
+            "PA": false,
+            "ST": false,
+            "QL": false
+          },
+          "effective": "12/1/26"
+        }
+      ],
+      "family": "",
+      "effective": "11/1/26"
     }
   },
-  "generated_at": "2026-12-08T23:53:28.308Z",
+  "generated_at": "2026-12-10T03:53:12.311Z",
   "comparisons": [
     {
       "family": "aetna-acp",
