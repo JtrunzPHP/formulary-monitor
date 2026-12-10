@@ -4,7 +4,7 @@
     "esi-npf-changes-jul-2026": "20261022-211455",
     "esi-npf-changes-jan-2026": "20261022-211455",
     "esi-npf-flex-changes-jan-2026": "20261022-211456",
-    "optum-formulary-updates-page": "20261202-113206",
+    "optum-formulary-updates-page": "20261210-035302",
     "optum-pharmacy-passages-sep-2025": "20261022-211456",
     "optum-pharmacy-passages-direct-september-2026": "20261022-212153",
     "optum-pharmacy-passages-august-2026": "20261022-212153",
@@ -87,12 +87,14 @@
     "optum-um-20260701-ql-premium-um-drug-list-": "20261116-201140",
     "optum-um-20270101-st-premium-um-drug-list-": "20261116-201140",
     "optum-um-20270101-pa-premium-um-drug-list-": "20261116-201141",
-    "optum-um-20270101-ql-premium-um-drug-list-": "20261116-201141"
+    "optum-um-20270101-ql-premium-um-drug-list-": "20261116-201141",
+    "optum-pharmacy-passages-direct-umr-november-2026": "20261210-035311",
+    "optum-pharmacy-passages-ehb-november-2026": "20261210-035311"
   },
   "partd": {
     "last_tag": "20261008_to_20261118"
   },
-  "last_sent": "2026-12-08T03:05:28.694Z",
+  "last_sent": "2026-12-10T03:53:33.489Z",
   "editions": {
     "aetna-acp-2026>aetna-acp-2027": "{\"NOW_NOT_COVERED\":19,\"REMOVED\":24,\"TIER_CHANGED\":5,\"RESTRICTION_CHANGED\":102,\"NOW_COVERED\":21,\"ADDED\":31}",
     "aetna-acp-official-2026>aetna-acp-official-2027": "{\"REMOVED\":4431}"
