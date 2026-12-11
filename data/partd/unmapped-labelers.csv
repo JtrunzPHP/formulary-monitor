@@ -61,9 +61,9 @@ Prasco Laboratories,30
 "Unichem Pharmaceuticals (USA), Inc.",28
 Strides Pharma Science Limited,28
 Baxter Healthcare Corporation,27
+Ajanta Pharma USA Inc.,27
 Zydus Pharmaceuticals (USA) Inc.,27
 Bausch Health US LLC,26
-Ajanta Pharma USA Inc.,26
 "Otsuka America Pharmaceutical, Inc.",26
 "Novo Nordisk Pharmaceutical Industries, LP",24
 "Solco Healthcare US, LLC",24
@@ -79,7 +79,6 @@ Celgene Corporation,20
 Alvogen Inc.,19
 "Wyeth Pharmaceuticals LLC, a subsidiary of Pfizer Inc.",18
 "Hospira, Inc.",18
-"Lannett Company, LLC",18
 Micro Labs Limited,18
 United Therapeutics Corporation,18
 Eisai Inc.,17
@@ -92,7 +91,6 @@ ViiV Healthcare Company,16
 "CELLTRION USA, Inc.",16
 "Alkermes, Inc.",15
 Vanda Pharmaceuticals Inc.,15
-"Leading Pharma, LLC",15
 "Actelion Pharmaceuticals US, Inc.",15
 "PAI Holdings, LLC dba PAI Pharma",14
 Sandoz Inc.,14
@@ -100,6 +98,7 @@ Sanofi Vaccines US Inc.,14
 Incyte Corporation,14
 "Janssen Products, LP",14
 "Noven Therapeutics, LLC",14
+"Leading Pharma, LLC",14
 Xiromed LLC,14
 "Ascendis Pharma Endocrinology, Inc.",14
 Accord Healthcare Inc.,13
@@ -111,6 +110,7 @@ Advanz Pharma (US) Corp.,13
 Granules Pharmaceuticals Inc.,13
 "Slate Run Pharmaceuticals, LLC",13
 Knoa Pharma LLC,13
+"Lannett Company, LLC",12
 "Chiesi USA, Inc.",12
 "Epic Pharma, LLC",12
 "OWP Pharmaceuticals, Inc.",12
@@ -177,6 +177,7 @@ Genus Lifesciences Inc.,7
 "Neurocrine Biosciences, Inc.",7
 "Agios Pharmaceuticals, Inc.",7
 Corcept Therapeutics Incorporated,7
+Lannett Company,7
 "Almirall, LLC",7
 Cycle Pharmaceuticals Ltd.,7
 "Melinta Therapeutics, LLC",7
@@ -549,7 +550,6 @@ Oceanside Pharmacueticals,1
 CSL Behring LLC,1
 Teva Pharmaceuticals USA Inc.,1
 "Upsher-smith Laboratories, LLC",1
-Lannett Company,1
 Par Health,1
 "SUNRISE PHARMACEUTICAL, INC",1
 El Dorado Distributors LLC,1
