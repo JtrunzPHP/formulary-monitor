@@ -1691,7 +1691,7 @@ rxcui,name,tty,ingredients,brands,ndc,fda_brand,fda_generic,dosage_form,route,la
 603203,erlotinib 100 MG Oral Tablet,SCD,erlotinib,Tarceva,00093766356,Erlotinib,Erlotinib,"TABLET, FILM COATED",ORAL,"Teva Pharmaceuticals USA, Inc.",ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 603206,erlotinib 150 MG Oral Tablet,SCD,erlotinib,Tarceva,00093766456,Erlotinib,Erlotinib,"TABLET, FILM COATED",ORAL,"Teva Pharmaceuticals USA, Inc.",ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 603208,erlotinib 25 MG Oral Tablet,SCD,erlotinib,Tarceva,68382091306,Erlotinib,Erlotinib,TABLET,ORAL,Zydus Pharmaceuticals USA Inc.,ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
-603378,tipranavir 250 MG Oral Capsule [Aptivus],SBD,tipranavir,Aptivus,00597000302,,,,,,,,,ok,2026-10-22
+603378,tipranavir 250 MG Oral Capsule [Aptivus],SBD,tipranavir,Aptivus,00597000302,Aptivus,tipranavir,"CAPSULE, LIQUID FILLED",ORAL,"Boehringer Ingelheim Pharmaceuticals, Inc.",NDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 603978,nepafenac 1 MG/ML Ophthalmic Suspension [Nevanac],SBD,nepafenac,Nevanac,82667050003,NEVANAC,nepafenac,SUSPENSION/ DROPS,OPHTHALMIC,"Harrow Eye, LLC",NDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 606726,esomeprazole 20 MG Delayed Release Oral Capsule,SCD,esomeprazole,Nexium,43598050930,Esomeprazole Magnesium,Esomeprazole Magnesium,"CAPSULE, DELAYED RELEASE",ORAL,Dr. Reddy's Laboratories Inc,ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 606728,esomeprazole 20 MG Delayed Release Oral Capsule [Nexium],SBD,esomeprazole,Nexium,00186502031,NEXIUM,Esomeprazole magnesium,"CAPSULE, DELAYED RELEASE",ORAL,AstraZeneca Pharmaceuticals LP,NDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22

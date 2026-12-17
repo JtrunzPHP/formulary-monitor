@@ -31278,10 +31278,17 @@
   "rxcui": "603378",
   "updated": "2026-10-22",
   "ndc": "00597000302",
-  "labeler": "",
+  "labeler": "Boehringer Ingelheim Pharmaceuticals, Inc.",
   "rx_ndcs": [
    "00597000302"
-  ]
+  ],
+  "fda_brand": "Aptivus",
+  "fda_generic": "tipranavir",
+  "dosage_form": "CAPSULE, LIQUID FILLED",
+  "route": "ORAL",
+  "marketing_category": "NDA",
+  "product_type": "HUMAN PRESCRIPTION DRUG",
+  "fda_source": "cms ndc"
  },
  "603978": {
   "name": "nepafenac 1 MG/ML Ophthalmic Suspension [Nevanac]",
@@ -41254,7 +41261,10 @@
   "labeler": "Bausch Health US LLC",
   "marketing_category": "NDA",
   "product_type": "HUMAN PRESCRIPTION DRUG",
-  "fda_source": "cms ndc"
+  "fda_source": "cms ndc",
+  "rx_ndcs": [
+   "00187079942"
+  ]
  },
  "830801": {
   "name": "24 HR diltiazem hydrochloride 300 MG Extended Release Oral Capsule",
@@ -41290,7 +41300,11 @@
   "labeler": "Bausch Health US LLC",
   "marketing_category": "NDA",
   "product_type": "HUMAN PRESCRIPTION DRUG",
-  "fda_source": "cms ndc"
+  "fda_source": "cms ndc",
+  "rx_ndcs": [
+   "00187079830",
+   "00187079842"
+  ]
  },
  "830837": {
   "name": "24 HR diltiazem hydrochloride 240 MG Extended Release Oral Capsule",
@@ -41326,7 +41340,11 @@
   "labeler": "Bausch Health US LLC",
   "marketing_category": "NDA",
   "product_type": "HUMAN PRESCRIPTION DRUG",
-  "fda_source": "cms ndc"
+  "fda_source": "cms ndc",
+  "rx_ndcs": [
+   "00187079730",
+   "00187079742"
+  ]
  },
  "830845": {
   "name": "24 HR diltiazem hydrochloride 180 MG Extended Release Oral Capsule",
@@ -41362,7 +41380,11 @@
   "labeler": "Bausch Health US LLC",
   "marketing_category": "NDA",
   "product_type": "HUMAN PRESCRIPTION DRUG",
-  "fda_source": "cms ndc"
+  "fda_source": "cms ndc",
+  "rx_ndcs": [
+   "00187079630",
+   "00187079642"
+  ]
  },
  "830861": {
   "name": "24 HR diltiazem hydrochloride 120 MG Extended Release Oral Capsule",
@@ -41398,7 +41420,11 @@
   "labeler": "Bausch Health US LLC",
   "marketing_category": "NDA",
   "product_type": "HUMAN PRESCRIPTION DRUG",
-  "fda_source": "cms ndc"
+  "fda_source": "cms ndc",
+  "rx_ndcs": [
+   "00187079530",
+   "00187079542"
+  ]
  },
  "830865": {
   "name": "12 HR diltiazem hydrochloride 60 MG Extended Release Oral Capsule",
