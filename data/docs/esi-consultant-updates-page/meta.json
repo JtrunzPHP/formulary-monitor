@@ -2,12 +2,6 @@
   "id": "esi-consultant-updates-page",
   "versions": [
     {
-      "stamp": "20261119-210825",
-      "hash": "f5fe66204f7fc7f480bbde7c5171bdbcffefaccc468b17e6cd523356b75e867d",
-      "size": 78714,
-      "captured_at": "2026-11-19T21:08:25.963Z"
-    },
-    {
       "stamp": "20261120-205331",
       "hash": "7e212077d04b1fb0bdd0e93b1b49c054ce0d75213dbf88f2f277b7497326076f",
       "size": 78714,
@@ -36,7 +30,13 @@
       "hash": "b29c8c618ff6df1ca3672dee6c4710045f8b6222275d03ac5c34ecb2a0dd47eb",
       "size": 78732,
       "captured_at": "2026-12-11T06:21:08.203Z"
+    },
+    {
+      "stamp": "20261217-181145",
+      "hash": "76e4e4fa2970d8869fc3acf490c34e0679a835ce8ce64fed580b4d655bdfa988",
+      "size": 78732,
+      "captured_at": "2026-12-17T18:11:45.998Z"
     }
   ],
-  "last_checked": "2026-12-16T21:29:39.944Z"
+  "last_checked": "2026-12-17T18:11:45.998Z"
 }
