@@ -12,7 +12,7 @@
       "cadence": "updated the first week of each month",
       "verified": "yes",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:07.974Z",
+      "last_checked": "2026-12-18T17:57:56.859Z",
       "last_change": "20261202-113128",
       "error": null
     },
@@ -27,7 +27,7 @@
       "cadence": "January and July",
       "verified": "yes",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:45.096Z",
+      "last_checked": "2026-12-18T17:58:28.360Z",
       "last_change": "20261022-211455",
       "error": null
     },
@@ -42,7 +42,7 @@
       "cadence": "January and July",
       "verified": "yes",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:45.396Z",
+      "last_checked": "2026-12-18T17:58:28.632Z",
       "last_change": "20261022-211455",
       "error": null
     },
@@ -57,7 +57,7 @@
       "cadence": "January and July",
       "verified": "yes",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:45.668Z",
+      "last_checked": "2026-12-18T17:58:28.869Z",
       "last_change": "20261022-211456",
       "error": null
     },
@@ -72,8 +72,8 @@
       "cadence": "monthly",
       "verified": "yes",
       "status": "update",
-      "last_checked": "2026-12-17T18:11:46.186Z",
-      "last_change": "20261217-181146",
+      "last_checked": "2026-12-18T17:58:29.253Z",
+      "last_change": "20261218-175829",
       "error": null
     },
     "optum-pharmacy-passages-mar-2026": {
@@ -100,10 +100,10 @@
       "parser": "optum-passages",
       "cadence": "monthly",
       "verified": "yes",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:46.429Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:29.295Z",
       "last_change": "20261022-211456",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-direct-september-2026": {
       "id": "optum-pharmacy-passages-direct-september-2026",
@@ -116,10 +116,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-10-22T21:21:53.267Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:50.594Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:30.949Z",
       "last_change": "20261022-212153",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-august-2026": {
       "id": "optum-pharmacy-passages-august-2026",
@@ -132,10 +132,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-10-22T21:21:53.268Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:50.789Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:30.985Z",
       "last_change": "20261022-212153",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-july-2026": {
       "id": "optum-pharmacy-passages-july-2026",
@@ -148,10 +148,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-10-22T21:21:53.268Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:50.988Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:31.026Z",
       "last_change": "20261022-212154",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-direct-umr-june-2026": {
       "id": "optum-pharmacy-passages-direct-umr-june-2026",
@@ -164,10 +164,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-10-22T21:21:53.268Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:51.234Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:31.072Z",
       "last_change": "20261022-212154",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-direct-umr-may-2026": {
       "id": "optum-pharmacy-passages-direct-umr-may-2026",
@@ -180,10 +180,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-10-22T21:21:53.268Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:51.478Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:31.117Z",
       "last_change": "20261022-212154",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-direct-umr-april-2026": {
       "id": "optum-pharmacy-passages-direct-umr-april-2026",
@@ -196,10 +196,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-10-22T21:21:53.268Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:51.746Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:31.160Z",
       "last_change": "20261022-212154",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-ehb-september-2026": {
       "id": "optum-pharmacy-passages-ehb-september-2026",
@@ -212,10 +212,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-10-22T21:21:53.268Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:51.985Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:31.199Z",
       "last_change": "20261022-212154",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-ehb-august-2026": {
       "id": "optum-pharmacy-passages-ehb-august-2026",
@@ -228,10 +228,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-10-22T21:21:53.268Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:52.226Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:31.246Z",
       "last_change": "20261022-212154",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-ehb-july-2026": {
       "id": "optum-pharmacy-passages-ehb-july-2026",
@@ -244,10 +244,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-10-22T21:21:53.268Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:52.466Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:31.287Z",
       "last_change": "20261022-212155",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-ehb-june-2026": {
       "id": "optum-pharmacy-passages-ehb-june-2026",
@@ -260,10 +260,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-10-22T21:21:53.268Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:52.816Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:31.375Z",
       "last_change": "20261022-212155",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-ehb-may-2026": {
       "id": "optum-pharmacy-passages-ehb-may-2026",
@@ -276,10 +276,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-10-22T21:21:53.268Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:53.177Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:31.437Z",
       "last_change": "20261022-212155",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-ehb-april-2026": {
       "id": "optum-pharmacy-passages-ehb-april-2026",
@@ -292,10 +292,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-10-22T21:21:53.268Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:53.383Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:31.537Z",
       "last_change": "20261022-212155",
-      "error": null
+      "error": "HTTP 406"
     },
     "aetna-acp-2026": {
       "id": "aetna-acp-2026",
@@ -309,7 +309,7 @@
       "cadence": "monthly",
       "verified": "inferred",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:08.372Z",
+      "last_checked": "2026-12-18T17:57:57.230Z",
       "last_change": "20261202-113129",
       "error": null
     },
@@ -324,10 +324,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-11-03T19:56:00.227Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:53.642Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:31.575Z",
       "last_change": "20261103-195602",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-ehb-october-2026": {
       "id": "optum-pharmacy-passages-ehb-october-2026",
@@ -340,10 +340,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-11-03T19:56:00.227Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:53.854Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:31.615Z",
       "last_change": "20261103-195603",
-      "error": null
+      "error": "HTTP 406"
     },
     "aetna-acp-official-2027": {
       "id": "aetna-acp-official-2027",
@@ -357,7 +357,7 @@
       "cadence": "monthly",
       "verified": "yes",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:09.257Z",
+      "last_checked": "2026-12-18T17:57:57.774Z",
       "last_change": "20261116-201041",
       "error": null
     },
@@ -373,7 +373,7 @@
       "cadence": "monthly",
       "verified": "yes",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:10.128Z",
+      "last_checked": "2026-12-18T17:57:58.066Z",
       "last_change": "20261116-201041",
       "error": null
     },
@@ -388,7 +388,7 @@
       "cadence": "quarterly",
       "verified": "yes",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:10.448Z",
+      "last_checked": "2026-12-18T17:57:58.390Z",
       "last_change": "20261116-201042",
       "error": null
     },
@@ -400,7 +400,7 @@
       "kind": "probe",
       "cadence": "quarterly",
       "status": "probe: 25 documents",
-      "last_checked": "2026-12-17T18:11:26.807Z",
+      "last_checked": "2026-12-18T17:58:13.358Z",
       "last_change": null
     },
     "aetna-soc-standard-control": {
@@ -411,7 +411,7 @@
       "kind": "probe",
       "cadence": "quarterly",
       "status": "probe: 12 documents",
-      "last_checked": "2026-12-17T18:11:31.140Z",
+      "last_checked": "2026-12-18T17:58:17.609Z",
       "last_change": null
     },
     "aetna-soc-standard-control-choice": {
@@ -422,7 +422,7 @@
       "kind": "probe",
       "cadence": "quarterly",
       "status": "probe: 12 documents",
-      "last_checked": "2026-12-17T18:11:35.291Z",
+      "last_checked": "2026-12-18T17:58:22.193Z",
       "last_change": null
     },
     "aetna-soc-advanced-control-modified-um": {
@@ -433,7 +433,7 @@
       "kind": "probe",
       "cadence": "quarterly",
       "status": "probe: 8 documents",
-      "last_checked": "2026-12-17T18:11:39.602Z",
+      "last_checked": "2026-12-18T17:58:24.995Z",
       "last_change": null
     },
     "esi-npf-exclusions-2026": {
@@ -447,10 +447,10 @@
       "parser": "esi-exclusions",
       "cadence": "updated through the year",
       "verified": "yes",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:41.630Z",
+      "status": "extract failed",
+      "last_checked": "2026-12-18T17:58:25.961Z",
       "last_change": "20261116-201111",
-      "error": null
+      "error": "Command failed: pdftotext -layout \"/home/runner/work/formulary-monitor/formulary-monitor/.work-docs/esi-npf-exclusions-2026.pdf\" \"/home/runner/work/formulary-monitor/formulary-monitor/.work-docs/esi-npf-exclusions-2026.pdf.txt\"\nSyntax Warning: May not be a PDF file (continuing anyway)\nSyntax Error (2): Illegal character <21> in hex string\nSyntax Error (4): Illegal character <4f> in hex string\nSyntax Error (6): Illegal character <54> in hex string\nSyntax Error (7): Illegal character <59> in hex string\nSyntax Error (8): Illegal character <50> in hex string\nSyntax Error (11): Illegal character <68> in hex string\nSyntax Error (12): Illegal character <74> in hex string\nSyntax Error (13): Illegal character <6d> in hex string\nSyntax Error (14): Illegal character <6c> in hex string\nSyntax Error (18): Illegal character <68> in hex string\nSyntax Error (19): Illegal character <74> in hex string\nSyntax Error (20): Illegal character <6d> in hex string\nSyntax Error (21): Illegal character <6c> in hex string\nSyntax Error (23): Illegal character <6c> in hex string\nSyntax Error (25): Illegal character <6e> in hex string\nSyntax Error (26): Illegal character <67> in hex string\nSyntax Error (27): Illegal character <3d> in hex string\nSyntax Error (28): Illegal character <22> in hex string\nSyntax Error (30): Illegal character <6e> in hex string\nSyntax Error (31): Illegal character <22> in hex string\nSyntax Error (33): Illegal character <78> in hex string\nSyntax Error (34): Illegal character <6d> in hex string\nSyntax Error (35): Illegal character <6c> in hex string\nSyntax Error (36): Illegal character <3a> in hex string\nSyntax Error (37): Illegal character <6c> in hex string\nSyntax Error (39): Illegal character <6e> in hex string\nSyntax Error (40): Illegal character <67> in hex string\nSyntax Error (41): Illegal character <3d> in hex string\nSyntax Error (42): Illegal character <22> in hex string\nSyntax Error (44): Illegal character <6e> in hex string\nSyntax Error (45): Illegal character <22> in hex string\nSyntax Error (49): Illegal character <68> in hex string\nSyntax Error (60): Illegal character <74> in hex string\nSyntax Error (61): Illegal character <69> in hex string\nSyntax Error (62): Illegal character <74> in hex string\nSyntax Error (63): Illegal character <6c> in hex string\nSyntax Error: Couldn't find trailer dictionary\nSyntax Error: Couldn't find trailer dictionary\nSyntax Error: Couldn't read xref table\n"
     },
     "esi-npf-flex-exclusions-2026": {
       "id": "esi-npf-flex-exclusions-2026",
@@ -463,10 +463,10 @@
       "parser": "esi-exclusions",
       "cadence": "updated through the year",
       "verified": "yes",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:42.154Z",
+      "status": "extract failed",
+      "last_checked": "2026-12-18T17:58:26.303Z",
       "last_change": "20261116-201112",
-      "error": null
+      "error": "Command failed: pdftotext -layout \"/home/runner/work/formulary-monitor/formulary-monitor/.work-docs/esi-npf-flex-exclusions-2026.pdf\" \"/home/runner/work/formulary-monitor/formulary-monitor/.work-docs/esi-npf-flex-exclusions-2026.pdf.txt\"\nSyntax Warning: May not be a PDF file (continuing anyway)\nSyntax Error (2): Illegal character <21> in hex string\nSyntax Error (4): Illegal character <4f> in hex string\nSyntax Error (6): Illegal character <54> in hex string\nSyntax Error (7): Illegal character <59> in hex string\nSyntax Error (8): Illegal character <50> in hex string\nSyntax Error (11): Illegal character <68> in hex string\nSyntax Error (12): Illegal character <74> in hex string\nSyntax Error (13): Illegal character <6d> in hex string\nSyntax Error (14): Illegal character <6c> in hex string\nSyntax Error (18): Illegal character <68> in hex string\nSyntax Error (19): Illegal character <74> in hex string\nSyntax Error (20): Illegal character <6d> in hex string\nSyntax Error (21): Illegal character <6c> in hex string\nSyntax Error (23): Illegal character <6c> in hex string\nSyntax Error (25): Illegal character <6e> in hex string\nSyntax Error (26): Illegal character <67> in hex string\nSyntax Error (27): Illegal character <3d> in hex string\nSyntax Error (28): Illegal character <22> in hex string\nSyntax Error (30): Illegal character <6e> in hex string\nSyntax Error (31): Illegal character <22> in hex string\nSyntax Error (33): Illegal character <78> in hex string\nSyntax Error (34): Illegal character <6d> in hex string\nSyntax Error (35): Illegal character <6c> in hex string\nSyntax Error (36): Illegal character <3a> in hex string\nSyntax Error (37): Illegal character <6c> in hex string\nSyntax Error (39): Illegal character <6e> in hex string\nSyntax Error (40): Illegal character <67> in hex string\nSyntax Error (41): Illegal character <3d> in hex string\nSyntax Error (42): Illegal character <22> in hex string\nSyntax Error (44): Illegal character <6e> in hex string\nSyntax Error (45): Illegal character <22> in hex string\nSyntax Error (49): Illegal character <68> in hex string\nSyntax Error (60): Illegal character <74> in hex string\nSyntax Error (61): Illegal character <69> in hex string\nSyntax Error (62): Illegal character <74> in hex string\nSyntax Error (63): Illegal character <6c> in hex string\nSyntax Error: Couldn't find trailer dictionary\nSyntax Error: Couldn't find trailer dictionary\nSyntax Error: Couldn't read xref table\n"
     },
     "esi-npf-exclusions-2027": {
       "id": "esi-npf-exclusions-2027",
@@ -479,10 +479,10 @@
       "parser": "esi-exclusions",
       "cadence": "posted around year end",
       "verified": "inferred",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:42.850Z",
+      "status": "extract failed",
+      "last_checked": "2026-12-18T17:58:26.647Z",
       "last_change": "20261116-201113",
-      "error": null
+      "error": "Command failed: pdftotext -layout \"/home/runner/work/formulary-monitor/formulary-monitor/.work-docs/esi-npf-exclusions-2027.pdf\" \"/home/runner/work/formulary-monitor/formulary-monitor/.work-docs/esi-npf-exclusions-2027.pdf.txt\"\nSyntax Warning: May not be a PDF file (continuing anyway)\nSyntax Error (2): Illegal character <21> in hex string\nSyntax Error (4): Illegal character <4f> in hex string\nSyntax Error (6): Illegal character <54> in hex string\nSyntax Error (7): Illegal character <59> in hex string\nSyntax Error (8): Illegal character <50> in hex string\nSyntax Error (11): Illegal character <68> in hex string\nSyntax Error (12): Illegal character <74> in hex string\nSyntax Error (13): Illegal character <6d> in hex string\nSyntax Error (14): Illegal character <6c> in hex string\nSyntax Error (18): Illegal character <68> in hex string\nSyntax Error (19): Illegal character <74> in hex string\nSyntax Error (20): Illegal character <6d> in hex string\nSyntax Error (21): Illegal character <6c> in hex string\nSyntax Error (23): Illegal character <6c> in hex string\nSyntax Error (25): Illegal character <6e> in hex string\nSyntax Error (26): Illegal character <67> in hex string\nSyntax Error (27): Illegal character <3d> in hex string\nSyntax Error (28): Illegal character <22> in hex string\nSyntax Error (30): Illegal character <6e> in hex string\nSyntax Error (31): Illegal character <22> in hex string\nSyntax Error (33): Illegal character <78> in hex string\nSyntax Error (34): Illegal character <6d> in hex string\nSyntax Error (35): Illegal character <6c> in hex string\nSyntax Error (36): Illegal character <3a> in hex string\nSyntax Error (37): Illegal character <6c> in hex string\nSyntax Error (39): Illegal character <6e> in hex string\nSyntax Error (40): Illegal character <67> in hex string\nSyntax Error (41): Illegal character <3d> in hex string\nSyntax Error (42): Illegal character <22> in hex string\nSyntax Error (44): Illegal character <6e> in hex string\nSyntax Error (45): Illegal character <22> in hex string\nSyntax Error (49): Illegal character <68> in hex string\nSyntax Error (60): Illegal character <74> in hex string\nSyntax Error (61): Illegal character <69> in hex string\nSyntax Error (62): Illegal character <74> in hex string\nSyntax Error (63): Illegal character <6c> in hex string\nSyntax Error: Couldn't find trailer dictionary\nSyntax Error: Couldn't find trailer dictionary\nSyntax Error: Couldn't read xref table\n"
     },
     "esi-npf-flex-exclusions-2027": {
       "id": "esi-npf-flex-exclusions-2027",
@@ -495,10 +495,10 @@
       "parser": "esi-exclusions",
       "cadence": "posted around year end",
       "verified": "inferred",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:43.420Z",
+      "status": "extract failed",
+      "last_checked": "2026-12-18T17:58:26.970Z",
       "last_change": "20261116-201114",
-      "error": null
+      "error": "Command failed: pdftotext -layout \"/home/runner/work/formulary-monitor/formulary-monitor/.work-docs/esi-npf-flex-exclusions-2027.pdf\" \"/home/runner/work/formulary-monitor/formulary-monitor/.work-docs/esi-npf-flex-exclusions-2027.pdf.txt\"\nSyntax Warning: May not be a PDF file (continuing anyway)\nSyntax Error (2): Illegal character <21> in hex string\nSyntax Error (4): Illegal character <4f> in hex string\nSyntax Error (6): Illegal character <54> in hex string\nSyntax Error (7): Illegal character <59> in hex string\nSyntax Error (8): Illegal character <50> in hex string\nSyntax Error (11): Illegal character <68> in hex string\nSyntax Error (12): Illegal character <74> in hex string\nSyntax Error (13): Illegal character <6d> in hex string\nSyntax Error (14): Illegal character <6c> in hex string\nSyntax Error (18): Illegal character <68> in hex string\nSyntax Error (19): Illegal character <74> in hex string\nSyntax Error (20): Illegal character <6d> in hex string\nSyntax Error (21): Illegal character <6c> in hex string\nSyntax Error (23): Illegal character <6c> in hex string\nSyntax Error (25): Illegal character <6e> in hex string\nSyntax Error (26): Illegal character <67> in hex string\nSyntax Error (27): Illegal character <3d> in hex string\nSyntax Error (28): Illegal character <22> in hex string\nSyntax Error (30): Illegal character <6e> in hex string\nSyntax Error (31): Illegal character <22> in hex string\nSyntax Error (33): Illegal character <78> in hex string\nSyntax Error (34): Illegal character <6d> in hex string\nSyntax Error (35): Illegal character <6c> in hex string\nSyntax Error (36): Illegal character <3a> in hex string\nSyntax Error (37): Illegal character <6c> in hex string\nSyntax Error (39): Illegal character <6e> in hex string\nSyntax Error (40): Illegal character <67> in hex string\nSyntax Error (41): Illegal character <3d> in hex string\nSyntax Error (42): Illegal character <22> in hex string\nSyntax Error (44): Illegal character <6e> in hex string\nSyntax Error (45): Illegal character <22> in hex string\nSyntax Error (49): Illegal character <68> in hex string\nSyntax Error (60): Illegal character <74> in hex string\nSyntax Error (61): Illegal character <69> in hex string\nSyntax Error (62): Illegal character <74> in hex string\nSyntax Error (63): Illegal character <6c> in hex string\nSyntax Error: Couldn't find trailer dictionary\nSyntax Error: Couldn't find trailer dictionary\nSyntax Error: Couldn't read xref table\n"
     },
     "esi-npf-changes-jan-2027": {
       "id": "esi-npf-changes-jan-2027",
@@ -511,7 +511,7 @@
       "cadence": "January and July",
       "verified": "yes",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:44.093Z",
+      "last_checked": "2026-12-18T17:58:27.279Z",
       "last_change": "20261116-201115",
       "error": null
     },
@@ -526,7 +526,7 @@
       "cadence": "January and July",
       "verified": "yes",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:44.412Z",
+      "last_checked": "2026-12-18T17:58:27.546Z",
       "last_change": "20261116-201115",
       "error": null
     },
@@ -541,7 +541,7 @@
       "cadence": "January and July",
       "verified": "yes",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:44.708Z",
+      "last_checked": "2026-12-18T17:58:27.986Z",
       "last_change": "20261116-201115",
       "error": null
     },
@@ -555,8 +555,8 @@
       "parser": "none",
       "cadence": "January and July",
       "verified": "yes",
-      "status": "update",
-      "last_checked": "2026-12-17T18:11:45.999Z",
+      "status": "unchanged",
+      "last_checked": "2026-12-18T17:58:29.156Z",
       "last_change": "20261217-181145",
       "error": null
     },
@@ -567,8 +567,8 @@
       "name": "Optum Rx Premium formulary UM lists (ST, PA, QL) by cycle",
       "kind": "probe",
       "cadence": "January and July",
-      "status": "probe: 9 documents",
-      "last_checked": "2026-12-17T18:11:49.836Z",
+      "status": "probe: 0 documents",
+      "last_checked": "2026-12-18T17:58:30.435Z",
       "last_change": null
     },
     "optum-premium-standard-formulary-jul-2026": {
@@ -582,7 +582,7 @@
       "cadence": "January and July",
       "verified": "client copy",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:50.376Z",
+      "last_checked": "2026-12-18T17:58:30.904Z",
       "last_change": "20261116-201123",
       "error": null
     },
@@ -601,7 +601,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:53.902Z",
+      "last_checked": "2026-12-18T17:58:31.796Z",
       "last_change": "20261116-201127",
       "error": null
     },
@@ -620,7 +620,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:53.932Z",
+      "last_checked": "2026-12-18T17:58:32.016Z",
       "last_change": "20261116-201127",
       "error": null
     },
@@ -639,7 +639,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:53.972Z",
+      "last_checked": "2026-12-18T17:58:32.289Z",
       "last_change": "20261116-201128",
       "error": null
     },
@@ -658,7 +658,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.006Z",
+      "last_checked": "2026-12-18T17:58:32.346Z",
       "last_change": "20261116-201128",
       "error": null
     },
@@ -677,7 +677,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.038Z",
+      "last_checked": "2026-12-18T17:58:32.395Z",
       "last_change": "20261116-201128",
       "error": null
     },
@@ -696,7 +696,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.071Z",
+      "last_checked": "2026-12-18T17:58:32.435Z",
       "last_change": "20261116-201128",
       "error": null
     },
@@ -715,7 +715,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.096Z",
+      "last_checked": "2026-12-18T17:58:32.487Z",
       "last_change": "20261116-201129",
       "error": null
     },
@@ -734,7 +734,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.145Z",
+      "last_checked": "2026-12-18T17:58:32.528Z",
       "last_change": "20261116-201129",
       "error": null
     },
@@ -753,7 +753,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.169Z",
+      "last_checked": "2026-12-18T17:58:32.554Z",
       "last_change": "20261116-201129",
       "error": null
     },
@@ -772,7 +772,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.191Z",
+      "last_checked": "2026-12-18T17:58:32.587Z",
       "last_change": "20261116-201129",
       "error": null
     },
@@ -791,7 +791,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.216Z",
+      "last_checked": "2026-12-18T17:58:32.625Z",
       "last_change": "20261116-201129",
       "error": null
     },
@@ -810,7 +810,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.237Z",
+      "last_checked": "2026-12-18T17:58:32.721Z",
       "last_change": "20261116-201129",
       "error": null
     },
@@ -829,7 +829,7 @@
       "discovered_from": "aetna-soc-advanced-control",
       "found_at": "2026-11-16T20:10:58.344Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.259Z",
+      "last_checked": "2026-12-18T17:58:32.749Z",
       "last_change": "20261204-211940",
       "error": null
     },
@@ -848,7 +848,7 @@
       "discovered_from": "aetna-soc-standard-control",
       "found_at": "2026-11-16T20:11:02.806Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.284Z",
+      "last_checked": "2026-12-18T17:58:32.785Z",
       "last_change": "20261116-201130",
       "error": null
     },
@@ -867,7 +867,7 @@
       "discovered_from": "aetna-soc-standard-control",
       "found_at": "2026-11-16T20:11:02.806Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.307Z",
+      "last_checked": "2026-12-18T17:58:32.813Z",
       "last_change": "20261116-201130",
       "error": null
     },
@@ -886,7 +886,7 @@
       "discovered_from": "aetna-soc-standard-control",
       "found_at": "2026-11-16T20:11:02.806Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.345Z",
+      "last_checked": "2026-12-18T17:58:32.861Z",
       "last_change": "20261116-201131",
       "error": null
     },
@@ -905,7 +905,7 @@
       "discovered_from": "aetna-soc-standard-control",
       "found_at": "2026-11-16T20:11:02.806Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.367Z",
+      "last_checked": "2026-12-18T17:58:32.895Z",
       "last_change": "20261116-201131",
       "error": null
     },
@@ -924,7 +924,7 @@
       "discovered_from": "aetna-soc-standard-control",
       "found_at": "2026-11-16T20:11:02.806Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.390Z",
+      "last_checked": "2026-12-18T17:58:32.960Z",
       "last_change": "20261116-201131",
       "error": null
     },
@@ -943,7 +943,7 @@
       "discovered_from": "aetna-soc-standard-control",
       "found_at": "2026-11-16T20:11:02.806Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.417Z",
+      "last_checked": "2026-12-18T17:58:33.042Z",
       "last_change": "20261116-201132",
       "error": null
     },
@@ -962,7 +962,7 @@
       "discovered_from": "aetna-soc-standard-control",
       "found_at": "2026-11-16T20:11:02.806Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.442Z",
+      "last_checked": "2026-12-18T17:58:33.070Z",
       "last_change": "20261116-201132",
       "error": null
     },
@@ -981,7 +981,7 @@
       "discovered_from": "aetna-soc-standard-control",
       "found_at": "2026-11-16T20:11:02.806Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.464Z",
+      "last_checked": "2026-12-18T17:58:33.098Z",
       "last_change": "20261116-201132",
       "error": null
     },
@@ -1000,7 +1000,7 @@
       "discovered_from": "aetna-soc-standard-control",
       "found_at": "2026-11-16T20:11:02.806Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.488Z",
+      "last_checked": "2026-12-18T17:58:33.151Z",
       "last_change": "20261116-201132",
       "error": null
     },
@@ -1019,7 +1019,7 @@
       "discovered_from": "aetna-soc-standard-control",
       "found_at": "2026-11-16T20:11:02.806Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.512Z",
+      "last_checked": "2026-12-18T17:58:33.189Z",
       "last_change": "20261116-201133",
       "error": null
     },
@@ -1038,7 +1038,7 @@
       "discovered_from": "aetna-soc-standard-control",
       "found_at": "2026-11-16T20:11:02.806Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.537Z",
+      "last_checked": "2026-12-18T17:58:33.244Z",
       "last_change": "20261116-201133",
       "error": null
     },
@@ -1057,7 +1057,7 @@
       "discovered_from": "aetna-soc-standard-control",
       "found_at": "2026-11-16T20:11:02.806Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.565Z",
+      "last_checked": "2026-12-18T17:58:33.298Z",
       "last_change": "20261116-201133",
       "error": null
     },
@@ -1076,7 +1076,7 @@
       "discovered_from": "aetna-soc-standard-control-choice",
       "found_at": "2026-11-16T20:11:06.799Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.602Z",
+      "last_checked": "2026-12-18T17:58:33.336Z",
       "last_change": "20261116-201133",
       "error": null
     },
@@ -1095,7 +1095,7 @@
       "discovered_from": "aetna-soc-standard-control-choice",
       "found_at": "2026-11-16T20:11:06.799Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.628Z",
+      "last_checked": "2026-12-18T17:58:33.364Z",
       "last_change": "20261116-201133",
       "error": null
     },
@@ -1114,7 +1114,7 @@
       "discovered_from": "aetna-soc-standard-control-choice",
       "found_at": "2026-11-16T20:11:06.799Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.660Z",
+      "last_checked": "2026-12-18T17:58:33.400Z",
       "last_change": "20261116-201134",
       "error": null
     },
@@ -1133,7 +1133,7 @@
       "discovered_from": "aetna-soc-standard-control-choice",
       "found_at": "2026-11-16T20:11:06.799Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.704Z",
+      "last_checked": "2026-12-18T17:58:33.436Z",
       "last_change": "20261116-201134",
       "error": null
     },
@@ -1152,7 +1152,7 @@
       "discovered_from": "aetna-soc-standard-control-choice",
       "found_at": "2026-11-16T20:11:06.799Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.731Z",
+      "last_checked": "2026-12-18T17:58:33.480Z",
       "last_change": "20261116-201134",
       "error": null
     },
@@ -1171,7 +1171,7 @@
       "discovered_from": "aetna-soc-standard-control-choice",
       "found_at": "2026-11-16T20:11:06.799Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.766Z",
+      "last_checked": "2026-12-18T17:58:33.546Z",
       "last_change": "20261116-201135",
       "error": null
     },
@@ -1190,7 +1190,7 @@
       "discovered_from": "aetna-soc-standard-control-choice",
       "found_at": "2026-11-16T20:11:06.799Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.787Z",
+      "last_checked": "2026-12-18T17:58:33.580Z",
       "last_change": "20261116-201135",
       "error": null
     },
@@ -1209,7 +1209,7 @@
       "discovered_from": "aetna-soc-standard-control-choice",
       "found_at": "2026-11-16T20:11:06.799Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.804Z",
+      "last_checked": "2026-12-18T17:58:33.606Z",
       "last_change": "20261116-201135",
       "error": null
     },
@@ -1228,7 +1228,7 @@
       "discovered_from": "aetna-soc-standard-control-choice",
       "found_at": "2026-11-16T20:11:06.799Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.831Z",
+      "last_checked": "2026-12-18T17:58:33.658Z",
       "last_change": "20261116-201135",
       "error": null
     },
@@ -1247,7 +1247,7 @@
       "discovered_from": "aetna-soc-standard-control-choice",
       "found_at": "2026-11-16T20:11:06.799Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.852Z",
+      "last_checked": "2026-12-18T17:58:33.704Z",
       "last_change": "20261116-201136",
       "error": null
     },
@@ -1266,7 +1266,7 @@
       "discovered_from": "aetna-soc-standard-control-choice",
       "found_at": "2026-11-16T20:11:06.799Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.871Z",
+      "last_checked": "2026-12-18T17:58:33.762Z",
       "last_change": "20261116-201136",
       "error": null
     },
@@ -1285,7 +1285,7 @@
       "discovered_from": "aetna-soc-standard-control-choice",
       "found_at": "2026-11-16T20:11:06.799Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.889Z",
+      "last_checked": "2026-12-18T17:58:33.805Z",
       "last_change": "20261116-201136",
       "error": null
     },
@@ -1304,7 +1304,7 @@
       "discovered_from": "aetna-soc-advanced-control-modified-um",
       "found_at": "2026-11-16T20:11:10.055Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.914Z",
+      "last_checked": "2026-12-18T17:58:33.839Z",
       "last_change": "20261116-201136",
       "error": null
     },
@@ -1323,7 +1323,7 @@
       "discovered_from": "aetna-soc-advanced-control-modified-um",
       "found_at": "2026-11-16T20:11:10.055Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.933Z",
+      "last_checked": "2026-12-18T17:58:33.868Z",
       "last_change": "20261116-201137",
       "error": null
     },
@@ -1342,7 +1342,7 @@
       "discovered_from": "aetna-soc-advanced-control-modified-um",
       "found_at": "2026-11-16T20:11:10.055Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:54.973Z",
+      "last_checked": "2026-12-18T17:58:33.941Z",
       "last_change": "20261116-201137",
       "error": null
     },
@@ -1361,7 +1361,7 @@
       "discovered_from": "aetna-soc-advanced-control-modified-um",
       "found_at": "2026-11-16T20:11:10.055Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:55.005Z",
+      "last_checked": "2026-12-18T17:58:33.972Z",
       "last_change": "20261116-201137",
       "error": null
     },
@@ -1380,7 +1380,7 @@
       "discovered_from": "aetna-soc-advanced-control-modified-um",
       "found_at": "2026-11-16T20:11:10.055Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:55.022Z",
+      "last_checked": "2026-12-18T17:58:34.026Z",
       "last_change": "20261116-201137",
       "error": null
     },
@@ -1399,7 +1399,7 @@
       "discovered_from": "aetna-soc-advanced-control-modified-um",
       "found_at": "2026-11-16T20:11:10.055Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:55.044Z",
+      "last_checked": "2026-12-18T17:58:34.076Z",
       "last_change": "20261116-201137",
       "error": null
     },
@@ -1418,7 +1418,7 @@
       "discovered_from": "aetna-soc-advanced-control-modified-um",
       "found_at": "2026-11-16T20:11:10.055Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:55.069Z",
+      "last_checked": "2026-12-18T17:58:34.113Z",
       "last_change": "20261116-201137",
       "error": null
     },
@@ -1437,7 +1437,7 @@
       "discovered_from": "aetna-soc-advanced-control-modified-um",
       "found_at": "2026-11-16T20:11:10.055Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:55.089Z",
+      "last_checked": "2026-12-18T17:58:34.168Z",
       "last_change": "20261116-201138",
       "error": null
     },
@@ -1454,7 +1454,7 @@
       "discovered_from": "https://www.evernorth.com/consultant-2026-annualformularyupdates",
       "found_at": "2026-11-16T20:11:16.376Z",
       "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:55.439Z",
+      "last_checked": "2026-12-18T17:58:34.427Z",
       "last_change": "20261116-201138",
       "error": null
     },
@@ -1472,10 +1472,10 @@
       "verified": "probed",
       "discovered_from": "optum-premium-um-lists",
       "found_at": "2026-11-16T20:11:22.251Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:55.686Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:34.551Z",
       "last_change": "20261116-201138",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-um-20260101-pa-premium-um-drug-list-": {
       "id": "optum-um-20260101-pa-premium-um-drug-list-",
@@ -1491,10 +1491,10 @@
       "verified": "probed",
       "discovered_from": "optum-premium-um-lists",
       "found_at": "2026-11-16T20:11:22.251Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:55.989Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:34.599Z",
       "last_change": "20261116-201139",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-um-20260101-ql-premium-um-drug-list-": {
       "id": "optum-um-20260101-ql-premium-um-drug-list-",
@@ -1510,10 +1510,10 @@
       "verified": "probed",
       "discovered_from": "optum-premium-um-lists",
       "found_at": "2026-11-16T20:11:22.251Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:56.334Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:34.643Z",
       "last_change": "20261116-201139",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-um-20260701-st-premium-um-drug-list-": {
       "id": "optum-um-20260701-st-premium-um-drug-list-",
@@ -1529,10 +1529,10 @@
       "verified": "probed",
       "discovered_from": "optum-premium-um-lists",
       "found_at": "2026-11-16T20:11:22.252Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:56.444Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:34.703Z",
       "last_change": "20261116-201139",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-um-20260701-pa-premium-um-drug-list-": {
       "id": "optum-um-20260701-pa-premium-um-drug-list-",
@@ -1548,10 +1548,10 @@
       "verified": "probed",
       "discovered_from": "optum-premium-um-lists",
       "found_at": "2026-11-16T20:11:22.252Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:56.656Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:34.774Z",
       "last_change": "20261116-201140",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-um-20260701-ql-premium-um-drug-list-": {
       "id": "optum-um-20260701-ql-premium-um-drug-list-",
@@ -1567,10 +1567,10 @@
       "verified": "probed",
       "discovered_from": "optum-premium-um-lists",
       "found_at": "2026-11-16T20:11:22.252Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:56.760Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:34.809Z",
       "last_change": "20261116-201140",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-um-20270101-st-premium-um-drug-list-": {
       "id": "optum-um-20270101-st-premium-um-drug-list-",
@@ -1586,10 +1586,10 @@
       "verified": "probed",
       "discovered_from": "optum-premium-um-lists",
       "found_at": "2026-11-16T20:11:22.252Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:56.996Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:34.873Z",
       "last_change": "20261116-201140",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-um-20270101-pa-premium-um-drug-list-": {
       "id": "optum-um-20270101-pa-premium-um-drug-list-",
@@ -1605,10 +1605,10 @@
       "verified": "probed",
       "discovered_from": "optum-premium-um-lists",
       "found_at": "2026-11-16T20:11:22.252Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:57.244Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:34.932Z",
       "last_change": "20261116-201141",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-um-20270101-ql-premium-um-drug-list-": {
       "id": "optum-um-20270101-ql-premium-um-drug-list-",
@@ -1624,10 +1624,10 @@
       "verified": "probed",
       "discovered_from": "optum-premium-um-lists",
       "found_at": "2026-11-16T20:11:22.252Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:57.341Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:34.971Z",
       "last_change": "20261116-201141",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-direct-umr-november-2026": {
       "id": "optum-pharmacy-passages-direct-umr-november-2026",
@@ -1641,10 +1641,10 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-12-10T03:53:02.185Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:57.539Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:35.012Z",
       "last_change": "20261210-035311",
-      "error": null
+      "error": "HTTP 406"
     },
     "optum-pharmacy-passages-ehb-november-2026": {
       "id": "optum-pharmacy-passages-ehb-november-2026",
@@ -1658,94 +1658,13 @@
       "verified": "discovered",
       "discovered_from": "https://business.optum.com/en/support/hcp-resources/formulary-updates.html",
       "found_at": "2026-12-10T03:53:02.185Z",
-      "status": "unchanged",
-      "last_checked": "2026-12-17T18:11:57.754Z",
+      "status": "download failed",
+      "last_checked": "2026-12-18T17:58:35.085Z",
       "last_change": "20261210-035311",
-      "error": null
+      "error": "HTTP 406"
     }
   },
   "runs": [
-    {
-      "at": "2026-10-27T18:30:56.144Z",
-      "results": [
-        {
-          "id": "aetna-acp-2027",
-          "status": "unchanged"
-        },
-        {
-          "id": "aetna-acp-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "esi-npf-changes-jul-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "esi-npf-changes-jan-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "esi-npf-flex-changes-jan-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-formulary-updates-page",
-          "status": "update"
-        },
-        {
-          "id": "optum-pharmacy-passages-sep-2025",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-pharmacy-passages-direct-september-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-pharmacy-passages-august-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-pharmacy-passages-july-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-pharmacy-passages-direct-umr-june-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-pharmacy-passages-direct-umr-may-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-pharmacy-passages-direct-umr-april-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-pharmacy-passages-ehb-september-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-pharmacy-passages-ehb-august-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-pharmacy-passages-ehb-july-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-pharmacy-passages-ehb-june-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-pharmacy-passages-ehb-may-2026",
-          "status": "unchanged"
-        },
-        {
-          "id": "optum-pharmacy-passages-ehb-april-2026",
-          "status": "unchanged"
-        }
-      ]
-    },
     {
       "at": "2026-10-28T18:36:56.129Z",
       "results": [
@@ -15862,6 +15781,371 @@
         {
           "id": "optum-pharmacy-passages-ehb-november-2026",
           "status": "unchanged"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-18T17:58:35.085Z",
+      "results": [
+        {
+          "id": "aetna-acp-2027",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-acp-2026",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-acp-official-2027",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-acp-official-2026",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-scc-exclusions-2026",
+          "status": "unchanged"
+        },
+        {
+          "id": "esi-npf-exclusions-2026",
+          "status": "extract failed"
+        },
+        {
+          "id": "esi-npf-flex-exclusions-2026",
+          "status": "extract failed"
+        },
+        {
+          "id": "esi-npf-exclusions-2027",
+          "status": "extract failed"
+        },
+        {
+          "id": "esi-npf-flex-exclusions-2027",
+          "status": "extract failed"
+        },
+        {
+          "id": "esi-npf-changes-jan-2027",
+          "status": "unchanged"
+        },
+        {
+          "id": "esi-flex-changes-jan-2027",
+          "status": "unchanged"
+        },
+        {
+          "id": "esi-basic-hpf-changes-jan-2027",
+          "status": "unchanged"
+        },
+        {
+          "id": "esi-npf-changes-jul-2026",
+          "status": "unchanged"
+        },
+        {
+          "id": "esi-npf-changes-jan-2026",
+          "status": "unchanged"
+        },
+        {
+          "id": "esi-npf-flex-changes-jan-2026",
+          "status": "unchanged"
+        },
+        {
+          "id": "esi-consultant-updates-page",
+          "status": "unchanged"
+        },
+        {
+          "id": "optum-formulary-updates-page",
+          "status": "update"
+        },
+        {
+          "id": "optum-pharmacy-passages-sep-2025",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-premium-standard-formulary-jul-2026",
+          "status": "unchanged"
+        },
+        {
+          "id": "optum-pharmacy-passages-direct-september-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-august-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-july-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-direct-umr-june-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-direct-umr-may-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-direct-umr-april-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-ehb-september-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-ehb-august-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-ehb-july-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-ehb-june-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-ehb-may-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-ehb-april-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-direct-umr-october-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-ehb-october-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "aetna-soc-acp-20240101-soc-for-01-01-24-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acp-20240401-soc-for-04-01-24-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acp-20240701-soc-for-07-01-24-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acp-20241001-soc-for-10-01-24-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acp-20250101-soc-for-01-01-25-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acp-20250401-soc-for-04-01-25-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acp-20250701-soc-for-07-01-25-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acp-20251001-soc-for-10-01-25-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acp-20260101-soc-for-01-01-26-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acp-20260401-soc-for-04-01-26-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acp-20260701-soc-for-07-01-26-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acp-20261001-soc-for-10-01-26-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acp-20270101-soc-for-01-01-27-advance",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-sc-20240101",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-sc-20240401",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-sc-20240701",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-sc-20241001",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-sc-20250101",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-sc-20250401",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-sc-20250701",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-sc-20251001",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-sc-20260101",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-sc-20260401",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-sc-20260701",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-sc-20261001",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-scc-20240101",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-scc-20240401",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-scc-20240701",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-scc-20241001",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-scc-20250101",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-scc-20250401",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-scc-20250701",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-scc-20251001",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-scc-20260101",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-scc-20260401",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-scc-20260701",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-scc-20261001",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acpum-20250101",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acpum-20250401",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acpum-20250701",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acpum-20251001",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acpum-20260101",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acpum-20260401",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acpum-20260701",
+          "status": "unchanged"
+        },
+        {
+          "id": "aetna-soc-acpum-20261001",
+          "status": "unchanged"
+        },
+        {
+          "id": "esi-2026-20basic-20and-20hpf-20changes-20for-20hp-20early-20send",
+          "status": "unchanged"
+        },
+        {
+          "id": "optum-um-20260101-st-premium-um-drug-list-",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-um-20260101-pa-premium-um-drug-list-",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-um-20260101-ql-premium-um-drug-list-",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-um-20260701-st-premium-um-drug-list-",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-um-20260701-pa-premium-um-drug-list-",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-um-20260701-ql-premium-um-drug-list-",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-um-20270101-st-premium-um-drug-list-",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-um-20270101-pa-premium-um-drug-list-",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-um-20270101-ql-premium-um-drug-list-",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-direct-umr-november-2026",
+          "status": "download failed"
+        },
+        {
+          "id": "optum-pharmacy-passages-ehb-november-2026",
+          "status": "download failed"
         }
       ]
     }
