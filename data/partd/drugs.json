@@ -31538,7 +31538,14 @@
    "69784042060",
    "80725042012"
   ],
-  "labeler": ""
+  "labeler": "Waylis Therapeutics LLC",
+  "fda_brand": "Lovaza",
+  "fda_generic": "OMEGA-3-ACID ETHYL ESTERS",
+  "dosage_form": "CAPSULE",
+  "route": "ORAL",
+  "marketing_category": "NDA",
+  "product_type": "HUMAN PRESCRIPTION DRUG",
+  "fda_source": "cms ndc"
  },
  "607295": {
   "name": "dapsone 0.05 MG/MG Topical Gel",
@@ -100117,7 +100124,14 @@
   "route": "ORAL",
   "marketing_category": "NDA",
   "product_type": "HUMAN PRESCRIPTION DRUG",
-  "fda_source": "cms ndc"
+  "fda_source": "cms ndc",
+  "rx_ndcs": [
+   "71858011701",
+   "71858011702",
+   "71858011704",
+   "71858011705",
+   "71858011706"
+  ]
  },
  "2566615": {
   "name": "levothyroxine sodium 0.0375 MG/ML Oral Solution [Tirosint]",
@@ -100135,7 +100149,14 @@
   "route": "ORAL",
   "marketing_category": "NDA",
   "product_type": "HUMAN PRESCRIPTION DRUG",
-  "fda_source": "cms ndc"
+  "fda_source": "cms ndc",
+  "rx_ndcs": [
+   "71858011201",
+   "71858011202",
+   "71858011204",
+   "71858011205",
+   "71858011206"
+  ]
  },
  "2566619": {
   "name": "levothyroxine sodium 0.044 MG/ML Oral Solution [Tirosint]",
@@ -100153,7 +100174,14 @@
   "route": "ORAL",
   "marketing_category": "NDA",
   "product_type": "HUMAN PRESCRIPTION DRUG",
-  "fda_source": "cms ndc"
+  "fda_source": "cms ndc",
+  "rx_ndcs": [
+   "71858011301",
+   "71858011302",
+   "71858011304",
+   "71858011305",
+   "71858011306"
+  ]
  },
  "2567237": {
   "name": "belzutifan 40 MG Oral Tablet [Welireg]",

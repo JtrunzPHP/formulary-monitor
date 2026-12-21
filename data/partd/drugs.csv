@@ -1705,7 +1705,7 @@ rxcui,name,tty,ingredients,brands,ndc,fda_brand,fda_generic,dosage_form,route,la
 607028,pregabalin 300 MG Oral Capsule [Lyrica],SBD,pregabalin,Lyrica,58151024277,Lyrica,PREGABALIN,CAPSULE,ORAL,Viatris Specialty LLC,NDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 607033,pregabalin 50 MG Oral Capsule [Lyrica],SBD,pregabalin,Lyrica,58151023777,Lyrica,PREGABALIN,CAPSULE,ORAL,Viatris Specialty LLC,NDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 607038,pregabalin 75 MG Oral Capsule [Lyrica],SBD,pregabalin,Lyrica,58151023877,Lyrica,PREGABALIN,CAPSULE,ORAL,Viatris Specialty LLC,NDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
-607044,omega-3 acid ethyl esters (USP) 1000 MG Oral Capsule [Lovaza],SBD,omega-3 acid ethyl esters (USP),Lovaza,80725042012,,,,,,,,,ok,2026-10-22
+607044,omega-3 acid ethyl esters (USP) 1000 MG Oral Capsule [Lovaza],SBD,omega-3 acid ethyl esters (USP),Lovaza,80725042012,Lovaza,OMEGA-3-ACID ETHYL ESTERS,CAPSULE,ORAL,Waylis Therapeutics LLC,NDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 607295,dapsone 0.05 MG/MG Topical Gel,SCD,dapsone,Aczone,00713088660,DAPSONE,dapsone,GEL,TOPICAL,"Cosette Pharmaceuticals, Inc.",ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 607579,entecavir 0.05 MG/ML Oral Solution [Baraclude],SBD,entecavir,Baraclude,00003161412,BARACLUDE,entecavir,SOLUTION,ORAL,"E.R. Squibb & Sons, L.L.C.",NDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
 608139,atomoxetine 100 MG Oral Capsule,SCD,atomoxetine,Strattera,68462027130,atomoxetine,atomoxetine,CAPSULE,ORAL,"Glenmark Pharmaceuticals Inc., USA",ANDA,HUMAN PRESCRIPTION DRUG,cms ndc,ok,2026-10-22
