@@ -1,0 +1,2137 @@
+{
+  "tag": "20261118_to_20261217",
+  "prev": "20261118",
+  "latest": "20261217",
+  "contract_year_prev": "2027",
+  "contract_year_latest": "2027",
+  "new_plan_year": false,
+  "generated_at": "2026-12-24T18:19:58.974Z",
+  "plans_matched": 5495,
+  "plans_new": 3,
+  "plans_gone": 0,
+  "transitions": 286,
+  "transitions_compared": 285,
+  "formulary_switches_within_year": 0,
+  "formulary_splits": 0,
+  "total_change_rows": 319,
+  "by_type": {
+    "PA_REMOVED": 52,
+    "ST_REMOVED": 228,
+    "ADDED": 15,
+    "PA_ADDED": 15,
+    "ST_ADDED": 9
+  },
+  "by_plan_parent_plans_affected": {
+    "Humana": {
+      "PA_REMOVED": 1768
+    },
+    "Hamaspik (nonprofit)": {
+      "ST_REMOVED": 6
+    },
+    "Longevity Health Plan (private)": {
+      "ST_REMOVED": 16
+    },
+    "Blue Shield of California (nonprofit)": {
+      "ST_REMOVED": 110
+    },
+    "Chinese Community Health Plan (nonprofit)": {
+      "ST_REMOVED": 12
+    },
+    "Mass General Brigham (nonprofit)": {
+      "PA_REMOVED": 5,
+      "ST_REMOVED": 5
+    },
+    "TSG Guard / Schroer (private)": {
+      "ST_REMOVED": 3
+    },
+    "L.A. Care (public)": {
+      "ST_REMOVED": 2
+    },
+    "Marquis Advantage (private)": {
+      "ST_REMOVED": 6
+    },
+    "Gold Kidney Health Plan (private)": {
+      "ST_REMOVED": 45,
+      "ADDED": 30
+    },
+    "Superior Select (private)": {
+      "ST_REMOVED": 10
+    },
+    "County or public health plan": {
+      "ST_REMOVED": 49,
+      "ADDED": 2,
+      "PA_REMOVED": 8
+    },
+    "Intermountain / SelectHealth (nonprofit)": {
+      "PA_REMOVED": 10
+    },
+    "VillageCare (nonprofit)": {
+      "ST_REMOVED": 9,
+      "ADDED": 4
+    },
+    "Curana Health (private)": {
+      "ST_REMOVED": 20
+    },
+    "Institutional SNP or regional MA startup (private, various)": {
+      "ST_REMOVED": 13
+    },
+    "BayCare (nonprofit)": {
+      "PA_REMOVED": 6
+    },
+    "BrightSpring Health Services (Signature Advantage I-SNP)": {
+      "ST_REMOVED": 6
+    },
+    "Minnesota county-based purchasing (public)": {
+      "ST_REMOVED": 6
+    },
+    "Sentara Health (nonprofit)": {
+      "PA_ADDED": 4,
+      "ST_REMOVED": 4
+    },
+    "Verda Healthcare (private)": {
+      "ST_REMOVED": 18
+    },
+    "Native Advantage (private)": {
+      "ST_REMOVED": 2
+    },
+    "CoxHealth (nonprofit)": {
+      "ST_REMOVED": 9
+    },
+    "Chapters Health / CareNu (nonprofit)": {
+      "ST_REMOVED": 8
+    },
+    "Presbyterian Health Plan (nonprofit)": {
+      "ADDED": 3,
+      "PA_REMOVED": 3
+    },
+    "PruittHealth Premier / UNICO (private)": {
+      "ST_REMOVED": 12
+    },
+    "Independent Health (nonprofit)": {
+      "PA_REMOVED": 18,
+      "ST_ADDED": 18
+    },
+    "Highmark Health (nonprofit)": {
+      "ST_REMOVED": 182,
+      "PA_REMOVED": 63
+    },
+    "El Paso First (public)": {
+      "ST_REMOVED": 8
+    },
+    "Perennial Advantage (private)": {
+      "ST_REMOVED": 18
+    },
+    "ProCare Advantage (private)": {
+      "ST_REMOVED": 6
+    },
+    "SummaCare / General Catalyst (private)": {
+      "ST_REMOVED": 15,
+      "ADDED": 10
+    },
+    "MCS / MHH Healthcare (Puerto Rico, private)": {
+      "ST_REMOVED": 18
+    },
+    "American Health Plan / Mitchell Family Office (private)": {
+      "ST_REMOVED": 38
+    },
+    "Institutional SNP operator (private)": {
+      "ST_REMOVED": 20
+    },
+    "CommunityCare Oklahoma (nonprofit)": {
+      "ST_REMOVED": 8
+    },
+    "AllCare Health (private)": {
+      "ST_REMOVED": 3
+    },
+    "ATRIO Health Plans (private)": {
+      "ST_REMOVED": 33
+    },
+    "Santa Clara Family Health Plan (public)": {
+      "ST_REMOVED": 3
+    },
+    "Simpra Advantage (private)": {
+      "ST_REMOVED": 6
+    },
+    "NHC Advantage (private)": {
+      "ST_REMOVED": 4
+    },
+    "University of California (public)": {
+      "ST_REMOVED": 6
+    },
+    "Troy Health (private)": {
+      "ST_REMOVED": 6
+    },
+    "Community Health Group (nonprofit)": {
+      "ST_REMOVED": 6
+    },
+    "CalOptima (public)": {
+      "PA_REMOVED": 4
+    },
+    "VNS Health (nonprofit)": {
+      "ST_REMOVED": 9,
+      "ADDED": 4
+    },
+    "AIDS Healthcare Foundation (nonprofit)": {
+      "ST_REMOVED": 3,
+      "ADDED": 2
+    },
+    "BCBS Michigan (nonprofit)": {
+      "PA_ADDED": 559,
+      "ST_REMOVED": 559
+    },
+    "Champion Health Plans (private)": {
+      "ST_REMOVED": 48
+    },
+    "MultiCare Health System (nonprofit)": {
+      "ST_REMOVED": 4
+    },
+    "McLaren Health Care (nonprofit)": {
+      "ST_REMOVED": 9
+    },
+    "Liberty Advantage (private)": {
+      "ST_REMOVED": 6
+    },
+    "Elite Health Plan (private)": {
+      "ST_REMOVED": 6
+    },
+    "SIHO (private)": {
+      "ST_REMOVED": 9
+    },
+    "WVU Medicine / Peak Health (nonprofit)": {
+      "ST_REMOVED": 18
+    },
+    "VNA Homecare (nonprofit)": {
+      "ST_REMOVED": 9
+    },
+    "Medica (nonprofit)": {
+      "ST_REMOVED": 8
+    }
+  },
+  "by_manufacturer_plans_affected": {
+    "PRIVATE": {
+      "parent": "Boehringer Ingelheim (private)",
+      "PA_REMOVED": 1809,
+      "ST_REMOVED": 544,
+      "PA_ADDED": 90,
+      "ADDED": 3
+    },
+    "HIK LN": {
+      "parent": "Hikma Pharmaceuticals",
+      "ST_REMOVED": 417,
+      "PA_REMOVED": 28
+    },
+    "FRE GR": {
+      "parent": "Fresenius",
+      "PA_REMOVED": 5
+    },
+    "AXSM": {
+      "parent": "Axsome",
+      "ST_REMOVED": 5
+    },
+    "TEVA": {
+      "parent": "Teva Pharmaceutical",
+      "ADDED": 26,
+      "PA_REMOVED": 1
+    },
+    "ZYDUSLIF IN": {
+      "parent": "Zydus Lifesciences",
+      "ADDED": 26
+    },
+    "BHC": {
+      "parent": "Bausch Health",
+      "PA_REMOVED": 10
+    },
+    "SUNP IN": {
+      "parent": "Sun Pharmaceutical",
+      "PA_REMOVED": 2
+    },
+    "ALKEM IN": {
+      "parent": "Alkem Laboratories (Ascend)",
+      "PA_REMOVED": 3
+    },
+    "JNJ": {
+      "parent": "Johnson & Johnson",
+      "PA_REMOVED": 18,
+      "ST_ADDED": 18,
+      "PA_ADDED": 129,
+      "ST_REMOVED": 129
+    },
+    "6472 TT": {
+      "parent": "Bora Pharmaceuticals (Upsher-Smith)",
+      "PA_REMOVED": 1
+    },
+    "AZN": {
+      "parent": "AstraZeneca",
+      "PA_ADDED": 86,
+      "ST_REMOVED": 86
+    },
+    "4578 JP": {
+      "parent": "Otsuka",
+      "PA_ADDED": 258,
+      "ST_REMOVED": 258
+    },
+    "2186 HK": {
+      "parent": "Luye Pharma",
+      "PA_REMOVED": 5
+    },
+    "OGN": {
+      "parent": "Organon",
+      "PA_REMOVED": 2
+    },
+    "CVS": {
+      "parent": "CVS Health (Cordavis)",
+      "PA_REMOVED": 1
+    }
+  },
+  "enrollment_period": "2026-07",
+  "enrollment_total": 61472857,
+  "by_plan_parent_lives_affected": {
+    "Humana": {
+      "PA_REMOVED": 17220296
+    },
+    "Hamaspik (nonprofit)": {
+      "ST_REMOVED": 6846
+    },
+    "Longevity Health Plan (private)": {
+      "ST_REMOVED": 12812
+    },
+    "Blue Shield of California (nonprofit)": {
+      "ST_REMOVED": 579185
+    },
+    "Chinese Community Health Plan (nonprofit)": {
+      "ST_REMOVED": 17169
+    },
+    "Mass General Brigham (nonprofit)": {
+      "PA_REMOVED": 2902,
+      "ST_REMOVED": 2902
+    },
+    "TSG Guard / Schroer (private)": {
+      "ST_REMOVED": 7071
+    },
+    "L.A. Care (public)": {
+      "ST_REMOVED": 61462
+    },
+    "Marquis Advantage (private)": {
+      "ST_REMOVED": 2044
+    },
+    "Gold Kidney Health Plan (private)": {
+      "ST_REMOVED": 22425,
+      "ADDED": 14950
+    },
+    "Superior Select (private)": {
+      "ST_REMOVED": 10209
+    },
+    "County or public health plan": {
+      "ST_REMOVED": 149474,
+      "ADDED": 5128,
+      "PA_REMOVED": 68224
+    },
+    "Intermountain / SelectHealth (nonprofit)": {
+      "PA_REMOVED": 42856
+    },
+    "VillageCare (nonprofit)": {
+      "ST_REMOVED": 32730,
+      "ADDED": 21500
+    },
+    "Curana Health (private)": {
+      "ST_REMOVED": 6984
+    },
+    "Institutional SNP or regional MA startup (private, various)": {
+      "ST_REMOVED": 0
+    },
+    "BayCare (nonprofit)": {
+      "PA_REMOVED": 59322
+    },
+    "BrightSpring Health Services (Signature Advantage I-SNP)": {
+      "ST_REMOVED": 3279
+    },
+    "Minnesota county-based purchasing (public)": {
+      "ST_REMOVED": 8511
+    },
+    "Sentara Health (nonprofit)": {
+      "PA_ADDED": 20382,
+      "ST_REMOVED": 20382
+    },
+    "Verda Healthcare (private)": {
+      "ST_REMOVED": 11952
+    },
+    "Native Advantage (private)": {
+      "ST_REMOVED": 0
+    },
+    "CoxHealth (nonprofit)": {
+      "ST_REMOVED": 13125
+    },
+    "Chapters Health / CareNu (nonprofit)": {
+      "ST_REMOVED": 416
+    },
+    "Presbyterian Health Plan (nonprofit)": {
+      "ADDED": 13450,
+      "PA_REMOVED": 13450
+    },
+    "PruittHealth Premier / UNICO (private)": {
+      "ST_REMOVED": 7674
+    },
+    "Independent Health (nonprofit)": {
+      "PA_REMOVED": 71520,
+      "ST_ADDED": 71520
+    },
+    "Highmark Health (nonprofit)": {
+      "ST_REMOVED": 485478,
+      "PA_REMOVED": 413019
+    },
+    "El Paso First (public)": {
+      "ST_REMOVED": 3752
+    },
+    "Perennial Advantage (private)": {
+      "ST_REMOVED": 3736
+    },
+    "ProCare Advantage (private)": {
+      "ST_REMOVED": 1954
+    },
+    "SummaCare / General Catalyst (private)": {
+      "ST_REMOVED": 92079,
+      "ADDED": 61386
+    },
+    "MCS / MHH Healthcare (Puerto Rico, private)": {
+      "ST_REMOVED": 53337
+    },
+    "American Health Plan / Mitchell Family Office (private)": {
+      "ST_REMOVED": 15830
+    },
+    "Institutional SNP operator (private)": {
+      "ST_REMOVED": 17663
+    },
+    "CommunityCare Oklahoma (nonprofit)": {
+      "ST_REMOVED": 68370
+    },
+    "AllCare Health (private)": {
+      "ST_REMOVED": 7281
+    },
+    "ATRIO Health Plans (private)": {
+      "ST_REMOVED": 98397
+    },
+    "Santa Clara Family Health Plan (public)": {
+      "ST_REMOVED": 35553
+    },
+    "Simpra Advantage (private)": {
+      "ST_REMOVED": 7274
+    },
+    "NHC Advantage (private)": {
+      "ST_REMOVED": 2690
+    },
+    "University of California (public)": {
+      "ST_REMOVED": 35337
+    },
+    "Troy Health (private)": {
+      "ST_REMOVED": 5091
+    },
+    "Community Health Group (nonprofit)": {
+      "ST_REMOVED": 31674
+    },
+    "CalOptima (public)": {
+      "PA_REMOVED": 75668
+    },
+    "VNS Health (nonprofit)": {
+      "ST_REMOVED": 206316,
+      "ADDED": 125572
+    },
+    "AIDS Healthcare Foundation (nonprofit)": {
+      "ST_REMOVED": 1803,
+      "ADDED": 1202
+    },
+    "BCBS Michigan (nonprofit)": {
+      "PA_ADDED": 2374073,
+      "ST_REMOVED": 2374073
+    },
+    "Champion Health Plans (private)": {
+      "ST_REMOVED": 23694
+    },
+    "MultiCare Health System (nonprofit)": {
+      "ST_REMOVED": 0
+    },
+    "McLaren Health Care (nonprofit)": {
+      "ST_REMOVED": 7233
+    },
+    "Liberty Advantage (private)": {
+      "ST_REMOVED": 6100
+    },
+    "Elite Health Plan (private)": {
+      "ST_REMOVED": 90
+    },
+    "SIHO (private)": {
+      "ST_REMOVED": 31767
+    },
+    "WVU Medicine / Peak Health (nonprofit)": {
+      "ST_REMOVED": 25144
+    },
+    "VNA Homecare (nonprofit)": {
+      "ST_REMOVED": 1923
+    },
+    "Medica (nonprofit)": {
+      "ST_REMOVED": 21638
+    }
+  },
+  "by_manufacturer_lives_affected": {
+    "PRIVATE": {
+      "parent": "Boehringer Ingelheim (private)",
+      "PA_REMOVED": 17527133,
+      "ST_REMOVED": 1365228,
+      "PA_ADDED": 385624,
+      "ADDED": 13450
+    },
+    "HIK LN": {
+      "parent": "Hikma Pharmaceuticals",
+      "ST_REMOVED": 1264968,
+      "PA_REMOVED": 183564
+    },
+    "FRE GR": {
+      "parent": "Fresenius",
+      "PA_REMOVED": 2902
+    },
+    "AXSM": {
+      "parent": "Axsome",
+      "ST_REMOVED": 2902
+    },
+    "TEVA": {
+      "parent": "Teva Pharmaceutical",
+      "ADDED": 114869,
+      "PA_REMOVED": 18917
+    },
+    "ZYDUSLIF IN": {
+      "parent": "Zydus Lifesciences",
+      "ADDED": 114869
+    },
+    "BHC": {
+      "parent": "Bausch Health",
+      "PA_REMOVED": 42856
+    },
+    "SUNP IN": {
+      "parent": "Sun Pharmaceutical",
+      "PA_REMOVED": 19774
+    },
+    "ALKEM IN": {
+      "parent": "Alkem Laboratories (Ascend)",
+      "PA_REMOVED": 13450
+    },
+    "JNJ": {
+      "parent": "Johnson & Johnson",
+      "PA_REMOVED": 71520,
+      "ST_ADDED": 71520,
+      "PA_ADDED": 547863,
+      "ST_REMOVED": 547863
+    },
+    "6472 TT": {
+      "parent": "Bora Pharmaceuticals (Upsher-Smith)",
+      "PA_REMOVED": 18917
+    },
+    "AZN": {
+      "parent": "AstraZeneca",
+      "PA_ADDED": 365242,
+      "ST_REMOVED": 365242
+    },
+    "4578 JP": {
+      "parent": "Otsuka",
+      "PA_ADDED": 1095726,
+      "ST_REMOVED": 1095726
+    },
+    "2186 HK": {
+      "parent": "Luye Pharma",
+      "PA_REMOVED": 42640
+    },
+    "OGN": {
+      "parent": "Organon",
+      "PA_REMOVED": 17056
+    },
+    "CVS": {
+      "parent": "CVS Health (Cordavis)",
+      "PA_REMOVED": 8528
+    }
+  },
+  "transitions_tier_structure_changed": 1,
+  "top_changes": [
+    {
+      "rxcui": "1545664",
+      "change": "PA_REMOVED",
+      "drug": "empagliflozin 10 MG Oral Tablet [Jardiance]",
+      "tty": "SBD",
+      "ingredients": "empagliflozin",
+      "labeler": "Boehringer Ingelheim Pharmaceuticals, Inc.",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 7,
+      "plans": 884,
+      "lives": 8610148,
+      "structural": 0,
+      "parents": [
+        "Humana (884)"
+      ],
+      "lives_parents": [
+        "Humana (8610148)"
+      ]
+    },
+    {
+      "rxcui": "1545668",
+      "change": "PA_REMOVED",
+      "drug": "empagliflozin 25 MG Oral Tablet [Jardiance]",
+      "tty": "SBD",
+      "ingredients": "empagliflozin",
+      "labeler": "Boehringer Ingelheim Pharmaceuticals, Inc.",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 7,
+      "plans": 884,
+      "lives": 8610148,
+      "structural": 0,
+      "parents": [
+        "Humana (884)"
+      ],
+      "lives_parents": [
+        "Humana (8610148)"
+      ]
+    },
+    {
+      "rxcui": "1545664",
+      "change": "ST_REMOVED",
+      "drug": "empagliflozin 10 MG Oral Tablet [Jardiance]",
+      "tty": "SBD",
+      "ingredients": "empagliflozin",
+      "labeler": "Boehringer Ingelheim Pharmaceuticals, Inc.",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 38,
+      "plans": 272,
+      "lives": 682614,
+      "structural": 0,
+      "parents": [
+        "Highmark Health (nonprofit) (91)",
+        "BCBS Michigan (nonprofit) (43)",
+        "Blue Shield of California (nonprofit) (22)",
+        "American Health Plan / Mitchell Family Office (private) (19)",
+        "Curana Health (private) (10)",
+        "Perennial Advantage (private) (9)",
+        "WVU Medicine / Peak Health (nonprofit) (9)",
+        "Longevity Health Plan (private) (8)",
+        "County or public health plan (8)",
+        "Institutional SNP operator (private) (7)",
+        "PruittHealth Premier / UNICO (private) (6)",
+        "Chapters Health / CareNu (nonprofit) (4)",
+        "El Paso First (public) (4)",
+        "CommunityCare Oklahoma (nonprofit) (4)",
+        "Medica (nonprofit) (4)",
+        "Marquis Advantage (private) (3)",
+        "ProCare Advantage (private) (3)",
+        "Simpra Advantage (private) (3)",
+        "Liberty Advantage (private) (3)",
+        "Institutional SNP or regional MA startup (private, various) (2)",
+        "Superior Select (private) (2)",
+        "Sentara Health (nonprofit) (2)",
+        "NHC Advantage (private) (2)",
+        "MultiCare Health System (nonprofit) (2)",
+        "L.A. Care (public) (1)",
+        "Native Advantage (private) (1)"
+      ],
+      "lives_parents": [
+        "Highmark Health (nonprofit) (242739)",
+        "BCBS Michigan (nonprofit) (182621)",
+        "Blue Shield of California (nonprofit) (115837)",
+        "CommunityCare Oklahoma (nonprofit) (34185)",
+        "L.A. Care (public) (30731)",
+        "WVU Medicine / Peak Health (nonprofit) (12572)",
+        "Medica (nonprofit) (10819)",
+        "Sentara Health (nonprofit) (10191)",
+        "American Health Plan / Mitchell Family Office (private) (7915)",
+        "Longevity Health Plan (private) (6406)",
+        "Institutional SNP operator (private) (4510)",
+        "PruittHealth Premier / UNICO (private) (3837)",
+        "Simpra Advantage (private) (3637)",
+        "Curana Health (private) (3492)",
+        "Liberty Advantage (private) (3050)",
+        "County or public health plan (1897)",
+        "El Paso First (public) (1876)",
+        "Perennial Advantage (private) (1868)",
+        "NHC Advantage (private) (1345)",
+        "Marquis Advantage (private) (1022)",
+        "ProCare Advantage (private) (977)",
+        "Superior Select (private) (879)",
+        "Chapters Health / CareNu (nonprofit) (208)",
+        "Institutional SNP or regional MA startup (private, various) (0)",
+        "Native Advantage (private) (0)",
+        "MultiCare Health System (nonprofit) (0)"
+      ]
+    },
+    {
+      "rxcui": "1545668",
+      "change": "ST_REMOVED",
+      "drug": "empagliflozin 25 MG Oral Tablet [Jardiance]",
+      "tty": "SBD",
+      "ingredients": "empagliflozin",
+      "labeler": "Boehringer Ingelheim Pharmaceuticals, Inc.",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 38,
+      "plans": 272,
+      "lives": 682614,
+      "structural": 0,
+      "parents": [
+        "Highmark Health (nonprofit) (91)",
+        "BCBS Michigan (nonprofit) (43)",
+        "Blue Shield of California (nonprofit) (22)",
+        "American Health Plan / Mitchell Family Office (private) (19)",
+        "Curana Health (private) (10)",
+        "Perennial Advantage (private) (9)",
+        "WVU Medicine / Peak Health (nonprofit) (9)",
+        "Longevity Health Plan (private) (8)",
+        "County or public health plan (8)",
+        "Institutional SNP operator (private) (7)",
+        "PruittHealth Premier / UNICO (private) (6)",
+        "Chapters Health / CareNu (nonprofit) (4)",
+        "El Paso First (public) (4)",
+        "CommunityCare Oklahoma (nonprofit) (4)",
+        "Medica (nonprofit) (4)",
+        "Marquis Advantage (private) (3)",
+        "ProCare Advantage (private) (3)",
+        "Simpra Advantage (private) (3)",
+        "Liberty Advantage (private) (3)",
+        "Institutional SNP or regional MA startup (private, various) (2)",
+        "Superior Select (private) (2)",
+        "Sentara Health (nonprofit) (2)",
+        "NHC Advantage (private) (2)",
+        "MultiCare Health System (nonprofit) (2)",
+        "L.A. Care (public) (1)",
+        "Native Advantage (private) (1)"
+      ],
+      "lives_parents": [
+        "Highmark Health (nonprofit) (242739)",
+        "BCBS Michigan (nonprofit) (182621)",
+        "Blue Shield of California (nonprofit) (115837)",
+        "CommunityCare Oklahoma (nonprofit) (34185)",
+        "L.A. Care (public) (30731)",
+        "WVU Medicine / Peak Health (nonprofit) (12572)",
+        "Medica (nonprofit) (10819)",
+        "Sentara Health (nonprofit) (10191)",
+        "American Health Plan / Mitchell Family Office (private) (7915)",
+        "Longevity Health Plan (private) (6406)",
+        "Institutional SNP operator (private) (4510)",
+        "PruittHealth Premier / UNICO (private) (3837)",
+        "Simpra Advantage (private) (3637)",
+        "Curana Health (private) (3492)",
+        "Liberty Advantage (private) (3050)",
+        "County or public health plan (1897)",
+        "El Paso First (public) (1876)",
+        "Perennial Advantage (private) (1868)",
+        "NHC Advantage (private) (1345)",
+        "Marquis Advantage (private) (1022)",
+        "ProCare Advantage (private) (977)",
+        "Superior Select (private) (879)",
+        "Chapters Health / CareNu (nonprofit) (208)",
+        "Institutional SNP or regional MA startup (private, various) (0)",
+        "Native Advantage (private) (0)",
+        "MultiCare Health System (nonprofit) (0)"
+      ]
+    },
+    {
+      "rxcui": "824295",
+      "change": "ST_REMOVED",
+      "drug": "rufinamide 200 MG Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "rufinamide",
+      "labeler": "Hikma Pharmaceuticals USA Inc.",
+      "mfr_ticker": "HIK LN",
+      "transitions": 46,
+      "plans": 139,
+      "lives": 421656,
+      "structural": 0,
+      "parents": [
+        "Blue Shield of California (nonprofit) (22)",
+        "Champion Health Plans (private) (16)",
+        "Gold Kidney Health Plan (private) (15)",
+        "County or public health plan (11)",
+        "ATRIO Health Plans (private) (11)",
+        "Verda Healthcare (private) (6)",
+        "MCS / MHH Healthcare (Puerto Rico, private) (6)",
+        "SummaCare / General Catalyst (private) (5)",
+        "Chinese Community Health Plan (nonprofit) (4)",
+        "VillageCare (nonprofit) (3)",
+        "CoxHealth (nonprofit) (3)",
+        "VNS Health (nonprofit) (3)",
+        "Institutional SNP or regional MA startup (private, various) (3)",
+        "McLaren Health Care (nonprofit) (3)",
+        "SIHO (private) (3)",
+        "VNA Homecare (nonprofit) (3)",
+        "Hamaspik (nonprofit) (2)",
+        "Superior Select (private) (2)",
+        "BrightSpring Health Services (Signature Advantage I-SNP) (2)",
+        "Minnesota county-based purchasing (public) (2)",
+        "University of California (public) (2)",
+        "Troy Health (private) (2)",
+        "Community Health Group (nonprofit) (2)",
+        "Institutional SNP operator (private) (2)",
+        "Elite Health Plan (private) (2)",
+        "TSG Guard / Schroer (private) (1)",
+        "AllCare Health (private) (1)",
+        "Santa Clara Family Health Plan (public) (1)",
+        "AIDS Healthcare Foundation (nonprofit) (1)"
+      ],
+      "lives_parents": [
+        "Blue Shield of California (nonprofit) (115837)",
+        "VNS Health (nonprofit) (68772)",
+        "County or public health plan (48560)",
+        "ATRIO Health Plans (private) (32799)",
+        "SummaCare / General Catalyst (private) (30693)",
+        "MCS / MHH Healthcare (Puerto Rico, private) (17779)",
+        "Santa Clara Family Health Plan (public) (11851)",
+        "University of California (public) (11779)",
+        "VillageCare (nonprofit) (10910)",
+        "SIHO (private) (10589)",
+        "Community Health Group (nonprofit) (10558)",
+        "Champion Health Plans (private) (7898)",
+        "Gold Kidney Health Plan (private) (7475)",
+        "Chinese Community Health Plan (nonprofit) (5723)",
+        "CoxHealth (nonprofit) (4375)",
+        "Verda Healthcare (private) (3984)",
+        "Institutional SNP operator (private) (2881)",
+        "Minnesota county-based purchasing (public) (2837)",
+        "Superior Select (private) (2817)",
+        "AllCare Health (private) (2427)",
+        "McLaren Health Care (nonprofit) (2411)",
+        "TSG Guard / Schroer (private) (2357)",
+        "Hamaspik (nonprofit) (2282)",
+        "Troy Health (private) (1697)",
+        "BrightSpring Health Services (Signature Advantage I-SNP) (1093)",
+        "VNA Homecare (nonprofit) (641)",
+        "AIDS Healthcare Foundation (nonprofit) (601)",
+        "Elite Health Plan (private) (30)",
+        "Institutional SNP or regional MA startup (private, various) (0)"
+      ]
+    },
+    {
+      "rxcui": "824301",
+      "change": "ST_REMOVED",
+      "drug": "rufinamide 400 MG Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "rufinamide",
+      "labeler": "Hikma Pharmaceuticals USA Inc.",
+      "mfr_ticker": "HIK LN",
+      "transitions": 46,
+      "plans": 139,
+      "lives": 421656,
+      "structural": 0,
+      "parents": [
+        "Blue Shield of California (nonprofit) (22)",
+        "Champion Health Plans (private) (16)",
+        "Gold Kidney Health Plan (private) (15)",
+        "County or public health plan (11)",
+        "ATRIO Health Plans (private) (11)",
+        "Verda Healthcare (private) (6)",
+        "MCS / MHH Healthcare (Puerto Rico, private) (6)",
+        "SummaCare / General Catalyst (private) (5)",
+        "Chinese Community Health Plan (nonprofit) (4)",
+        "VillageCare (nonprofit) (3)",
+        "CoxHealth (nonprofit) (3)",
+        "VNS Health (nonprofit) (3)",
+        "Institutional SNP or regional MA startup (private, various) (3)",
+        "McLaren Health Care (nonprofit) (3)",
+        "SIHO (private) (3)",
+        "VNA Homecare (nonprofit) (3)",
+        "Hamaspik (nonprofit) (2)",
+        "Superior Select (private) (2)",
+        "BrightSpring Health Services (Signature Advantage I-SNP) (2)",
+        "Minnesota county-based purchasing (public) (2)",
+        "University of California (public) (2)",
+        "Troy Health (private) (2)",
+        "Community Health Group (nonprofit) (2)",
+        "Institutional SNP operator (private) (2)",
+        "Elite Health Plan (private) (2)",
+        "TSG Guard / Schroer (private) (1)",
+        "AllCare Health (private) (1)",
+        "Santa Clara Family Health Plan (public) (1)",
+        "AIDS Healthcare Foundation (nonprofit) (1)"
+      ],
+      "lives_parents": [
+        "Blue Shield of California (nonprofit) (115837)",
+        "VNS Health (nonprofit) (68772)",
+        "County or public health plan (48560)",
+        "ATRIO Health Plans (private) (32799)",
+        "SummaCare / General Catalyst (private) (30693)",
+        "MCS / MHH Healthcare (Puerto Rico, private) (17779)",
+        "Santa Clara Family Health Plan (public) (11851)",
+        "University of California (public) (11779)",
+        "VillageCare (nonprofit) (10910)",
+        "SIHO (private) (10589)",
+        "Community Health Group (nonprofit) (10558)",
+        "Champion Health Plans (private) (7898)",
+        "Gold Kidney Health Plan (private) (7475)",
+        "Chinese Community Health Plan (nonprofit) (5723)",
+        "CoxHealth (nonprofit) (4375)",
+        "Verda Healthcare (private) (3984)",
+        "Institutional SNP operator (private) (2881)",
+        "Minnesota county-based purchasing (public) (2837)",
+        "Superior Select (private) (2817)",
+        "AllCare Health (private) (2427)",
+        "McLaren Health Care (nonprofit) (2411)",
+        "TSG Guard / Schroer (private) (2357)",
+        "Hamaspik (nonprofit) (2282)",
+        "Troy Health (private) (1697)",
+        "BrightSpring Health Services (Signature Advantage I-SNP) (1093)",
+        "VNA Homecare (nonprofit) (641)",
+        "AIDS Healthcare Foundation (nonprofit) (601)",
+        "Elite Health Plan (private) (30)",
+        "Institutional SNP or regional MA startup (private, various) (0)"
+      ]
+    },
+    {
+      "rxcui": "1092357",
+      "change": "ST_REMOVED",
+      "drug": "rufinamide 40 MG/ML Oral Suspension",
+      "tty": "SCD",
+      "ingredients": "rufinamide",
+      "labeler": "Hikma Pharmaceuticals USA Inc.",
+      "mfr_ticker": "HIK LN",
+      "transitions": 46,
+      "plans": 139,
+      "lives": 421656,
+      "structural": 0,
+      "parents": [
+        "Blue Shield of California (nonprofit) (22)",
+        "Champion Health Plans (private) (16)",
+        "Gold Kidney Health Plan (private) (15)",
+        "County or public health plan (11)",
+        "ATRIO Health Plans (private) (11)",
+        "Verda Healthcare (private) (6)",
+        "MCS / MHH Healthcare (Puerto Rico, private) (6)",
+        "SummaCare / General Catalyst (private) (5)",
+        "Chinese Community Health Plan (nonprofit) (4)",
+        "VillageCare (nonprofit) (3)",
+        "CoxHealth (nonprofit) (3)",
+        "VNS Health (nonprofit) (3)",
+        "Institutional SNP or regional MA startup (private, various) (3)",
+        "McLaren Health Care (nonprofit) (3)",
+        "SIHO (private) (3)",
+        "VNA Homecare (nonprofit) (3)",
+        "Hamaspik (nonprofit) (2)",
+        "Superior Select (private) (2)",
+        "BrightSpring Health Services (Signature Advantage I-SNP) (2)",
+        "Minnesota county-based purchasing (public) (2)",
+        "University of California (public) (2)",
+        "Troy Health (private) (2)",
+        "Community Health Group (nonprofit) (2)",
+        "Institutional SNP operator (private) (2)",
+        "Elite Health Plan (private) (2)",
+        "TSG Guard / Schroer (private) (1)",
+        "AllCare Health (private) (1)",
+        "Santa Clara Family Health Plan (public) (1)",
+        "AIDS Healthcare Foundation (nonprofit) (1)"
+      ],
+      "lives_parents": [
+        "Blue Shield of California (nonprofit) (115837)",
+        "VNS Health (nonprofit) (68772)",
+        "County or public health plan (48560)",
+        "ATRIO Health Plans (private) (32799)",
+        "SummaCare / General Catalyst (private) (30693)",
+        "MCS / MHH Healthcare (Puerto Rico, private) (17779)",
+        "Santa Clara Family Health Plan (public) (11851)",
+        "University of California (public) (11779)",
+        "VillageCare (nonprofit) (10910)",
+        "SIHO (private) (10589)",
+        "Community Health Group (nonprofit) (10558)",
+        "Champion Health Plans (private) (7898)",
+        "Gold Kidney Health Plan (private) (7475)",
+        "Chinese Community Health Plan (nonprofit) (5723)",
+        "CoxHealth (nonprofit) (4375)",
+        "Verda Healthcare (private) (3984)",
+        "Institutional SNP operator (private) (2881)",
+        "Minnesota county-based purchasing (public) (2837)",
+        "Superior Select (private) (2817)",
+        "AllCare Health (private) (2427)",
+        "McLaren Health Care (nonprofit) (2411)",
+        "TSG Guard / Schroer (private) (2357)",
+        "Hamaspik (nonprofit) (2282)",
+        "Troy Health (private) (1697)",
+        "BrightSpring Health Services (Signature Advantage I-SNP) (1093)",
+        "VNA Homecare (nonprofit) (641)",
+        "AIDS Healthcare Foundation (nonprofit) (601)",
+        "Elite Health Plan (private) (30)",
+        "Institutional SNP or regional MA startup (private, various) (0)"
+      ]
+    },
+    {
+      "rxcui": "1545664",
+      "change": "PA_ADDED",
+      "drug": "empagliflozin 10 MG Oral Tablet [Jardiance]",
+      "tty": "SBD",
+      "ingredients": "empagliflozin",
+      "labeler": "Boehringer Ingelheim Pharmaceuticals, Inc.",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 2,
+      "plans": 45,
+      "lives": 192812,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)",
+        "Sentara Health (nonprofit) (2)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)",
+        "Sentara Health (nonprofit) (10191)"
+      ]
+    },
+    {
+      "rxcui": "1545668",
+      "change": "PA_ADDED",
+      "drug": "empagliflozin 25 MG Oral Tablet [Jardiance]",
+      "tty": "SBD",
+      "ingredients": "empagliflozin",
+      "labeler": "Boehringer Ingelheim Pharmaceuticals, Inc.",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 2,
+      "plans": 45,
+      "lives": 192812,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)",
+        "Sentara Health (nonprofit) (2)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)",
+        "Sentara Health (nonprofit) (10191)"
+      ]
+    },
+    {
+      "rxcui": "1486981",
+      "change": "PA_ADDED",
+      "drug": "dapagliflozin 5 MG Oral Tablet [Farxiga]",
+      "tty": "SBD",
+      "ingredients": "dapagliflozin",
+      "labeler": "AstraZeneca Pharmaceuticals LP",
+      "mfr_ticker": "AZN",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1486981",
+      "change": "ST_REMOVED",
+      "drug": "dapagliflozin 5 MG Oral Tablet [Farxiga]",
+      "tty": "SBD",
+      "ingredients": "dapagliflozin",
+      "labeler": "AstraZeneca Pharmaceuticals LP",
+      "mfr_ticker": "AZN",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1486977",
+      "change": "PA_ADDED",
+      "drug": "dapagliflozin 10 MG Oral Tablet [Farxiga]",
+      "tty": "SBD",
+      "ingredients": "dapagliflozin",
+      "labeler": "AstraZeneca Pharmaceuticals LP",
+      "mfr_ticker": "AZN",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1486977",
+      "change": "ST_REMOVED",
+      "drug": "dapagliflozin 10 MG Oral Tablet [Farxiga]",
+      "tty": "SBD",
+      "ingredients": "dapagliflozin",
+      "labeler": "AstraZeneca Pharmaceuticals LP",
+      "mfr_ticker": "AZN",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1658325",
+      "change": "PA_ADDED",
+      "drug": "brexpiprazole 0.25 MG Oral Tablet [Rexulti]",
+      "tty": "SBD",
+      "ingredients": "brexpiprazole",
+      "labeler": "Otsuka America Pharmaceutical, Inc.",
+      "mfr_ticker": "4578 JP",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1658325",
+      "change": "ST_REMOVED",
+      "drug": "brexpiprazole 0.25 MG Oral Tablet [Rexulti]",
+      "tty": "SBD",
+      "ingredients": "brexpiprazole",
+      "labeler": "Otsuka America Pharmaceutical, Inc.",
+      "mfr_ticker": "4578 JP",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1658329",
+      "change": "PA_ADDED",
+      "drug": "brexpiprazole 0.5 MG Oral Tablet [Rexulti]",
+      "tty": "SBD",
+      "ingredients": "brexpiprazole",
+      "labeler": "Otsuka America Pharmaceutical, Inc.",
+      "mfr_ticker": "4578 JP",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1658329",
+      "change": "ST_REMOVED",
+      "drug": "brexpiprazole 0.5 MG Oral Tablet [Rexulti]",
+      "tty": "SBD",
+      "ingredients": "brexpiprazole",
+      "labeler": "Otsuka America Pharmaceutical, Inc.",
+      "mfr_ticker": "4578 JP",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1658333",
+      "change": "PA_ADDED",
+      "drug": "brexpiprazole 1 MG Oral Tablet [Rexulti]",
+      "tty": "SBD",
+      "ingredients": "brexpiprazole",
+      "labeler": "Otsuka America Pharmaceutical, Inc.",
+      "mfr_ticker": "4578 JP",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1658333",
+      "change": "ST_REMOVED",
+      "drug": "brexpiprazole 1 MG Oral Tablet [Rexulti]",
+      "tty": "SBD",
+      "ingredients": "brexpiprazole",
+      "labeler": "Otsuka America Pharmaceutical, Inc.",
+      "mfr_ticker": "4578 JP",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1658337",
+      "change": "PA_ADDED",
+      "drug": "brexpiprazole 2 MG Oral Tablet [Rexulti]",
+      "tty": "SBD",
+      "ingredients": "brexpiprazole",
+      "labeler": "Otsuka America Pharmaceutical, Inc.",
+      "mfr_ticker": "4578 JP",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1658337",
+      "change": "ST_REMOVED",
+      "drug": "brexpiprazole 2 MG Oral Tablet [Rexulti]",
+      "tty": "SBD",
+      "ingredients": "brexpiprazole",
+      "labeler": "Otsuka America Pharmaceutical, Inc.",
+      "mfr_ticker": "4578 JP",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1658341",
+      "change": "PA_ADDED",
+      "drug": "brexpiprazole 3 MG Oral Tablet [Rexulti]",
+      "tty": "SBD",
+      "ingredients": "brexpiprazole",
+      "labeler": "Otsuka America Pharmaceutical, Inc.",
+      "mfr_ticker": "4578 JP",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1658341",
+      "change": "ST_REMOVED",
+      "drug": "brexpiprazole 3 MG Oral Tablet [Rexulti]",
+      "tty": "SBD",
+      "ingredients": "brexpiprazole",
+      "labeler": "Otsuka America Pharmaceutical, Inc.",
+      "mfr_ticker": "4578 JP",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1658345",
+      "change": "PA_ADDED",
+      "drug": "brexpiprazole 4 MG Oral Tablet [Rexulti]",
+      "tty": "SBD",
+      "ingredients": "brexpiprazole",
+      "labeler": "Otsuka America Pharmaceutical, Inc.",
+      "mfr_ticker": "4578 JP",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1658345",
+      "change": "ST_REMOVED",
+      "drug": "brexpiprazole 4 MG Oral Tablet [Rexulti]",
+      "tty": "SBD",
+      "ingredients": "brexpiprazole",
+      "labeler": "Otsuka America Pharmaceutical, Inc.",
+      "mfr_ticker": "4578 JP",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "2607531",
+      "change": "PA_ADDED",
+      "drug": "lumateperone 10.5 MG Oral Capsule [Caplyta]",
+      "tty": "SBD",
+      "ingredients": "lumateperone",
+      "labeler": "Intra-Cellular Therapies, Inc",
+      "mfr_ticker": "JNJ",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "2607531",
+      "change": "ST_REMOVED",
+      "drug": "lumateperone 10.5 MG Oral Capsule [Caplyta]",
+      "tty": "SBD",
+      "ingredients": "lumateperone",
+      "labeler": "Intra-Cellular Therapies, Inc",
+      "mfr_ticker": "JNJ",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "2607535",
+      "change": "PA_ADDED",
+      "drug": "lumateperone 21 MG Oral Capsule [Caplyta]",
+      "tty": "SBD",
+      "ingredients": "lumateperone",
+      "labeler": "Intra-Cellular Therapies, Inc",
+      "mfr_ticker": "JNJ",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "2607535",
+      "change": "ST_REMOVED",
+      "drug": "lumateperone 21 MG Oral Capsule [Caplyta]",
+      "tty": "SBD",
+      "ingredients": "lumateperone",
+      "labeler": "Intra-Cellular Therapies, Inc",
+      "mfr_ticker": "JNJ",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "2275613",
+      "change": "PA_ADDED",
+      "drug": "lumateperone 42 MG Oral Capsule [Caplyta]",
+      "tty": "SBD",
+      "ingredients": "lumateperone",
+      "labeler": "Intra-Cellular Therapies, Inc",
+      "mfr_ticker": "JNJ",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "2275613",
+      "change": "ST_REMOVED",
+      "drug": "lumateperone 42 MG Oral Capsule [Caplyta]",
+      "tty": "SBD",
+      "ingredients": "lumateperone",
+      "labeler": "Intra-Cellular Therapies, Inc",
+      "mfr_ticker": "JNJ",
+      "transitions": 1,
+      "plans": 43,
+      "lives": 182621,
+      "structural": 0,
+      "parents": [
+        "BCBS Michigan (nonprofit) (43)"
+      ],
+      "lives_parents": [
+        "BCBS Michigan (nonprofit) (182621)"
+      ]
+    },
+    {
+      "rxcui": "1368954",
+      "change": "ADDED",
+      "drug": "mesalamine 400 MG Delayed Release Oral Capsule",
+      "tty": "SCD",
+      "ingredients": "mesalamine",
+      "labeler": "Teva Pharmaceuticals USA, Inc.",
+      "mfr_ticker": "TEVA",
+      "transitions": 7,
+      "plans": 26,
+      "lives": 114869,
+      "structural": 0,
+      "parents": [
+        "Gold Kidney Health Plan (private) (15)",
+        "SummaCare / General Catalyst (private) (5)",
+        "VillageCare (nonprofit) (2)",
+        "VNS Health (nonprofit) (2)",
+        "County or public health plan (1)",
+        "AIDS Healthcare Foundation (nonprofit) (1)"
+      ],
+      "lives_parents": [
+        "VNS Health (nonprofit) (62786)",
+        "SummaCare / General Catalyst (private) (30693)",
+        "VillageCare (nonprofit) (10750)",
+        "Gold Kidney Health Plan (private) (7475)",
+        "County or public health plan (2564)",
+        "AIDS Healthcare Foundation (nonprofit) (601)"
+      ]
+    },
+    {
+      "rxcui": "833234",
+      "change": "ADDED",
+      "drug": "mesalamine 800 MG Delayed Release Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "mesalamine",
+      "labeler": "Zydus Pharmaceuticals USA Inc.",
+      "mfr_ticker": "ZYDUSLIF IN",
+      "transitions": 7,
+      "plans": 26,
+      "lives": 114869,
+      "structural": 0,
+      "parents": [
+        "Gold Kidney Health Plan (private) (15)",
+        "SummaCare / General Catalyst (private) (5)",
+        "VillageCare (nonprofit) (2)",
+        "VNS Health (nonprofit) (2)",
+        "County or public health plan (1)",
+        "AIDS Healthcare Foundation (nonprofit) (1)"
+      ],
+      "lives_parents": [
+        "VNS Health (nonprofit) (62786)",
+        "SummaCare / General Catalyst (private) (30693)",
+        "VillageCare (nonprofit) (10750)",
+        "Gold Kidney Health Plan (private) (7475)",
+        "County or public health plan (2564)",
+        "AIDS Healthcare Foundation (nonprofit) (601)"
+      ]
+    },
+    {
+      "rxcui": "702519",
+      "change": "PA_REMOVED",
+      "drug": "phenobarbital 4 MG/ML Oral Solution",
+      "tty": "SCD",
+      "ingredients": "phenobarbital",
+      "labeler": "PAI Holdings, LLC dba PAI Pharma",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 1,
+      "plans": 7,
+      "lives": 45891,
+      "structural": 0,
+      "parents": [
+        "Highmark Health (nonprofit) (7)"
+      ],
+      "lives_parents": [
+        "Highmark Health (nonprofit) (45891)"
+      ]
+    },
+    {
+      "rxcui": "198089",
+      "change": "PA_REMOVED",
+      "drug": "phenobarbital 60 MG Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "phenobarbital",
+      "labeler": "Hikma Pharmaceuticals USA Inc.",
+      "mfr_ticker": "HIK LN",
+      "transitions": 1,
+      "plans": 7,
+      "lives": 45891,
+      "structural": 0,
+      "parents": [
+        "Highmark Health (nonprofit) (7)"
+      ],
+      "lives_parents": [
+        "Highmark Health (nonprofit) (45891)"
+      ]
+    },
+    {
+      "rxcui": "198083",
+      "change": "PA_REMOVED",
+      "drug": "phenobarbital 100 MG Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "phenobarbital",
+      "labeler": "Hikma Pharmaceuticals USA Inc.",
+      "mfr_ticker": "HIK LN",
+      "transitions": 1,
+      "plans": 7,
+      "lives": 45891,
+      "structural": 0,
+      "parents": [
+        "Highmark Health (nonprofit) (7)"
+      ],
+      "lives_parents": [
+        "Highmark Health (nonprofit) (45891)"
+      ]
+    },
+    {
+      "rxcui": "312357",
+      "change": "PA_REMOVED",
+      "drug": "phenobarbital 15 MG Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "phenobarbital",
+      "labeler": "Hikma Pharmaceuticals USA Inc.",
+      "mfr_ticker": "HIK LN",
+      "transitions": 1,
+      "plans": 7,
+      "lives": 45891,
+      "structural": 0,
+      "parents": [
+        "Highmark Health (nonprofit) (7)"
+      ],
+      "lives_parents": [
+        "Highmark Health (nonprofit) (45891)"
+      ]
+    },
+    {
+      "rxcui": "312362",
+      "change": "PA_REMOVED",
+      "drug": "phenobarbital 30 MG Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "phenobarbital",
+      "labeler": "Hikma Pharmaceuticals USA Inc.",
+      "mfr_ticker": "HIK LN",
+      "transitions": 1,
+      "plans": 7,
+      "lives": 45891,
+      "structural": 0,
+      "parents": [
+        "Highmark Health (nonprofit) (7)"
+      ],
+      "lives_parents": [
+        "Highmark Health (nonprofit) (45891)"
+      ]
+    },
+    {
+      "rxcui": "199164",
+      "change": "PA_REMOVED",
+      "drug": "phenobarbital 97.2 MG Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "phenobarbital",
+      "labeler": "Rising Pharma Holdings, Inc.",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 1,
+      "plans": 7,
+      "lives": 45891,
+      "structural": 0,
+      "parents": [
+        "Highmark Health (nonprofit) (7)"
+      ],
+      "lives_parents": [
+        "Highmark Health (nonprofit) (45891)"
+      ]
+    },
+    {
+      "rxcui": "198086",
+      "change": "PA_REMOVED",
+      "drug": "phenobarbital 16.2 MG Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "phenobarbital",
+      "labeler": "Rising Pharma Holdings, Inc.",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 1,
+      "plans": 7,
+      "lives": 45891,
+      "structural": 0,
+      "parents": [
+        "Highmark Health (nonprofit) (7)"
+      ],
+      "lives_parents": [
+        "Highmark Health (nonprofit) (45891)"
+      ]
+    },
+    {
+      "rxcui": "199167",
+      "change": "PA_REMOVED",
+      "drug": "phenobarbital 32.4 MG Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "phenobarbital",
+      "labeler": "WINDER LABORATORIES, LLC",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 1,
+      "plans": 7,
+      "lives": 45891,
+      "structural": 0,
+      "parents": [
+        "Highmark Health (nonprofit) (7)"
+      ],
+      "lives_parents": [
+        "Highmark Health (nonprofit) (45891)"
+      ]
+    },
+    {
+      "rxcui": "199168",
+      "change": "PA_REMOVED",
+      "drug": "phenobarbital 64.8 MG Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "phenobarbital",
+      "labeler": "WINDER LABORATORIES, LLC",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 1,
+      "plans": 7,
+      "lives": 45891,
+      "structural": 0,
+      "parents": [
+        "Highmark Health (nonprofit) (7)"
+      ],
+      "lives_parents": [
+        "Highmark Health (nonprofit) (45891)"
+      ]
+    },
+    {
+      "rxcui": "2055008",
+      "change": "PA_REMOVED",
+      "drug": "tretinoin 0.5 MG/ML Topical Lotion [Altreno]",
+      "tty": "SBD",
+      "ingredients": "tretinoin",
+      "labeler": "Bausch Health US, LLC",
+      "mfr_ticker": "BHC",
+      "transitions": 1,
+      "plans": 10,
+      "lives": 42856,
+      "structural": 0,
+      "parents": [
+        "Intermountain / SelectHealth (nonprofit) (10)"
+      ],
+      "lives_parents": [
+        "Intermountain / SelectHealth (nonprofit) (42856)"
+      ]
+    },
+    {
+      "rxcui": "853350",
+      "change": "PA_REMOVED",
+      "drug": "0.5 ML ustekinumab 90 MG/ML Prefilled Syringe",
+      "tty": "SCD",
+      "ingredients": "ustekinumab",
+      "labeler": "Janssen Biotech, Inc.",
+      "mfr_ticker": "JNJ",
+      "transitions": 3,
+      "plans": 6,
+      "lives": 23840,
+      "structural": 0,
+      "parents": [
+        "Independent Health (nonprofit) (6)"
+      ],
+      "lives_parents": [
+        "Independent Health (nonprofit) (23840)"
+      ]
+    },
+    {
+      "rxcui": "853350",
+      "change": "ST_ADDED",
+      "drug": "0.5 ML ustekinumab 90 MG/ML Prefilled Syringe",
+      "tty": "SCD",
+      "ingredients": "ustekinumab",
+      "labeler": "Janssen Biotech, Inc.",
+      "mfr_ticker": "JNJ",
+      "transitions": 3,
+      "plans": 6,
+      "lives": 23840,
+      "structural": 0,
+      "parents": [
+        "Independent Health (nonprofit) (6)"
+      ],
+      "lives_parents": [
+        "Independent Health (nonprofit) (23840)"
+      ]
+    },
+    {
+      "rxcui": "1654077",
+      "change": "PA_REMOVED",
+      "drug": "0.5 ML ustekinumab 90 MG/ML Injection",
+      "tty": "SCD",
+      "ingredients": "ustekinumab",
+      "labeler": "Janssen Biotech, Inc.",
+      "mfr_ticker": "JNJ",
+      "transitions": 3,
+      "plans": 6,
+      "lives": 23840,
+      "structural": 0,
+      "parents": [
+        "Independent Health (nonprofit) (6)"
+      ],
+      "lives_parents": [
+        "Independent Health (nonprofit) (23840)"
+      ]
+    },
+    {
+      "rxcui": "1654077",
+      "change": "ST_ADDED",
+      "drug": "0.5 ML ustekinumab 90 MG/ML Injection",
+      "tty": "SCD",
+      "ingredients": "ustekinumab",
+      "labeler": "Janssen Biotech, Inc.",
+      "mfr_ticker": "JNJ",
+      "transitions": 3,
+      "plans": 6,
+      "lives": 23840,
+      "structural": 0,
+      "parents": [
+        "Independent Health (nonprofit) (6)"
+      ],
+      "lives_parents": [
+        "Independent Health (nonprofit) (23840)"
+      ]
+    },
+    {
+      "rxcui": "853355",
+      "change": "PA_REMOVED",
+      "drug": "1 ML ustekinumab 90 MG/ML Prefilled Syringe",
+      "tty": "SCD",
+      "ingredients": "ustekinumab",
+      "labeler": "Janssen Biotech, Inc.",
+      "mfr_ticker": "JNJ",
+      "transitions": 3,
+      "plans": 6,
+      "lives": 23840,
+      "structural": 0,
+      "parents": [
+        "Independent Health (nonprofit) (6)"
+      ],
+      "lives_parents": [
+        "Independent Health (nonprofit) (23840)"
+      ]
+    },
+    {
+      "rxcui": "853355",
+      "change": "ST_ADDED",
+      "drug": "1 ML ustekinumab 90 MG/ML Prefilled Syringe",
+      "tty": "SCD",
+      "ingredients": "ustekinumab",
+      "labeler": "Janssen Biotech, Inc.",
+      "mfr_ticker": "JNJ",
+      "transitions": 3,
+      "plans": 6,
+      "lives": 23840,
+      "structural": 0,
+      "parents": [
+        "Independent Health (nonprofit) (6)"
+      ],
+      "lives_parents": [
+        "Independent Health (nonprofit) (23840)"
+      ]
+    },
+    {
+      "rxcui": "198300",
+      "change": "PA_REMOVED",
+      "drug": "tretinoin 1 MG/ML Topical Cream",
+      "tty": "SCD",
+      "ingredients": "tretinoin",
+      "labeler": "Padagis US LLC",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 1,
+      "plans": 2,
+      "lives": 19774,
+      "structural": 0,
+      "parents": [
+        "BayCare (nonprofit) (2)"
+      ],
+      "lives_parents": [
+        "BayCare (nonprofit) (19774)"
+      ]
+    },
+    {
+      "rxcui": "106303",
+      "change": "PA_REMOVED",
+      "drug": "tretinoin 0.5 MG/ML Topical Cream",
+      "tty": "SCD",
+      "ingredients": "tretinoin",
+      "labeler": "Padagis US LLC",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 1,
+      "plans": 2,
+      "lives": 19774,
+      "structural": 0,
+      "parents": [
+        "BayCare (nonprofit) (2)"
+      ],
+      "lives_parents": [
+        "BayCare (nonprofit) (19774)"
+      ]
+    },
+    {
+      "rxcui": "106302",
+      "change": "PA_REMOVED",
+      "drug": "tretinoin 0.25 MG/ML Topical Cream",
+      "tty": "SCD",
+      "ingredients": "tretinoin",
+      "labeler": "Sun Pharmaceutical Industries, Inc.",
+      "mfr_ticker": "SUNP IN",
+      "transitions": 1,
+      "plans": 2,
+      "lives": 19774,
+      "structural": 0,
+      "parents": [
+        "BayCare (nonprofit) (2)"
+      ],
+      "lives_parents": [
+        "BayCare (nonprofit) (19774)"
+      ]
+    },
+    {
+      "rxcui": "892297",
+      "change": "PA_REMOVED",
+      "drug": "24 HR morphine sulfate 120 MG Extended Release Oral Capsule",
+      "tty": "SCD",
+      "ingredients": "morphine",
+      "labeler": "Actavis Pharma, Inc.",
+      "mfr_ticker": "TEVA",
+      "transitions": 1,
+      "plans": 1,
+      "lives": 18917,
+      "structural": 0,
+      "parents": [
+        "CalOptima (public) (1)"
+      ],
+      "lives_parents": [
+        "CalOptima (public) (18917)"
+      ]
+    },
+    {
+      "rxcui": "892554",
+      "change": "PA_REMOVED",
+      "drug": "morphine sulfate 100 MG Extended Release Oral Capsule",
+      "tty": "SCD",
+      "ingredients": "morphine",
+      "labeler": "Upsher-Smith Laboratories, LLC",
+      "mfr_ticker": "6472 TT",
+      "transitions": 1,
+      "plans": 1,
+      "lives": 18917,
+      "structural": 0,
+      "parents": [
+        "CalOptima (public) (1)"
+      ],
+      "lives_parents": [
+        "CalOptima (public) (18917)"
+      ]
+    },
+    {
+      "rxcui": "891874",
+      "change": "PA_REMOVED",
+      "drug": "morphine sulfate 100 MG Extended Release Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "morphine",
+      "labeler": "Rhodes Pharmaceuticals LLC",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 1,
+      "plans": 1,
+      "lives": 18917,
+      "structural": 0,
+      "parents": [
+        "CalOptima (public) (1)"
+      ],
+      "lives_parents": [
+        "CalOptima (public) (18917)"
+      ]
+    },
+    {
+      "rxcui": "892646",
+      "change": "PA_REMOVED",
+      "drug": "morphine sulfate 200 MG Extended Release Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "morphine",
+      "labeler": "Rhodes Pharmaceuticals LLC",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 1,
+      "plans": 1,
+      "lives": 18917,
+      "structural": 0,
+      "parents": [
+        "CalOptima (public) (1)"
+      ],
+      "lives_parents": [
+        "CalOptima (public) (18917)"
+      ]
+    },
+    {
+      "rxcui": "284008",
+      "change": "ADDED",
+      "drug": "travoprost 0.04 MG/ML Ophthalmic Solution",
+      "tty": "SCD",
+      "ingredients": "travoprost",
+      "labeler": "Micro Labs Limited",
+      "mfr_ticker": "PRIVATE",
+      "transitions": 1,
+      "plans": 3,
+      "lives": 13450,
+      "structural": 0,
+      "parents": [
+        "Presbyterian Health Plan (nonprofit) (3)"
+      ],
+      "lives_parents": [
+        "Presbyterian Health Plan (nonprofit) (13450)"
+      ]
+    },
+    {
+      "rxcui": "849833",
+      "change": "PA_REMOVED",
+      "drug": "Hyponatremia tolvaptan 30 MG Oral Tablet",
+      "tty": "SCD",
+      "ingredients": "tolvaptan",
+      "labeler": "Ascend Laboratories, LLC",
+      "mfr_ticker": "ALKEM IN",
+      "transitions": 1,
+      "plans": 3,
+      "lives": 13450,
+      "structural": 0,
+      "parents": [
+        "Presbyterian Health Plan (nonprofit) (3)"
+      ],
+      "lives_parents": [
+        "Presbyterian Health Plan (nonprofit) (13450)"
+      ]
+    },
+    {
+      "rxcui": "2699353",
+      "change": "PA_REMOVED",
+      "drug": "0.25 ML paliperidone palmitate 156 MG/ML Prefilled Syringe [Erzofri]",
+      "tty": "SBD",
+      "ingredients": "paliperidone",
+      "labeler": "Shandong Luye Pharmaceutical Co., Ltd.",
+      "mfr_ticker": "2186 HK",
+      "transitions": 1,
+      "plans": 1,
+      "lives": 8528,
+      "structural": 0,
+      "parents": [
+        "County or public health plan (1)"
+      ],
+      "lives_parents": [
+        "County or public health plan (8528)"
+      ]
+    },
+    {
+      "rxcui": "2699354",
+      "change": "PA_REMOVED",
+      "drug": "0.5 ML paliperidone palmitate 156 MG/ML Prefilled Syringe [Erzofri]",
+      "tty": "SBD",
+      "ingredients": "paliperidone",
+      "labeler": "Shandong Luye Pharmaceutical Co., Ltd.",
+      "mfr_ticker": "2186 HK",
+      "transitions": 1,
+      "plans": 1,
+      "lives": 8528,
+      "structural": 0,
+      "parents": [
+        "County or public health plan (1)"
+      ],
+      "lives_parents": [
+        "County or public health plan (8528)"
+      ]
+    },
+    {
+      "rxcui": "2699350",
+      "change": "PA_REMOVED",
+      "drug": "0.75 ML paliperidone palmitate 156 MG/ML Prefilled Syringe [Erzofri]",
+      "tty": "SBD",
+      "ingredients": "paliperidone",
+      "labeler": "Shandong Luye Pharmaceutical Co., Ltd.",
+      "mfr_ticker": "2186 HK",
+      "transitions": 1,
+      "plans": 1,
+      "lives": 8528,
+      "structural": 0,
+      "parents": [
+        "County or public health plan (1)"
+      ],
+      "lives_parents": [
+        "County or public health plan (8528)"
+      ]
+    },
+    {
+      "rxcui": "2699351",
+      "change": "PA_REMOVED",
+      "drug": "1 ML paliperidone palmitate 156 MG/ML Prefilled Syringe [Erzofri]",
+      "tty": "SBD",
+      "ingredients": "paliperidone",
+      "labeler": "Shandong Luye Pharmaceutical Co., Ltd.",
+      "mfr_ticker": "2186 HK",
+      "transitions": 1,
+      "plans": 1,
+      "lives": 8528,
+      "structural": 0,
+      "parents": [
+        "County or public health plan (1)"
+      ],
+      "lives_parents": [
+        "County or public health plan (8528)"
+      ]
+    },
+    {
+      "rxcui": "2699352",
+      "change": "PA_REMOVED",
+      "drug": "1.5 ML paliperidone palmitate 156 MG/ML Prefilled Syringe [Erzofri]",
+      "tty": "SBD",
+      "ingredients": "paliperidone",
+      "labeler": "Shandong Luye Pharmaceutical Co., Ltd.",
+      "mfr_ticker": "2186 HK",
+      "transitions": 1,
+      "plans": 1,
+      "lives": 8528,
+      "structural": 0,
+      "parents": [
+        "County or public health plan (1)"
+      ],
+      "lives_parents": [
+        "County or public health plan (8528)"
+      ]
+    },
+    {
+      "rxcui": "2723357",
+      "change": "PA_REMOVED",
+      "drug": "1 ML denosumab-nxxp 60 MG/ML Prefilled Syringe [Bildyos]",
+      "tty": "SBD",
+      "ingredients": "denosumab",
+      "labeler": "Organon LLC",
+      "mfr_ticker": "OGN",
+      "transitions": 1,
+      "plans": 1,
+      "lives": 8528,
+      "structural": 0,
+      "parents": [
+        "County or public health plan (1)"
+      ],
+      "lives_parents": [
+        "County or public health plan (8528)"
+      ]
+    },
+    {
+      "rxcui": "2723345",
+      "change": "PA_REMOVED",
+      "drug": "1.7 ML denosumab-nxxp 70 MG/ML Injection [Bilprevda]",
+      "tty": "SBD",
+      "ingredients": "denosumab",
+      "labeler": "Organon LLC",
+      "mfr_ticker": "OGN",
+      "transitions": 1,
+      "plans": 1,
+      "lives": 8528,
+      "structural": 0,
+      "parents": [
+        "County or public health plan (1)"
+      ],
+      "lives_parents": [
+        "County or public health plan (8528)"
+      ]
+    },
+    {
+      "rxcui": "2725509",
+      "change": "PA_REMOVED",
+      "drug": "1 ML denosumab-dssb 60 MG/ML Prefilled Syringe [Ospomyv]",
+      "tty": "SBD",
+      "ingredients": "denosumab",
+      "labeler": "Cordavis Limited",
+      "mfr_ticker": "CVS",
+      "transitions": 1,
+      "plans": 1,
+      "lives": 8528,
+      "structural": 0,
+      "parents": [
+        "County or public health plan (1)"
+      ],
+      "lives_parents": [
+        "County or public health plan (8528)"
+      ]
+    },
+    {
+      "rxcui": "351209",
+      "change": "PA_REMOVED",
+      "drug": "voriconazole 200 MG Injection",
+      "tty": "SCD",
+      "ingredients": "voriconazole",
+      "labeler": "Fresenius Kabi USA, LLC",
+      "mfr_ticker": "FRE GR",
+      "transitions": 3,
+      "plans": 5,
+      "lives": 2902,
+      "structural": 0,
+      "parents": [
+        "Mass General Brigham (nonprofit) (5)"
+      ],
+      "lives_parents": [
+        "Mass General Brigham (nonprofit) (2902)"
+      ]
+    },
+    {
+      "rxcui": "2611266",
+      "change": "ST_REMOVED",
+      "drug": "bupropion hydrochloride 105 MG / dextromethorphan hydrobromide 45 MG Extended Release Oral Tablet [Auvelity]",
+      "tty": "SBD",
+      "ingredients": "dextromethorphan; bupropion; bupropion / dextromethorphan",
+      "labeler": "Axsome Therapeutics, Inc.",
+      "mfr_ticker": "AXSM",
+      "transitions": 3,
+      "plans": 5,
+      "lives": 2902,
+      "structural": 0,
+      "parents": [
+        "Mass General Brigham (nonprofit) (5)"
+      ],
+      "lives_parents": [
+        "Mass General Brigham (nonprofit) (2902)"
+      ]
+    }
+  ]
+}

@@ -13,6 +13,13 @@
       "latest": "20261118",
       "total_change_rows": 11470,
       "generated_at": "2026-11-26T20:55:39.810Z"
+    },
+    {
+      "tag": "20261118_to_20261217",
+      "prev": "20261118",
+      "latest": "20261217",
+      "total_change_rows": 319,
+      "generated_at": "2026-12-24T18:19:58.974Z"
     }
   ]
 }
