@@ -1,5 +1,5 @@
 {
-  "latest": "20261118",
+  "latest": "20261217",
   "processed": [
     {
       "snapshot": "20260916",
@@ -27,6 +27,15 @@
       "formularies": 286,
       "formulary_rxcui_rows": 968193,
       "formulary_gz_bytes": 8409195
+    },
+    {
+      "snapshot": "20261217",
+      "source_file": "2027_20261217.zip",
+      "processed_at": "2026-12-24T18:18:48.447Z",
+      "plans": 5498,
+      "formularies": 286,
+      "formulary_rxcui_rows": 964975,
+      "formulary_gz_bytes": 8380328
     }
   ]
 }
